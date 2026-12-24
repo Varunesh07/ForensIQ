@@ -1,0 +1,17 @@
+{
+  "GRSE2024": "7680c27aa08296039a1b31f44b01633cf4cac379fb763c9aebd3fd6310f0a131",
+  "MSTCLTD2026": "2d564e7734a5122ee74fc4d23f5ca3b06a205a6a62fe2730aa4e4f80f17c4cb4",
+  "E2E2025": "HTTPSConnectionPool(host='cms.e2enetworks.com', port=443): Max retries exceeded with url: /uploads/Audit_financial_Results_for_the_Financial_year_ended_March_31_2025_fbfdbb2ca3_64c7f499b4.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='cms.e2enetworks.com', port=443): Failed to resolve 'cms.e2enetworks.com' ([Errno 11001] getaddrinfo failed)\"))",
+  "LTM2024": "406 Client Error: Not Acceptable for url: https://www.ltimindtree.com/annual-report-html/pdf/LTIMindtree_IR-24.pdf",
+  "SONATSOFTW2025": "639871d80b38f9e8a40957a78ccd951a16a8d8fc545f06421041a9369cc57f92",
+  "NSLNISP2025": "503 Server Error: Service Unavailable for url: https://nmdcsteel.nmdc.co.in/Docs/DisclosureReg-46and62-NSL1.pdf",
+  "SPARC2025": "403 Client Error: Forbidden for url: https://sparc.life/wp-content/uploads/2025/07/SPARC-Final-Annual-Report-including-Notice-of-AGM_FY-25.pdf",
+  "LLOYDSENGG2026": "ed973d13b9ba8c92d46bd206121a272d0415af8f77e76bc3571fbe16837354b7",
+  "UNOMINDA2026": "223c80e8b78acd70970656655901c1e306f39eb440fb5db6f07d1fa341699ca6",
+  "NETWEB2025": "bde36ce62b819ca8b19aecc28a9dc55ad849e77c1bb0ad9d7a17826fbbc03b54",
+  "WEBELSOLAR2024": "HTTPSConnectionPool(host='www.webelsolar.com', port=443): Max retries exceeded with url: /storage/invcpdfs/1725729066_66dc892a70f22.pdf (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.webelsolar.com'. (_ssl.c:1032)\")))",
+  "ASTRAMICRO2025": "2761bdffb9363e2591c8ab6da4c1f4751c5729e5155790748bd504022f4efdcb",
+  "GOKULAGRO2026": "9291ef025a214ae6be2b8f908bdaf8d81d7433d0c5cdf6d8da2e4948a78fc1bd",
+  "NETWEB2026": "fcf62cd0bb1ff6d6b9b04761d186c41955851522ef4b5173eca7c95559c1911c",
+  "TIPSMUSIC2024": "08fd37957ddc24f15e3b70379335dfbcd99ebe765d2d62010468aad9548e417b"
+}

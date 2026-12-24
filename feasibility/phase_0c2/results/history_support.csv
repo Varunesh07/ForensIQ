@@ -1,0 +1,16 @@
+indicator,prior_required,rows,test
+margin_drop,1,609,332
+cash_drop,1,609,332
+efficiency_drop,1,609,332
+liquidity_drop,1,364,210
+burden_rise,1,405,219
+repeated_negative_cash,1,609,332
+repeat_positive_accruals,1,609,332
+prior_cash,1,609,332
+persistent_cash_score,1,609,332
+cash_declines,1,609,332
+cash_below_median,3,193,136
+cash_lower_tail,3,193,136
+cash_prior_slope,3,193,136
+cash_below_ewma,3,193,136
+repeated_Zmax,1,233,233

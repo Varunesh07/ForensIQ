@@ -1,0 +1,8 @@
+﻿__pycache__/
+.cache/
+evidence/*.pdf
+evidence/*.png
+evidence/equity.csv
+evidence/micro.csv
+evidence/total.csv
+log.txt

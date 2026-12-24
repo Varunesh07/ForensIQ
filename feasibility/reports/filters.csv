@@ -1,0 +1,13 @@
+stage,rows,firms,company_years
+core,28060,1270,15489
+NSE symbol match,11552,465,6101
+nonfinancial allowlist,3280,120,1713
+standalone,1704,120,1704
+FY2017-26,1080,120,1080
+eligible anchors and period,1019,118,1019
+no severe source warning,960,117,960
+positive sales and nonnegative stocks,956,117,956
+balance checks,906,117,906
+quarantine confirmed mismatches,903,117,903
+at least ten excluding FCF,733,113,733
+at least five eligible years,645,85,645

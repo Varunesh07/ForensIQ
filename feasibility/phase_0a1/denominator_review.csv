@@ -1,0 +1,17 @@
+sample,feature,total,available,nonpositive,missing_denominator,small_available
+all,tr_gap,4522,2961,166,1117,124
+all,stock_gap,4522,3096,39,1194,111
+all,days_change,4522,3081,9,611,9
+all,net_margin,4522,4205,6,22,5
+all,current_ratio,4522,2630,3,1825,0
+all,sales_growth,4522,3777,4,602,6
+all,asset_growth,4522,3741,2,600,0
+all,cash_conversion,4522,3787,275,167,22
+A,net_margin,3394,3394,0,0,5
+A,current_ratio,3394,2073,0,1300,0
+A,sales_growth,3394,3375,1,6,5
+A,asset_growth,3394,3360,0,2,0
+B,net_margin,683,683,0,0,0
+B,current_ratio,683,683,0,0,0
+B,sales_growth,683,683,0,0,0
+B,asset_growth,683,683,0,0,0

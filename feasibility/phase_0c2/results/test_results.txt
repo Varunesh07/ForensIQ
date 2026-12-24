@@ -1,0 +1,23 @@
+test_archived_performance (__main__.Research.test_archived_performance) ... ok
+test_budget_and_cases (__main__.Research.test_budget_and_cases) ... ok
+test_completeness (__main__.Research.test_completeness) ... ok
+test_determinism (__main__.Research.test_determinism) ... ok
+test_formulas (__main__.Research.test_formulas) ... ok
+test_group (__main__.Research.test_group) ... ok
+test_history (__main__.Research.test_history) ... ok
+test_ids (__main__.Research.test_ids) ... ok
+test_input_hashes (__main__.Research.test_input_hashes) ... ok
+test_matched (__main__.Research.test_matched) ... ok
+test_metrics (__main__.Research.test_metrics) ... ok
+test_no_target_predictors (__main__.Research.test_no_target_predictors) ... ok
+test_outputs (__main__.Research.test_outputs) ... ok
+test_persistence_support (__main__.Research.test_persistence_support) ... ok
+test_perturbations (__main__.Research.test_perturbations) ... ok
+test_preprocess (__main__.Research.test_preprocess) ... ok
+test_time (__main__.Research.test_time) ... ok
+test_validation (__main__.Research.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.991s
+
+OK

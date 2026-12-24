@@ -1,0 +1,21 @@
+feature,current,prior,base,arithmetic,retrospective,exposed_rows,exposed_inputs,explicit_free,higher,higher_free
+sales_growth,revenue_from_operations,revenue_from_operations,4522,4444,3777,3319,222,3555,1962,1949
+net_margin,profit_for_year revenue_from_operations,,4522,4341,4205,2607,274,3931,2695,2611
+ROA,profit_for_year total_assets,total_assets,4522,4286,3523,3080,286,3237,1396,1352
+ROE,profit_for_year total_equity,total_equity,4522,3073,2665,2347,390,2275,985,919
+debt_equity,current_borrowings non_current_borrowings total_equity,,4522,0,0,0,0,0,0,0
+current_ratio,total_current_assets total_current_liabilities,,4522,2679,2630,1625,248,2382,1565,1497
+interest_cover,profit_before_tax finance_costs,,4522,0,0,0,0,0,0,0
+ocf_margin,cfo revenue_from_operations,,4522,4400,4171,2585,218,3953,2300,2276
+cash_conversion,cfo profit_for_year,,4522,3991,3787,2304,254,3533,2100,2057
+receivables_growth,trade_receivables,trade_receivables,4522,3670,3043,2675,318,2725,1297,1228
+inventory_growth,inventories,inventories,4522,3730,3199,2797,263,2936,1409,1369
+accruals,profit_for_year cfo total_assets,total_assets,4522,4203,3375,2947,318,3057,1159,1113
+asset_growth,total_assets,total_assets,4522,4442,3741,3273,162,3579,1752,1744
+receivable_days,trade_receivables revenue_from_operations,,4522,3888,3684,2296,239,3445,1728,1674
+fcf_margin,cfo capex revenue_from_operations,,4522,3359,3177,1973,356,2821,1751,1671
+tr_gap,trade_receivables revenue_from_operations,trade_receivables revenue_from_operations,4522,3640,2961,2602,320,2641,1005,957
+stock_gap,inventories revenue_from_operations,inventories revenue_from_operations,4522,3707,3096,2709,269,2827,1093,1071
+debt_change,current_borrowings non_current_borrowings total_equity,current_borrowings non_current_borrowings total_equity,4522,0,0,0,0,0,0,0
+ocf_assets,cfo total_assets,,4522,4404,4169,2568,184,3985,2076,2053
+days_change,trade_receivables revenue_from_operations,trade_receivables revenue_from_operations,4522,3804,3081,2702,340,2741,1041,990

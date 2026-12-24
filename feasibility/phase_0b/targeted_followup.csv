@@ -1,0 +1,3 @@
+id,field,dataset_crore,basis,edition,result,key,url,sha256,blocker,mode,locator,unit,page,printed,difference_crore,tolerance
+ITC_2026,revenue_from_operations,81640.11,standalone,original,match,ITC2026,https://nsearchives.nseindia.com/corporate/ITC_21052026154027_Results.pdf,,,indexed filing extract only,https://nsearchives.nseindia.com/corporate/ITC_21052026154027_Results.pdf#page=4,crore,4.0,81640.11,0.0,0.005
+ITC_2026,profit_for_year,0.0,standalone,original,mismatch,ITC2026,https://nsearchives.nseindia.com/corporate/ITC_21052026154027_Results.pdf,,,indexed filing extract only,https://nsearchives.nseindia.com/corporate/ITC_21052026154027_Results.pdf#page=4,crore,4.0,20286.42,-20286.42,0.005

@@ -1,0 +1,15 @@
+field,rows,missing,suspect,higher,retrospective,future,overrides
+capex,4522,1076,102,2286,3351,391,5
+cfo,4522,104,134,2818,4284,217,5
+current_borrowings,4522,1759,66,1624,2712,349,0
+finance_costs,4522,88,112,2754,4323,207,0
+inventories,4522,706,64,2110,3756,202,1
+non_current_borrowings,4522,1986,53,1456,2502,295,0
+profit_before_tax,4522,38,125,2814,4362,192,0
+profit_for_year,4522,167,125,2735,4231,296,1
+revenue_from_operations,4522,22,120,2834,4381,154,0
+total_assets,4522,21,126,2562,4377,124,1
+total_current_assets,4522,1487,53,1623,2988,273,0
+total_current_liabilities,4522,1825,42,1610,2663,296,0
+total_equity,4522,1135,45,1893,3347,300,0
+trade_receivables,4522,618,138,2105,3777,260,7

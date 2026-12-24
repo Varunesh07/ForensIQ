@@ -1,0 +1,27 @@
+feature,current,prior,formula,role,dimension,in_sets,decision,available,pct,companies,later,small,with_zero_input,all_inputs_supported,no_later_scope_or_small
+sales_growth,revenue_from_operations,revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,core,growth,"F0,F1,F2,F3,F4,F5,F6",candidate only,1082,100.0,335,2,3,0,20,1066
+net_margin,profit_for_year revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,core,profitability,"F0,F1,F2,F3,F4,F5,F6",candidate only,1082,100.0,335,27,3,0,38,1043
+ROA,profit_for_year total_assets,total_assets,Phase 0A.1 revised_feature_dictionary.md,sensitivity,profitability,F6,candidate only,1082,100.0,335,28,0,0,19,1042
+ROE,profit_for_year total_equity,total_equity,Phase 0A.1 revised_feature_dictionary.md,sensitivity,profitability,,context only: overlap or limited evidence,769,71.07,260,46,0,0,0,714
+current_ratio,total_current_assets total_current_liabilities,,Phase 0A.1 revised_feature_dictionary.md,sensitivity,liquidity,F3,candidate only,683,63.12,238,20,0,0,4,654
+ocf_margin,cfo revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,sensitivity,cash_generation,F6,candidate only,1082,100.0,335,10,3,0,37,1058
+cash_conversion,cfo profit_for_year,,Phase 0A.1 revised_feature_dictionary.md,sensitivity,earnings_quality,,context only: overlap or limited evidence,1027,94.92,328,16,6,0,32,998
+receivables_growth,trade_receivables,trade_receivables,Phase 0A.1 revised_feature_dictionary.md,exploratory,working_capital,,context only: overlap or limited evidence,790,73.01,271,27,36,2,1,722
+inventory_growth,inventories,inventories,Phase 0A.1 revised_feature_dictionary.md,exploratory,working_capital,,context only: overlap or limited evidence,858,79.3,278,11,43,5,0,799
+accruals,profit_for_year cfo total_assets,total_assets,Phase 0A.1 revised_feature_dictionary.md,core,earnings_quality,"F0,F1,F2,F3,F4,F5,F6",candidate only,1082,100.0,335,36,0,0,19,1034
+asset_growth,total_assets,total_assets,Phase 0A.1 revised_feature_dictionary.md,core,growth,"F0,F1,F2,F3,F4,F5,F6",candidate only,1082,100.0,335,1,0,0,20,1067
+receivable_days,trade_receivables revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,exploratory,working_capital,,context only: overlap or limited evidence,881,81.42,292,19,3,29,2,849
+fcf_margin,cfo capex revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,exploratory,cash_generation,,context only: overlap or limited evidence,830,76.71,271,34,1,5,2,790
+tr_gap,trade_receivables revenue_from_operations,trade_receivables revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,exploratory,working_capital,F5,candidate only,790,73.01,271,27,36,2,0,722
+stock_gap,inventories revenue_from_operations,inventories revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,exploratory,working_capital,F5,candidate only,858,79.3,278,11,46,5,0,799
+ocf_assets,cfo total_assets,,Phase 0A.1 revised_feature_dictionary.md,core,cash_generation,"F0,F1,F2,F3,F4,F5,F6",candidate only,1082,100.0,335,10,0,0,40,1058
+days_change,trade_receivables revenue_from_operations,trade_receivables revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,exploratory,working_capital,,context only: overlap or limited evidence,817,75.51,279,29,4,29,0,777
+asset_turnover,revenue_from_operations total_assets,total_assets,operating revenue / average assets,sensitivity,operating_efficiency,"F2,F6",candidate only,1082,100.0,335,1,0,0,19,1067
+equity_assets,total_equity total_assets,,total equity / assets,sensitivity,capital_structure,F4,candidate only,806,74.49,268,22,0,0,0,775
+nwc_assets,total_current_assets total_current_liabilities total_assets,,(current assets - current liabilities) / assets,sensitivity,liquidity,,context only: overlap or limited evidence,683,63.12,238,20,0,0,4,654
+ocf_closing_cl,cfo total_current_liabilities,,CFO / closing current liabilities,sensitivity,liquidity,,context only: overlap or limited evidence,694,64.14,241,24,0,0,5,661
+pbt_margin,profit_before_tax revenue_from_operations,,profit before tax / operating revenue,exploratory,profitability,,context only: overlap or limited evidence,1077,99.54,335,4,3,1,0,1059
+finance_cost_sales,finance_costs revenue_from_operations,,finance costs / operating revenue,exploratory,financial_cost_burden,"F2,F6",candidate only,1056,97.6,329,8,3,4,0,1035
+capex_sales,capex revenue_from_operations,,negative signed capex / operating revenue,exploratory,operating_efficiency,,context only: overlap or limited evidence,830,76.71,271,29,1,5,2,795
+inventory_assets,inventories total_assets,,inventory / assets,exploratory,working_capital,,context only: overlap or limited evidence,899,83.09,286,7,0,10,2,880
+receivables_assets,trade_receivables total_assets,,trade receivables / assets,exploratory,working_capital,,context only: overlap or limited evidence,881,81.42,292,19,0,29,2,849

@@ -1,0 +1,27 @@
+feature,current,prior,formula,role
+sales_growth,revenue_from_operations,revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,core
+net_margin,profit_for_year revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,core
+ROA,profit_for_year total_assets,total_assets,Phase 0A.1 revised_feature_dictionary.md,sensitivity
+ROE,profit_for_year total_equity,total_equity,Phase 0A.1 revised_feature_dictionary.md,sensitivity
+current_ratio,total_current_assets total_current_liabilities,,Phase 0A.1 revised_feature_dictionary.md,sensitivity
+ocf_margin,cfo revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,sensitivity
+cash_conversion,cfo profit_for_year,,Phase 0A.1 revised_feature_dictionary.md,sensitivity
+receivables_growth,trade_receivables,trade_receivables,Phase 0A.1 revised_feature_dictionary.md,exploratory
+inventory_growth,inventories,inventories,Phase 0A.1 revised_feature_dictionary.md,exploratory
+accruals,profit_for_year cfo total_assets,total_assets,Phase 0A.1 revised_feature_dictionary.md,core
+asset_growth,total_assets,total_assets,Phase 0A.1 revised_feature_dictionary.md,core
+receivable_days,trade_receivables revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,exploratory
+fcf_margin,cfo capex revenue_from_operations,,Phase 0A.1 revised_feature_dictionary.md,exploratory
+tr_gap,trade_receivables revenue_from_operations,trade_receivables revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,exploratory
+stock_gap,inventories revenue_from_operations,inventories revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,exploratory
+ocf_assets,cfo total_assets,,Phase 0A.1 revised_feature_dictionary.md,core
+days_change,trade_receivables revenue_from_operations,trade_receivables revenue_from_operations,Phase 0A.1 revised_feature_dictionary.md,exploratory
+asset_turnover,revenue_from_operations total_assets,total_assets,operating revenue / average assets,sensitivity
+equity_assets,total_equity total_assets,,total equity / assets,sensitivity
+nwc_assets,total_current_assets total_current_liabilities total_assets,,(current assets - current liabilities) / assets,sensitivity
+ocf_closing_cl,cfo total_current_liabilities,,CFO / closing current liabilities,sensitivity
+pbt_margin,profit_before_tax revenue_from_operations,,profit before tax / operating revenue,exploratory
+finance_cost_sales,finance_costs revenue_from_operations,,finance costs / operating revenue,exploratory
+capex_sales,capex revenue_from_operations,,negative signed capex / operating revenue,exploratory
+inventory_assets,inventories total_assets,,inventory / assets,exploratory
+receivables_assets,trade_receivables total_assets,,trade receivables / assets,exploratory

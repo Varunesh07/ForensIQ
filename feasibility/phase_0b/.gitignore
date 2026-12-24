@@ -1,0 +1,4 @@
+﻿.cache/
+__pycache__/
+evidence/*.txt
+evidence/*.pdf

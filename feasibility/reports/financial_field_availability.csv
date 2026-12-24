@@ -1,0 +1,78 @@
+field,source,statement,mode,non_null,missing_pct,zero,negative,years,companies,caveat
+revenue_from_operations,revenue_from_operations,PL,direct,27006,3.76,470,26,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1263,"Sometimes derived, inspect checks"
+gross_sales,gross_sales,PL,direct,2349,91.63,149,1,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",391,"Check unit, label alignment and next-report notes"
+excise_duty,excise_duty,PL,direct,4533,83.85,237,544,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019",475,"Check unit, label alignment and next-report notes"
+other_income,other_income,PL,direct,26928,4.03,570,45,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1262,"Check unit, label alignment and next-report notes"
+total_income,total_income,PL,direct,26107,6.96,312,15,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1260,"Includes other income, not necessarily sales"
+cost_of_materials,cost_of_materials,PL,direct,17961,35.99,431,1,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",925,"Check unit, label alignment and next-report notes"
+purchases_stock_in_trade,purchases_stock_in_trade,PL,direct,13316,52.54,1117,16,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",770,"Check unit, label alignment and next-report notes"
+changes_in_inventories,changes_in_inventories,PL,direct,17712,36.88,553,11117,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",961,"Check unit, label alignment and next-report notes"
+employee_benefit_expense,employee_benefit_expense,PL,direct,25107,10.52,443,10,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1227,"Check unit, label alignment and next-report notes"
+finance_costs,finance_costs,PL,direct,25032,10.79,622,81,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1232,Includes non-interest costs
+depreciation_amortisation,depreciation_amortisation,PL,direct,26611,5.16,490,83,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1249,Combined only
+other_expenses,other_expenses,PL,direct,24266,13.52,414,11,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1211,"Check unit, label alignment and next-report notes"
+total_expenses,total_expenses,PL,direct,23604,15.88,365,11,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1225,"Check unit, label alignment and next-report notes"
+profit_before_tax,profit_before_tax,PL,direct,26824,4.4,419,2678,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1264,"Check unit, label alignment and next-report notes"
+profit_before_exceptional_and_tax,profit_before_exceptional_and_tax,PL,direct,14546,48.16,294,1249,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1039,"Check unit, label alignment and next-report notes"
+exceptional_items,exceptional_items,PL,direct,14710,47.58,6427,2833,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1034,"Check unit, label alignment and next-report notes"
+current_tax,current_tax,PL,direct,22485,19.87,2150,834,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1199,"Check unit, label alignment and next-report notes"
+deferred_tax,deferred_tax,PL,direct,22628,19.36,1261,9799,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1184,"Check unit, label alignment and next-report notes"
+total_tax_expense,total_tax_expense,PL,direct,12912,53.98,508,1175,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",942,"Check unit, label alignment and next-report notes"
+profit_continuing_ops,profit_continuing_ops,PL,direct,1610,94.26,38,101,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",271,"Check unit, label alignment and next-report notes"
+profit_discontinued_ops,profit_discontinued_ops,PL,direct,1190,95.76,632,242,"2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",198,"Check unit, label alignment and next-report notes"
+profit_for_year,profit_for_year,PL,direct,26174,6.72,504,2104,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1263,Group PAT may include NCI
+pat_attributable_owners,pat_attributable_owners,PL,direct,4541,83.82,42,680,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",665,"Check unit, label alignment and next-report notes"
+pat_attributable_nci,pat_attributable_nci,PL,direct,6913,75.36,1373,2034,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",772,"Check unit, label alignment and next-report notes"
+oci_total,oci_total,PL,direct,13777,50.9,325,6643,"2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1036,"Check unit, label alignment and next-report notes"
+total_comprehensive_income,total_comprehensive_income,PL,direct,18256,34.94,117,1748,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1212,"Check unit, label alignment and next-report notes"
+eps_basic,eps_basic,PL,direct,23885,14.88,34,2422,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1217,"Check unit, label alignment and next-report notes"
+eps_diluted,eps_diluted,PL,direct,17059,39.21,39,1672,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1056,"Check unit, label alignment and next-report notes"
+share_of_profit_associates_jv,share_of_profit_associates_jv,PL,direct,4333,84.56,635,1277,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",570,"Check unit, label alignment and next-report notes"
+property_plant_equipment,property_plant_equipment,BS,direct,24834,11.5,453,1,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1236,"Check unit, label alignment and next-report notes"
+capital_wip,capital_wip,BS,direct,23193,17.34,1597,6,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1172,"Check unit, label alignment and next-report notes"
+right_of_use_assets,right_of_use_assets,BS,direct,10104,63.99,985,0,"2019,2020,2021,2022,2023,2024,2025,2026",914,"Check unit, label alignment and next-report notes"
+goodwill,goodwill,BS,direct,8095,71.15,780,2,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",788,"Check unit, label alignment and next-report notes"
+other_intangibles,other_intangibles,BS,direct,21732,22.55,1390,6,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1163,"Check unit, label alignment and next-report notes"
+non_current_investments,non_current_investments,BS,direct,21784,22.37,1508,2,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1101,"Check unit, label alignment and next-report notes"
+deferred_tax_assets,deferred_tax_assets,BS,direct,12908,54.0,1877,37,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",973,"Check unit, label alignment and next-report notes"
+total_non_current_assets,total_non_current_assets,BS,direct,11850,57.77,53,6,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",877,"Check unit, label alignment and next-report notes"
+inventories,inventories,BS,direct,21311,24.05,550,6,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1068,"Check unit, label alignment and next-report notes"
+current_investments,current_investments,BS,direct,11522,58.94,2069,1,"2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",813,"Check unit, label alignment and next-report notes"
+trade_receivables,trade_receivables,BS,direct,22745,18.94,1003,5,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1116,"Check unit, label alignment and next-report notes"
+cash_and_equivalents,cash_and_equivalents,BS,direct,22333,20.41,355,7,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1126,Exclude other bank balances
+other_bank_balances,other_bank_balances,BS,direct,14081,49.82,313,5,"2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",988,"Check unit, label alignment and next-report notes"
+total_current_assets,total_current_assets,BS,direct,12615,55.04,60,5,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",907,"Check unit, label alignment and next-report notes"
+total_assets,total_assets,BS,direct,25883,7.76,72,10,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1264,May be derived from opposite side
+equity_share_capital,equity_share_capital,BS,direct,24223,13.67,418,11,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1211,"Check unit, label alignment and next-report notes"
+other_equity,other_equity,BS,direct,25269,9.95,408,567,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1251,"Check unit, label alignment and next-report notes"
+equity_attributable_owners,equity_attributable_owners,BS,direct,3496,87.54,11,70,"2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",500,"Check unit, label alignment and next-report notes"
+non_controlling_interest,non_controlling_interest,BS,direct,7311,73.95,1071,596,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",803,"Check unit, label alignment and next-report notes"
+total_equity,total_equity,BS,direct,14805,47.24,73,187,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1067,"Check unit, label alignment and next-report notes"
+non_current_borrowings,non_current_borrowings,BS,direct,15859,43.48,1602,9,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1015,"Check unit, label alignment and next-report notes"
+deferred_tax_liabilities,deferred_tax_liabilities,BS,direct,18499,34.07,2062,61,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1091,"Check unit, label alignment and next-report notes"
+total_non_current_liabilities,total_non_current_liabilities,BS,direct,11281,59.8,66,8,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",874,"Check unit, label alignment and next-report notes"
+current_borrowings,current_borrowings,BS,direct,16546,41.03,1463,14,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1027,"Check unit, label alignment and next-report notes"
+trade_payables,trade_payables,BS,direct,11515,58.96,839,24,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",897,MSME split may be partial
+total_current_liabilities,total_current_liabilities,BS,direct,11395,59.39,48,4,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",861,"Check unit, label alignment and next-report notes"
+cfo,cfo,CF,direct,26778,4.57,355,4392,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1266,"Check unit, label alignment and next-report notes"
+cash_generated_from_operations,cash_generated_from_operations,CF,direct,22829,18.64,426,2976,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1173,"Check unit, label alignment and next-report notes"
+cfi,cfi,CF,direct,26468,5.67,404,21470,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1257,"Check unit, label alignment and next-report notes"
+cff,cff,CF,direct,26192,6.66,577,16810,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1260,"Check unit, label alignment and next-report notes"
+net_change_in_cash,net_change_in_cash,CF,direct,25280,9.91,401,11095,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1253,"Check unit, label alignment and next-report notes"
+capex,capex,CF,direct,20871,25.62,531,20013,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1150,Sign and purchase scope uncertain
+dividends_paid,dividends_paid,CF,direct,20143,28.21,2011,17843,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1056,"Check unit, label alignment and next-report notes"
+interest_paid,interest_paid,CF,direct,18023,35.77,574,16188,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1057,"Check unit, label alignment and next-report notes"
+income_tax_paid,income_tax_paid,CF,direct,19976,28.81,486,18001,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1129,"Check unit, label alignment and next-report notes"
+proceeds_borrowings,proceeds_borrowings,CF,direct,9717,65.37,1530,417,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",784,"Check unit, label alignment and next-report notes"
+repayment_borrowings,repayment_borrowings,CF,direct,10793,61.54,1006,9565,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",825,"Check unit, label alignment and next-report notes"
+total_equity_and_liabilities,total_equity_and_liabilities,BS,direct,21147,24.64,42,8,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",1193,"Check unit, label alignment and next-report notes"
+total_funds_employed,total_funds_employed,BS,direct,1485,94.71,1,0,"2010,2011,2012,2013,2014,2015,2018,2019,2020,2021,2022,2023,2024,2025,2026",542,"Check unit, label alignment and next-report notes"
+total_assets_raw_before_repair,total_assets_raw_before_repair,BS,direct,4,99.99,0,0,"2018,2021,2024,2025",4,"Check unit, label alignment and next-report notes"
+total liabilities,total_current_liabilities + total_non_current_liabilities,BS,derived,10703,61.86,38,3,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",843,Requires exhaustive classification
+borrowings subtotal,current_borrowings + non_current_borrowings,BS,derived,14568,48.08,624,5,"2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",976,May omit leases and maturities
+total revenue,,PL,unavailable,0,100.0,0,0,,0,total_income is broader
+EBIT,,PL,unavailable,0,100.0,0,0,,0,Finance costs are not pure interest
+interest expense,,PL,unavailable,0,100.0,0,0,,0,finance_costs is broader
+total interest-bearing debt,,BS,unavailable,0,100.0,0,0,,0,Incomplete lease and maturity detail
+depreciation,,PL,unavailable,0,100.0,0,0,,0,Combined with amortisation
+COGS,,PL,unavailable,0,100.0,0,0,,0,Expense by nature lacks production allocation

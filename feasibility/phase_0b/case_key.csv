@@ -1,0 +1,16 @@
+id,stratum
+E2E_2025,shared
+LLOYDSENGG_2026,shared
+SPARC_2025,shared
+NETWEB_2026,Z_risk_mean
+NETWEB_2025,Z_risk_mean
+SONATSOFTW_2025,Z_risk_mean
+TIPSMUSIC_2024,IF_signed
+WEBELSOLAR_2024,IF_signed
+NSLNISP_2025,IF_signed
+GRSE_2024,Huber_weak
+ASTRAMICRO_2025,Huber_weak
+MSTCLTD_2026,Huber_weak
+GOKULAGRO_2026,control
+LTM_2024,control
+UNOMINDA_2026,control

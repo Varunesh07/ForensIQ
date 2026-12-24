@@ -1,0 +1,466 @@
+industry,fy_end_year,n,dataset
+Automobile and Auto Components,2018,28,A
+Automobile and Auto Components,2019,28,A
+Automobile and Auto Components,2020,31,A
+Automobile and Auto Components,2021,32,A
+Automobile and Auto Components,2022,30,A
+Automobile and Auto Components,2023,31,A
+Automobile and Auto Components,2024,31,A
+Automobile and Auto Components,2025,33,A
+Automobile and Auto Components,2026,32,A
+Capital Goods,2018,45,A
+Capital Goods,2019,52,A
+Capital Goods,2020,60,A
+Capital Goods,2021,66,A
+Capital Goods,2022,72,A
+Capital Goods,2023,71,A
+Capital Goods,2024,77,A
+Capital Goods,2025,82,A
+Capital Goods,2026,87,A
+Chemicals,2018,25,A
+Chemicals,2019,25,A
+Chemicals,2020,23,A
+Chemicals,2021,22,A
+Chemicals,2022,26,A
+Chemicals,2023,27,A
+Chemicals,2024,30,A
+Chemicals,2025,31,A
+Chemicals,2026,29,A
+Construction,2018,14,A
+Construction,2019,15,A
+Construction,2020,16,A
+Construction,2021,17,A
+Construction,2022,18,A
+Construction,2023,20,A
+Construction,2024,19,A
+Construction,2025,18,A
+Construction,2026,18,A
+Construction Materials,2018,6,A
+Construction Materials,2019,7,A
+Construction Materials,2020,7,A
+Construction Materials,2021,8,A
+Construction Materials,2022,8,A
+Construction Materials,2023,9,A
+Construction Materials,2024,10,A
+Construction Materials,2025,9,A
+Construction Materials,2026,11,A
+Consumer Durables,2018,21,A
+Consumer Durables,2019,23,A
+Consumer Durables,2020,25,A
+Consumer Durables,2021,26,A
+Consumer Durables,2022,23,A
+Consumer Durables,2023,28,A
+Consumer Durables,2024,30,A
+Consumer Durables,2025,32,A
+Consumer Durables,2026,32,A
+Consumer Services,2018,7,A
+Consumer Services,2019,8,A
+Consumer Services,2020,10,A
+Consumer Services,2021,11,A
+Consumer Services,2022,12,A
+Consumer Services,2023,15,A
+Consumer Services,2024,19,A
+Consumer Services,2025,20,A
+Consumer Services,2026,24,A
+Fast Moving Consumer Goods,2018,30,A
+Fast Moving Consumer Goods,2019,30,A
+Fast Moving Consumer Goods,2020,29,A
+Fast Moving Consumer Goods,2021,28,A
+Fast Moving Consumer Goods,2022,30,A
+Fast Moving Consumer Goods,2023,33,A
+Fast Moving Consumer Goods,2024,34,A
+Fast Moving Consumer Goods,2025,36,A
+Fast Moving Consumer Goods,2026,33,A
+Forest Materials,2018,1,A
+Forest Materials,2019,1,A
+Forest Materials,2020,1,A
+Forest Materials,2021,1,A
+Forest Materials,2022,1,A
+Forest Materials,2023,1,A
+Forest Materials,2024,1,A
+Forest Materials,2025,1,A
+Forest Materials,2026,1,A
+Healthcare,2018,29,A
+Healthcare,2019,33,A
+Healthcare,2020,33,A
+Healthcare,2021,33,A
+Healthcare,2022,38,A
+Healthcare,2023,40,A
+Healthcare,2024,45,A
+Healthcare,2025,51,A
+Healthcare,2026,54,A
+Information Technology,2018,14,A
+Information Technology,2019,17,A
+Information Technology,2020,17,A
+Information Technology,2021,20,A
+Information Technology,2022,23,A
+Information Technology,2023,27,A
+Information Technology,2024,27,A
+Information Technology,2025,28,A
+Information Technology,2026,27,A
+Media Entertainment & Publication,2018,6,A
+Media Entertainment & Publication,2019,7,A
+Media Entertainment & Publication,2020,7,A
+Media Entertainment & Publication,2021,6,A
+Media Entertainment & Publication,2022,6,A
+Media Entertainment & Publication,2023,4,A
+Media Entertainment & Publication,2024,4,A
+Media Entertainment & Publication,2025,5,A
+Media Entertainment & Publication,2026,5,A
+Metals & Mining,2018,17,A
+Metals & Mining,2019,17,A
+Metals & Mining,2020,16,A
+Metals & Mining,2021,16,A
+Metals & Mining,2022,17,A
+Metals & Mining,2023,18,A
+Metals & Mining,2024,17,A
+Metals & Mining,2025,21,A
+Metals & Mining,2026,22,A
+Oil Gas & Consumable Fuels,2018,11,A
+Oil Gas & Consumable Fuels,2019,10,A
+Oil Gas & Consumable Fuels,2020,9,A
+Oil Gas & Consumable Fuels,2021,13,A
+Oil Gas & Consumable Fuels,2022,14,A
+Oil Gas & Consumable Fuels,2023,15,A
+Oil Gas & Consumable Fuels,2024,15,A
+Oil Gas & Consumable Fuels,2025,15,A
+Oil Gas & Consumable Fuels,2026,13,A
+Power,2018,12,A
+Power,2019,12,A
+Power,2020,13,A
+Power,2021,15,A
+Power,2022,14,A
+Power,2023,17,A
+Power,2024,15,A
+Power,2025,12,A
+Power,2026,16,A
+Realty,2018,8,A
+Realty,2019,10,A
+Realty,2020,10,A
+Realty,2021,11,A
+Realty,2022,12,A
+Realty,2023,13,A
+Realty,2024,14,A
+Realty,2025,15,A
+Realty,2026,14,A
+Services,2018,10,A
+Services,2019,10,A
+Services,2020,8,A
+Services,2021,9,A
+Services,2022,10,A
+Services,2023,11,A
+Services,2024,12,A
+Services,2025,13,A
+Services,2026,16,A
+Telecommunication,2018,6,A
+Telecommunication,2019,6,A
+Telecommunication,2020,6,A
+Telecommunication,2021,6,A
+Telecommunication,2022,7,A
+Telecommunication,2023,8,A
+Telecommunication,2024,8,A
+Telecommunication,2025,9,A
+Telecommunication,2026,10,A
+Textiles,2018,8,A
+Textiles,2019,9,A
+Textiles,2020,9,A
+Textiles,2021,7,A
+Textiles,2022,11,A
+Textiles,2023,10,A
+Textiles,2024,11,A
+Textiles,2025,11,A
+Textiles,2026,11,A
+Utilities,2018,1,A
+Utilities,2019,1,A
+Utilities,2020,1,A
+Utilities,2021,1,A
+Utilities,2022,2,A
+Utilities,2024,2,A
+Utilities,2025,2,A
+Utilities,2026,3,A
+Automobile and Auto Components,2019,2,B
+Automobile and Auto Components,2020,1,B
+Automobile and Auto Components,2021,4,B
+Automobile and Auto Components,2022,5,B
+Automobile and Auto Components,2023,8,B
+Automobile and Auto Components,2024,4,B
+Automobile and Auto Components,2025,6,B
+Automobile and Auto Components,2026,8,B
+Capital Goods,2018,2,B
+Capital Goods,2019,5,B
+Capital Goods,2020,13,B
+Capital Goods,2021,15,B
+Capital Goods,2022,12,B
+Capital Goods,2023,15,B
+Capital Goods,2024,21,B
+Capital Goods,2025,24,B
+Capital Goods,2026,27,B
+Chemicals,2019,2,B
+Chemicals,2020,6,B
+Chemicals,2021,4,B
+Chemicals,2022,5,B
+Chemicals,2023,7,B
+Chemicals,2024,9,B
+Chemicals,2025,12,B
+Chemicals,2026,9,B
+Construction,2019,1,B
+Construction,2020,2,B
+Construction,2021,3,B
+Construction,2022,2,B
+Construction,2023,4,B
+Construction,2024,6,B
+Construction,2025,1,B
+Construction,2026,1,B
+Construction Materials,2018,2,B
+Construction Materials,2020,2,B
+Construction Materials,2021,2,B
+Construction Materials,2022,2,B
+Construction Materials,2024,2,B
+Consumer Durables,2019,3,B
+Consumer Durables,2020,3,B
+Consumer Durables,2021,2,B
+Consumer Durables,2022,4,B
+Consumer Durables,2023,5,B
+Consumer Durables,2024,8,B
+Consumer Durables,2025,6,B
+Consumer Durables,2026,9,B
+Consumer Services,2018,1,B
+Consumer Services,2019,5,B
+Consumer Services,2020,5,B
+Consumer Services,2021,3,B
+Consumer Services,2022,4,B
+Consumer Services,2023,4,B
+Consumer Services,2024,4,B
+Consumer Services,2025,7,B
+Consumer Services,2026,6,B
+Fast Moving Consumer Goods,2018,2,B
+Fast Moving Consumer Goods,2019,3,B
+Fast Moving Consumer Goods,2020,4,B
+Fast Moving Consumer Goods,2021,4,B
+Fast Moving Consumer Goods,2022,3,B
+Fast Moving Consumer Goods,2023,5,B
+Fast Moving Consumer Goods,2024,8,B
+Fast Moving Consumer Goods,2025,12,B
+Fast Moving Consumer Goods,2026,11,B
+Healthcare,2018,3,B
+Healthcare,2019,8,B
+Healthcare,2020,7,B
+Healthcare,2021,13,B
+Healthcare,2022,11,B
+Healthcare,2023,10,B
+Healthcare,2024,15,B
+Healthcare,2025,12,B
+Healthcare,2026,16,B
+Information Technology,2018,1,B
+Information Technology,2019,1,B
+Information Technology,2020,5,B
+Information Technology,2021,6,B
+Information Technology,2022,3,B
+Information Technology,2023,6,B
+Information Technology,2024,7,B
+Information Technology,2025,15,B
+Information Technology,2026,14,B
+Media Entertainment & Publication,2020,2,B
+Media Entertainment & Publication,2021,2,B
+Media Entertainment & Publication,2022,2,B
+Media Entertainment & Publication,2023,1,B
+Media Entertainment & Publication,2024,1,B
+Media Entertainment & Publication,2025,1,B
+Media Entertainment & Publication,2026,1,B
+Metals & Mining,2019,3,B
+Metals & Mining,2020,2,B
+Metals & Mining,2021,2,B
+Metals & Mining,2022,1,B
+Metals & Mining,2023,1,B
+Metals & Mining,2024,1,B
+Metals & Mining,2025,4,B
+Metals & Mining,2026,7,B
+Oil Gas & Consumable Fuels,2019,1,B
+Oil Gas & Consumable Fuels,2020,2,B
+Oil Gas & Consumable Fuels,2021,3,B
+Oil Gas & Consumable Fuels,2022,4,B
+Oil Gas & Consumable Fuels,2023,2,B
+Oil Gas & Consumable Fuels,2024,4,B
+Oil Gas & Consumable Fuels,2025,5,B
+Oil Gas & Consumable Fuels,2026,6,B
+Power,2019,2,B
+Power,2020,2,B
+Power,2021,3,B
+Power,2022,2,B
+Power,2023,2,B
+Power,2024,3,B
+Power,2026,3,B
+Realty,2019,1,B
+Realty,2020,1,B
+Realty,2022,1,B
+Realty,2023,1,B
+Realty,2024,2,B
+Realty,2025,2,B
+Realty,2026,2,B
+Services,2019,2,B
+Services,2020,1,B
+Services,2021,1,B
+Services,2022,1,B
+Services,2023,3,B
+Services,2024,3,B
+Services,2025,4,B
+Services,2026,4,B
+Telecommunication,2020,1,B
+Telecommunication,2021,1,B
+Telecommunication,2022,1,B
+Telecommunication,2023,2,B
+Telecommunication,2024,2,B
+Telecommunication,2025,1,B
+Textiles,2018,1,B
+Textiles,2019,1,B
+Textiles,2020,3,B
+Textiles,2021,3,B
+Textiles,2022,2,B
+Textiles,2023,3,B
+Textiles,2024,6,B
+Textiles,2025,5,B
+Textiles,2026,5,B
+Utilities,2025,1,B
+Utilities,2026,1,B
+Automobile and Auto Components,2019,2,C
+Automobile and Auto Components,2020,1,C
+Automobile and Auto Components,2021,4,C
+Automobile and Auto Components,2022,4,C
+Automobile and Auto Components,2023,7,C
+Automobile and Auto Components,2024,4,C
+Automobile and Auto Components,2025,6,C
+Automobile and Auto Components,2026,8,C
+Capital Goods,2018,1,C
+Capital Goods,2019,5,C
+Capital Goods,2020,13,C
+Capital Goods,2021,15,C
+Capital Goods,2022,11,C
+Capital Goods,2023,14,C
+Capital Goods,2024,19,C
+Capital Goods,2025,21,C
+Capital Goods,2026,27,C
+Chemicals,2019,2,C
+Chemicals,2020,6,C
+Chemicals,2021,4,C
+Chemicals,2022,5,C
+Chemicals,2023,7,C
+Chemicals,2024,9,C
+Chemicals,2025,11,C
+Chemicals,2026,9,C
+Construction,2019,1,C
+Construction,2020,1,C
+Construction,2021,3,C
+Construction,2022,2,C
+Construction,2023,4,C
+Construction,2024,6,C
+Construction,2025,1,C
+Construction,2026,1,C
+Construction Materials,2018,2,C
+Construction Materials,2020,2,C
+Construction Materials,2021,2,C
+Construction Materials,2022,2,C
+Construction Materials,2024,2,C
+Consumer Durables,2019,3,C
+Consumer Durables,2020,3,C
+Consumer Durables,2021,2,C
+Consumer Durables,2022,3,C
+Consumer Durables,2023,4,C
+Consumer Durables,2024,6,C
+Consumer Durables,2025,6,C
+Consumer Durables,2026,8,C
+Consumer Services,2018,1,C
+Consumer Services,2019,3,C
+Consumer Services,2020,5,C
+Consumer Services,2021,3,C
+Consumer Services,2022,3,C
+Consumer Services,2023,4,C
+Consumer Services,2024,2,C
+Consumer Services,2025,7,C
+Consumer Services,2026,6,C
+Fast Moving Consumer Goods,2018,2,C
+Fast Moving Consumer Goods,2019,3,C
+Fast Moving Consumer Goods,2020,4,C
+Fast Moving Consumer Goods,2021,4,C
+Fast Moving Consumer Goods,2022,2,C
+Fast Moving Consumer Goods,2023,5,C
+Fast Moving Consumer Goods,2024,7,C
+Fast Moving Consumer Goods,2025,12,C
+Fast Moving Consumer Goods,2026,11,C
+Healthcare,2018,2,C
+Healthcare,2019,8,C
+Healthcare,2020,7,C
+Healthcare,2021,13,C
+Healthcare,2022,10,C
+Healthcare,2023,10,C
+Healthcare,2024,13,C
+Healthcare,2025,11,C
+Healthcare,2026,16,C
+Information Technology,2019,1,C
+Information Technology,2020,5,C
+Information Technology,2021,5,C
+Information Technology,2022,3,C
+Information Technology,2023,6,C
+Information Technology,2024,6,C
+Information Technology,2025,14,C
+Information Technology,2026,14,C
+Media Entertainment & Publication,2020,2,C
+Media Entertainment & Publication,2021,2,C
+Media Entertainment & Publication,2022,2,C
+Media Entertainment & Publication,2023,1,C
+Media Entertainment & Publication,2024,1,C
+Media Entertainment & Publication,2026,1,C
+Metals & Mining,2019,3,C
+Metals & Mining,2020,2,C
+Metals & Mining,2021,2,C
+Metals & Mining,2022,1,C
+Metals & Mining,2023,1,C
+Metals & Mining,2024,1,C
+Metals & Mining,2025,4,C
+Metals & Mining,2026,7,C
+Oil Gas & Consumable Fuels,2019,1,C
+Oil Gas & Consumable Fuels,2020,1,C
+Oil Gas & Consumable Fuels,2021,3,C
+Oil Gas & Consumable Fuels,2022,4,C
+Oil Gas & Consumable Fuels,2023,2,C
+Oil Gas & Consumable Fuels,2024,4,C
+Oil Gas & Consumable Fuels,2025,5,C
+Oil Gas & Consumable Fuels,2026,6,C
+Power,2019,2,C
+Power,2020,2,C
+Power,2021,3,C
+Power,2022,2,C
+Power,2023,1,C
+Power,2024,2,C
+Power,2026,3,C
+Realty,2019,1,C
+Realty,2020,1,C
+Realty,2022,1,C
+Realty,2023,1,C
+Realty,2024,2,C
+Realty,2025,2,C
+Realty,2026,2,C
+Services,2019,2,C
+Services,2020,1,C
+Services,2021,1,C
+Services,2022,1,C
+Services,2023,2,C
+Services,2024,2,C
+Services,2025,4,C
+Services,2026,4,C
+Telecommunication,2020,1,C
+Telecommunication,2021,1,C
+Telecommunication,2022,1,C
+Telecommunication,2023,2,C
+Telecommunication,2024,2,C
+Telecommunication,2025,1,C
+Textiles,2018,1,C
+Textiles,2019,1,C
+Textiles,2020,3,C
+Textiles,2021,3,C
+Textiles,2022,2,C
+Textiles,2023,3,C
+Textiles,2024,6,C
+Textiles,2025,5,C
+Textiles,2026,5,C
+Utilities,2025,1,C
+Utilities,2026,1,C

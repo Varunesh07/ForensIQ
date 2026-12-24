@@ -1,0 +1,763 @@
+[
+  {
+    "id": "ITC_2025",
+    "industry": "",
+    "inputs_INR_crore": {
+      "revenue_from_operations": 74236.07,
+      "profit_for_year": 15103.76,
+      "total_assets": 84009.2,
+      "cfo": 16751.01,
+      "prev_sales": 70105.29,
+      "prev_assets": 87327.6
+    },
+    "features": {
+      "sales_growth": 0.058922514977,
+      "net_margin": 0.203455813326,
+      "asset_growth": -0.037999441185,
+      "ocf_assets": 0.19939494722,
+      "accruals": -0.019228210169
+    },
+    "provenance": {
+      "basis": "standalone",
+      "status": "manual",
+      "later": false,
+      "review_scope": false,
+      "corrected": false,
+      "qc_flags": "cross_year_conflict",
+      "pages": "BS:158 PL:159 CF:162",
+      "thin_sales": false,
+      "other_income_dominates": false
+    },
+    "quality": "Hold financial alert. Total profit differs from the issuer statement.",
+    "verification": {
+      "match": 5,
+      "mismatch": 1
+    },
+    "sources": [
+      {
+        "field": "revenue_from_operations",
+        "edition": "original",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_26624_ITC_2024_2025_A_27062025150548.pdf",
+        "page": 159.0
+      },
+      {
+        "field": "profit_for_year",
+        "edition": "original",
+        "result": "mismatch",
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_26624_ITC_2024_2025_A_27062025150548.pdf",
+        "page": 159.0
+      },
+      {
+        "field": "total_assets",
+        "edition": "original",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/corporate/ITC_22052025181810_SE_Results_.pdf",
+        "page": 7.0
+      },
+      {
+        "field": "cfo",
+        "edition": "original",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_26624_ITC_2024_2025_A_27062025150548.pdf",
+        "page": 162.0
+      },
+      {
+        "field": "prev_sales",
+        "edition": "original",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/corporate/ITC_28062024113053_SE_ReportandAccounts_.pdf",
+        "page": 201.0
+      },
+      {
+        "field": "prev_assets",
+        "edition": "original",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/corporate/ITC_28062024113053_SE_ReportandAccounts_.pdf",
+        "page": 200.0
+      }
+    ],
+    "assessment": "Original scores below are affected by a confirmed extraction error.",
+    "next_step": "Check the total PAT line, split continuing operations and rebase sales before review.",
+    "scores": {
+      "Huber_weak": {
+        "score": -0.075938144715,
+        "rank": 461,
+        "above_cut": false
+      },
+      "IF_signed": {
+        "score": 0.408891435665,
+        "rank": 256,
+        "above_cut": false
+      },
+      "IQR_risk_mean": {
+        "score": 0.07177121893,
+        "rank": 261,
+        "above_cut": false
+      },
+      "MAD_risk_mean": {
+        "score": 0.269054180681,
+        "rank": 321,
+        "above_cut": false
+      },
+      "Tail_risk_mean": {
+        "score": 0.143187066975,
+        "rank": 360,
+        "above_cut": false
+      },
+      "Z_risk_mean": {
+        "score": 0.018408745354,
+        "rank": 421,
+        "above_cut": false
+      }
+    },
+    "training_context": {
+      "peer_n": 44,
+      "peer_local": true,
+      "peer_sales_growth": 0.057697396531,
+      "peer_net_margin": 0.13450254638,
+      "peer_asset_growth": 0.054105090661,
+      "peer_ocf_assets": 0.149105989197,
+      "peer_accruals": -0.017936113687,
+      "history_n": 2,
+      "history_local": false,
+      "history_sales_growth": 0.080876188227,
+      "history_net_margin": 0.091239334212,
+      "history_asset_growth": 0.095812850947,
+      "history_ocf_assets": 0.101953840823,
+      "history_accruals": -0.024279659575,
+      "median_sales_growth": 0.080876188227,
+      "median_net_margin": 0.091239334212,
+      "median_asset_growth": 0.095812850947,
+      "median_ocf_assets": 0.101953840823,
+      "median_accruals": -0.024279659575
+    },
+    "signed_deviation": {
+      "Z": {
+        "sales_growth": -0.108605730069,
+        "net_margin": 0.058907607718,
+        "asset_growth": -0.539476648415,
+        "ocf_assets": 1.059155017634,
+        "accruals": 0.03313611905
+      },
+      "MAD": {
+        "sales_growth": -0.128846240825,
+        "net_margin": 1.265998995256,
+        "asset_growth": -1.226091343471,
+        "ocf_assets": 1.198794866577,
+        "accruals": 0.079271908147
+      },
+      "IQR": {
+        "sales_growth": 0.0,
+        "net_margin": 0.358856094649,
+        "asset_growth": -0.430973513225,
+        "ocf_assets": 0.378656908022,
+        "accruals": 0.0
+      },
+      "Tail": {
+        "sales_growth": -0.124711316397,
+        "net_margin": 0.646651270208,
+        "asset_growth": -0.80831408776,
+        "ocf_assets": 0.729792147806,
+        "accruals": 0.069284064665
+      },
+      "peer": {
+        "sales_growth": 0.013634279103,
+        "net_margin": 0.649210047008,
+        "asset_growth": -1.054689599382,
+        "ocf_assets": 0.493165335782,
+        "accruals": -0.016109658775
+      },
+      "history": {
+        "sales_growth": -0.128846240825,
+        "net_margin": 1.265998995256,
+        "asset_growth": -1.226091343471,
+        "ocf_assets": 1.198794866577,
+        "accruals": 0.079271908147
+      }
+    },
+    "Huber": {
+      "observed": 0.19939494722,
+      "expected": 0.123456802505,
+      "residual": 0.075938144715
+    },
+    "IF_score_drop_at_median": {
+      "sales_growth": -0.000766586487,
+      "net_margin": 0.00423676908,
+      "asset_growth": 0.023423052719,
+      "ocf_assets": 0.011598266063,
+      "accruals": 0.0002799672
+    },
+    "interpretation": "Operating cash/assets 19.94% versus Huber 12.35%. Profit less operating cash is INR -1,647.25 crore. Replacing asset_growth alone by its training median changes the forest score by -0.0234. This is a sensitivity check."
+  },
+  {
+    "id": "GRSE_2024",
+    "industry": "",
+    "inputs_INR_crore": {
+      "revenue_from_operations": 3592.6423,
+      "profit_for_year": 357.2677,
+      "total_assets": 10251.9091,
+      "cfo": -706.8934,
+      "prev_sales": 2561.1451,
+      "prev_assets": 10775.9328
+    },
+    "features": {
+      "sales_growth": 0.402748442484,
+      "net_margin": 0.099444272534,
+      "asset_growth": -0.048629080166,
+      "ocf_assets": -0.068952367125,
+      "accruals": 0.101214485544
+    },
+    "provenance": {
+      "basis": "standalone",
+      "status": "pass",
+      "later": false,
+      "review_scope": false,
+      "corrected": false,
+      "qc_flags": null,
+      "pages": "BS:150 PL:151 CF:152",
+      "thin_sales": false,
+      "other_income_dominates": false
+    },
+    "quality": "No confirmed mismatch in available checks",
+    "verification": {
+      "match": 6
+    },
+    "sources": [
+      {
+        "field": "revenue_from_operations",
+        "edition": "original",
+        "result": "match",
+        "url": "https://grse.in/annual-reports/Annual_Report_2023_24_English.pdf",
+        "page": 149.0
+      },
+      {
+        "field": "profit_for_year",
+        "edition": "original",
+        "result": "match",
+        "url": "https://grse.in/annual-reports/Annual_Report_2023_24_English.pdf",
+        "page": 149.0
+      },
+      {
+        "field": "total_assets",
+        "edition": "original",
+        "result": "match",
+        "url": "https://grse.in/annual-reports/Annual_Report_2023_24_English.pdf",
+        "page": 148.0
+      },
+      {
+        "field": "cfo",
+        "edition": "original",
+        "result": "match",
+        "url": "https://grse.in/annual-reports/Annual_Report_2023_24_English.pdf",
+        "page": 150.0
+      },
+      {
+        "field": "prev_sales",
+        "edition": "comparative",
+        "result": "match",
+        "url": "https://grse.in/annual-reports/Annual_Report_2023_24_English.pdf",
+        "page": 149.0
+      },
+      {
+        "field": "prev_assets",
+        "edition": "comparative",
+        "result": "match",
+        "url": "https://grse.in/annual-reports/Annual_Report_2023_24_English.pdf",
+        "page": 148.0
+      }
+    ],
+    "assessment": "Financially valid unusual behaviour — Inventory absorbed INR 106593.65 lakh on p150 while earnings stayed positive",
+    "next_step": "Trace ship milestones and subsequent inventory conversion",
+    "scores": {
+      "Huber_weak": {
+        "score": 0.173160447232,
+        "rank": 7,
+        "above_cut": true
+      },
+      "IF_signed": {
+        "score": 0.5697007849,
+        "rank": 22,
+        "above_cut": true
+      },
+      "IQR_risk_mean": {
+        "score": 0.575197222127,
+        "rank": 69,
+        "above_cut": true
+      },
+      "MAD_risk_mean": {
+        "score": 1.210724490316,
+        "rank": 71,
+        "above_cut": true
+      },
+      "Tail_risk_mean": {
+        "score": 0.556120092379,
+        "rank": 52,
+        "above_cut": true
+      },
+      "Z_risk_mean": {
+        "score": 0.77801919266,
+        "rank": 30,
+        "above_cut": true
+      }
+    },
+    "training_context": {
+      "peer_n": 72,
+      "peer_local": true,
+      "peer_sales_growth": 0.073255307907,
+      "peer_net_margin": 0.063018110459,
+      "peer_asset_growth": 0.093976074905,
+      "peer_ocf_assets": 0.100729124765,
+      "peer_accruals": -0.026534139591,
+      "history_n": 1,
+      "history_local": false,
+      "history_sales_growth": 0.080876188227,
+      "history_net_margin": 0.091239334212,
+      "history_asset_growth": 0.095812850947,
+      "history_ocf_assets": 0.101953840823,
+      "history_accruals": -0.024279659575,
+      "median_sales_growth": 0.080876188227,
+      "median_net_margin": 0.091239334212,
+      "median_asset_growth": 0.095812850947,
+      "median_ocf_assets": 0.101953840823,
+      "median_accruals": -0.024279659575
+    },
+    "signed_deviation": {
+      "Z": {
+        "sales_growth": 0.228444719101,
+        "net_margin": 0.052106006268,
+        "asset_growth": -0.572335639528,
+        "ocf_assets": -2.023245493058,
+        "accruals": 1.586299744872
+      },
+      "MAD": {
+        "sales_growth": 1.889070203164,
+        "net_margin": 0.092566116444,
+        "asset_growth": -1.323488287594,
+        "ocf_assets": -2.102618620922,
+        "accruals": 1.969367511048
+      },
+      "IQR": {
+        "sales_growth": 0.794029295792,
+        "net_margin": 0.0,
+        "asset_growth": -0.502422106959,
+        "ocf_assets": -1.104015231596,
+        "accruals": 0.977941583249
+      },
+      "Tail": {
+        "sales_growth": 0.812933025404,
+        "net_margin": 0.092378752887,
+        "asset_growth": -0.868360277136,
+        "ocf_assets": -0.974595842956,
+        "accruals": 0.900692840647
+      },
+      "peer": {
+        "sales_growth": 1.325693276824,
+        "net_margin": 0.52653468046,
+        "asset_growth": -1.484157729961,
+        "ocf_assets": -1.720510314845,
+        "accruals": 1.329860577897
+      },
+      "history": {
+        "sales_growth": 1.889070203164,
+        "net_margin": 0.092566116444,
+        "asset_growth": -1.323488287594,
+        "ocf_assets": -2.102618620922,
+        "accruals": 1.969367511048
+      }
+    },
+    "Huber": {
+      "observed": -0.068952367125,
+      "expected": 0.104208080107,
+      "residual": -0.173160447232
+    },
+    "IF_score_drop_at_median": {
+      "sales_growth": 0.014021496254,
+      "net_margin": 0.002071196814,
+      "asset_growth": 0.0411477507,
+      "ocf_assets": 0.082648874591,
+      "accruals": 0.033865998311
+    },
+    "interpretation": "Operating cash/assets -6.90% versus Huber 10.42%. Profit less operating cash is INR 1,064.16 crore. Replacing ocf_assets alone by its training median changes the forest score by -0.0826. This is a sensitivity check."
+  },
+  {
+    "id": "E2E_2025",
+    "industry": "",
+    "inputs_INR_crore": {
+      "revenue_from_operations": 163.9608,
+      "profit_for_year": 47.4943,
+      "total_assets": 2580.7416,
+      "cfo": 88.4663,
+      "prev_sales": 94.4636,
+      "prev_assets": 255.2356
+    },
+    "features": {
+      "sales_growth": 0.735703487904,
+      "net_margin": 0.289668628111,
+      "asset_growth": 9.111213326041,
+      "ocf_assets": 0.034279410228,
+      "accruals": -0.028894449504
+    },
+    "provenance": {
+      "basis": "standalone",
+      "status": "manual",
+      "later": false,
+      "review_scope": false,
+      "corrected": false,
+      "qc_flags": null,
+      "pages": "BS:107 PL:108 CF:110",
+      "thin_sales": false,
+      "other_income_dominates": false
+    },
+    "quality": "No confirmed mismatch in available checks",
+    "verification": {
+      "match": 6
+    },
+    "sources": [
+      {
+        "field": "revenue_from_operations",
+        "edition": "reproduced FY25 statement in later filing",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/content/equities/PD_E2E_260226.pdf",
+        "page": 37.0
+      },
+      {
+        "field": "profit_for_year",
+        "edition": "reproduced FY25 statement in later filing",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/content/equities/PD_E2E_260226.pdf",
+        "page": 37.0
+      },
+      {
+        "field": "total_assets",
+        "edition": "original",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/corporate/E2E_17042025135220_Signed_Outcome_17042025.pdf",
+        "page": 3.0
+      },
+      {
+        "field": "cfo",
+        "edition": "original",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/corporate/E2E_17042025135220_Signed_Outcome_17042025.pdf",
+        "page": 4.0
+      },
+      {
+        "field": "prev_sales",
+        "edition": "reproduced FY25 statement in later filing",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/content/equities/PD_E2E_260226.pdf",
+        "page": 37.0
+      },
+      {
+        "field": "prev_assets",
+        "edition": "comparative",
+        "result": "match",
+        "url": "https://nsearchives.nseindia.com/corporate/E2E_17042025135220_Signed_Outcome_17042025.pdf",
+        "page": 3.0
+      }
+    ],
+    "assessment": "Explained legitimate business event — Preferential issues of INR 40565.63 and 107927.80 lakh help explain balance sheet expansion in the April 17 results p2",
+    "next_step": "Bridge the remaining growth to liabilities and check deployment of proceeds",
+    "scores": {
+      "Huber_weak": {
+        "score": 0.091200465238,
+        "rank": 75,
+        "above_cut": true
+      },
+      "IF_signed": {
+        "score": 0.57267419804,
+        "rank": 19,
+        "above_cut": true
+      },
+      "IQR_risk_mean": {
+        "score": 12.705398697401,
+        "rank": 3,
+        "above_cut": true
+      },
+      "MAD_risk_mean": {
+        "score": 17.904089152318,
+        "rank": 3,
+        "above_cut": true
+      },
+      "Tail_risk_mean": {
+        "score": 0.675288683603,
+        "rank": 19,
+        "above_cut": true
+      },
+      "Z_risk_mean": {
+        "score": 5.839995314973,
+        "rank": 1,
+        "above_cut": true
+      }
+    },
+    "training_context": {
+      "peer_n": 19,
+      "peer_local": false,
+      "peer_sales_growth": 0.080876188227,
+      "peer_net_margin": 0.091239334212,
+      "peer_asset_growth": 0.095812850947,
+      "peer_ocf_assets": 0.101953840823,
+      "peer_accruals": -0.024279659575,
+      "history_n": 0,
+      "history_local": false,
+      "history_sales_growth": 0.080876188227,
+      "history_net_margin": 0.091239334212,
+      "history_asset_growth": 0.095812850947,
+      "history_ocf_assets": 0.101953840823,
+      "history_accruals": -0.024279659575,
+      "median_sales_growth": 0.080876188227,
+      "median_net_margin": 0.091239334212,
+      "median_asset_growth": 0.095812850947,
+      "median_ocf_assets": 0.101953840823,
+      "median_accruals": -0.024279659575
+    },
+    "signed_deviation": {
+      "Z": {
+        "sales_growth": 0.554838509198,
+        "net_margin": 0.064545301397,
+        "asset_growth": 27.743130270423,
+        "ocf_assets": -0.837462493845,
+        "accruals": -0.091514456442
+      },
+      "MAD": {
+        "sales_growth": 3.843185374569,
+        "net_margin": 2.238630980833,
+        "asset_growth": 82.606046905902,
+        "ocf_assets": -0.832582500286,
+        "accruals": -0.072419453098
+      },
+      "IQR": {
+        "sales_growth": 2.226240659272,
+        "net_margin": 1.085078349887,
+        "asset_growth": 60.066729947011,
+        "ocf_assets": -0.148944530833,
+        "accruals": 0.0
+      },
+      "Tail": {
+        "sales_growth": 0.937644341801,
+        "net_margin": 0.831408775982,
+        "asset_growth": 0.997690531178,
+        "ocf_assets": -0.609699769053,
+        "accruals": -0.087759815242
+      },
+      "peer": {
+        "sales_growth": 3.843185374569,
+        "net_margin": 2.238630980833,
+        "asset_growth": 82.606046905902,
+        "ocf_assets": -0.832582500286,
+        "accruals": -0.072419453098
+      },
+      "history": {
+        "sales_growth": 3.843185374569,
+        "net_margin": 2.238630980833,
+        "asset_growth": 82.606046905902,
+        "ocf_assets": -0.832582500286,
+        "accruals": -0.072419453098
+      }
+    },
+    "Huber": {
+      "observed": 0.034279410228,
+      "expected": 0.125479875467,
+      "residual": -0.091200465238
+    },
+    "IF_score_drop_at_median": {
+      "sales_growth": 0.040717946841,
+      "net_margin": 0.008974388277,
+      "asset_growth": 0.106057681801,
+      "ocf_assets": 0.018769668084,
+      "accruals": 0.003184100826
+    },
+    "interpretation": "Operating cash/assets 3.43% versus Huber 12.55%. Profit less operating cash is INR -40.97 crore. Replacing asset_growth alone by its training median changes the forest score by -0.1061. This is a sensitivity check."
+  },
+  {
+    "id": "NETWEB_2026",
+    "industry": "",
+    "inputs_INR_crore": {
+      "revenue_from_operations": 2183.563,
+      "profit_for_year": 205.816,
+      "total_assets": 2254.928,
+      "cfo": 171.492,
+      "prev_sales": 1149.021,
+      "prev_assets": 893.36
+    },
+    "features": {
+      "sales_growth": 0.900368226516,
+      "net_margin": 0.094256955261,
+      "asset_growth": 1.524097788126,
+      "ocf_assets": 0.076052095677,
+      "accruals": 0.021804866645
+    },
+    "provenance": {
+      "basis": "standalone",
+      "status": "pass",
+      "later": false,
+      "review_scope": false,
+      "corrected": false,
+      "qc_flags": null,
+      "pages": "BS:98 PL:100 CF:101",
+      "thin_sales": false,
+      "other_income_dominates": false
+    },
+    "quality": "Restated comparatives differ from prior original. Rebase before interpreting growth.",
+    "verification": {
+      "match": 6
+    },
+    "sources": [
+      {
+        "field": "revenue_from_operations",
+        "edition": "original",
+        "result": "match",
+        "url": "https://www.netwebindia.com/investors/board-meeting/2025-26/Q4/Netweb_Q4_Results.pdf",
+        "page": 6.0
+      },
+      {
+        "field": "profit_for_year",
+        "edition": "original",
+        "result": "match",
+        "url": "https://www.netwebindia.com/investors/board-meeting/2025-26/Q4/Netweb_Q4_Results.pdf",
+        "page": 6.0
+      },
+      {
+        "field": "total_assets",
+        "edition": "original",
+        "result": "match",
+        "url": "https://www.netwebindia.com/investors/board-meeting/2025-26/Q4/Netweb_Q4_Results.pdf",
+        "page": 7.0
+      },
+      {
+        "field": "cfo",
+        "edition": "original",
+        "result": "match",
+        "url": "https://www.netwebindia.com/investors/board-meeting/2025-26/Q4/Netweb_Q4_Results.pdf",
+        "page": 8.0
+      },
+      {
+        "field": "prev_sales",
+        "edition": "original",
+        "result": "match",
+        "url": "https://www.netwebindia.com/investors/board-meeting/2025-26/annual-report-2024-25.pdf",
+        "page": 95.0
+      },
+      {
+        "field": "prev_assets",
+        "edition": "original",
+        "result": "match",
+        "url": "https://www.netwebindia.com/investors/board-meeting/2025-26/annual-report-2024-25.pdf",
+        "page": 95.0
+      }
+    ],
+    "assessment": "Financially valid unusual behaviour — Strong sales and asset growth persists after FIFO to weighted average restatement p9",
+    "next_step": "Rebase prior assets to INR 8922.09 million in a comparable series",
+    "scores": {
+      "Huber_weak": {
+        "score": 0.024222570201,
+        "rank": 205,
+        "above_cut": false
+      },
+      "IF_signed": {
+        "score": 0.546942651951,
+        "rank": 35,
+        "above_cut": true
+      },
+      "IQR_risk_mean": {
+        "score": 2.41009623511,
+        "rank": 6,
+        "above_cut": true
+      },
+      "MAD_risk_mean": {
+        "score": 3.794511631185,
+        "rank": 6,
+        "above_cut": true
+      },
+      "Tail_risk_mean": {
+        "score": 0.556120092379,
+        "rank": 53,
+        "above_cut": true
+      },
+      "Z_risk_mean": {
+        "score": 1.195462308987,
+        "rank": 8,
+        "above_cut": true
+      }
+    },
+    "training_context": {
+      "peer_n": 19,
+      "peer_local": false,
+      "peer_sales_growth": 0.080876188227,
+      "peer_net_margin": 0.091239334212,
+      "peer_asset_growth": 0.095812850947,
+      "peer_ocf_assets": 0.101953840823,
+      "peer_accruals": -0.024279659575,
+      "history_n": 0,
+      "history_local": false,
+      "history_sales_growth": 0.080876188227,
+      "history_net_margin": 0.091239334212,
+      "history_asset_growth": 0.095812850947,
+      "history_ocf_assets": 0.101953840823,
+      "history_accruals": -0.024279659575,
+      "median_sales_growth": 0.080876188227,
+      "median_net_margin": 0.091239334212,
+      "median_asset_growth": 0.095812850947,
+      "median_ocf_assets": 0.101953840823,
+      "median_accruals": -0.024279659575
+    },
+    "signed_deviation": {
+      "Z": {
+        "sales_growth": 0.716258343107,
+        "net_margin": 0.051766793288,
+        "asset_growth": 4.289373989299,
+        "ocf_assets": -0.357636014968,
+        "accruals": 0.562276404274
+      },
+      "MAD": {
+        "sales_growth": 4.809603719456,
+        "net_margin": 0.034044065953,
+        "asset_growth": 13.087047307717,
+        "ocf_assets": -0.318663039291,
+        "accruals": 0.723200023507
+      },
+      "IQR": {
+        "sales_growth": 2.934548621708,
+        "net_margin": 0.0,
+        "asset_growth": 9.068879821514,
+        "ocf_assets": 0.0,
+        "accruals": 0.047052732328
+      },
+      "Tail": {
+        "sales_growth": 0.960739030023,
+        "net_margin": 0.046189376443,
+        "asset_growth": 0.993071593533,
+        "ocf_assets": -0.230946882217,
+        "accruals": 0.549653579677
+      },
+      "peer": {
+        "sales_growth": 4.809603719456,
+        "net_margin": 0.034044065953,
+        "asset_growth": 13.087047307717,
+        "ocf_assets": -0.318663039291,
+        "accruals": 0.723200023507
+      },
+      "history": {
+        "sales_growth": 4.809603719456,
+        "net_margin": 0.034044065953,
+        "asset_growth": 13.087047307717,
+        "ocf_assets": -0.318663039291,
+        "accruals": 0.723200023507
+      }
+    },
+    "Huber": {
+      "observed": 0.076052095677,
+      "expected": 0.100274665877,
+      "residual": -0.024222570201
+    },
+    "IF_score_drop_at_median": {
+      "sales_growth": 0.055600337438,
+      "net_margin": -0.001452934215,
+      "asset_growth": 0.112697088384,
+      "ocf_assets": 0.003370343587,
+      "accruals": -0.003365719832
+    },
+    "interpretation": "Operating cash/assets 7.61% versus Huber 10.03%. Profit less operating cash is INR 34.32 crore. Replacing asset_growth alone by its training median changes the forest score by -0.1127. This is a sensitivity check."
+  }
+]

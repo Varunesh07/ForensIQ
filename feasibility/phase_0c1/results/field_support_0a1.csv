@@ -1,0 +1,15 @@
+field,populated,higher,higher_zero,higher_negative,verified_higher
+capex,858,842,5,825,2
+cfo,1082,1082,0,91,6
+current_borrowings,693,655,75,0,0
+finance_costs,1067,1056,4,0,0
+inventories,905,899,10,0,2
+non_current_borrowings,564,558,71,0,0
+profit_before_tax,1081,1077,1,55,0
+profit_for_year,1082,1082,1,55,5
+revenue_from_operations,1082,1082,0,0,5
+total_assets,1082,1082,0,0,6
+total_current_assets,704,692,0,0,4
+total_current_liabilities,703,694,0,0,5
+total_equity,810,806,0,2,0
+trade_receivables,916,881,29,0,3

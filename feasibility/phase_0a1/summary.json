@@ -1,0 +1,372 @@
+{
+  "A": {
+    "rows": 3394,
+    "firms": 527,
+    "pass_old": 865,
+    "manual_old": 2529,
+    "unusable_old": 0,
+    "prior_manual_list": 795,
+    "median_peers_ex_self": 14.0,
+    "groups_at_least_10": 128,
+    "groups": 179,
+    "extreme": 188,
+    "any_flag": 2314,
+    "corrected": 9,
+    "either_row_flag": 2965,
+    "any_selected_future": 447,
+    "prior_list_firms": 113,
+    "nse500_firms": 345,
+    "year_counts": {
+      "2018": 299,
+      "2019": 321,
+      "2020": 331,
+      "2021": 348,
+      "2022": 374,
+      "2023": 398,
+      "2024": 421,
+      "2025": 444,
+      "2026": 458
+    },
+    "entirely_new": 1091,
+    "prior_both_pass": 211,
+    "feature_counts": {
+      "sales_growth": 3375,
+      "net_margin": 3394,
+      "asset_growth": 3360,
+      "ocf_assets": 3394,
+      "accruals": 3360,
+      "current_ratio": 2073
+    }
+  },
+  "B": {
+    "rows": 683,
+    "firms": 238,
+    "pass_old": 313,
+    "manual_old": 370,
+    "unusable_old": 0,
+    "prior_manual_list": 188,
+    "median_peers_ex_self": 2.0,
+    "groups_at_least_10": 18,
+    "groups": 144,
+    "extreme": 24,
+    "any_flag": 349,
+    "corrected": 2,
+    "either_row_flag": 550,
+    "any_selected_future": 39,
+    "prior_list_firms": 58,
+    "nse500_firms": 163,
+    "year_counts": {
+      "2018": 12,
+      "2019": 40,
+      "2020": 62,
+      "2021": 71,
+      "2022": 65,
+      "2023": 79,
+      "2024": 106,
+      "2025": 118,
+      "2026": 130
+    },
+    "entirely_new": 194,
+    "prior_both_pass": 111,
+    "feature_counts": {
+      "sales_growth": 683,
+      "net_margin": 683,
+      "asset_growth": 683,
+      "ocf_assets": 683,
+      "accruals": 683,
+      "current_ratio": 683
+    }
+  },
+  "C": {
+    "rows": 644,
+    "firms": 229,
+    "pass_old": 312,
+    "manual_old": 332,
+    "unusable_old": 0,
+    "prior_manual_list": 180,
+    "median_peers_ex_self": 2.0,
+    "groups_at_least_10": 18,
+    "groups": 142,
+    "extreme": 23,
+    "any_flag": 312,
+    "corrected": 2,
+    "either_row_flag": 511,
+    "any_selected_future": 0,
+    "prior_list_firms": 57,
+    "nse500_firms": 158,
+    "year_counts": {
+      "2018": 9,
+      "2019": 38,
+      "2020": 60,
+      "2021": 70,
+      "2022": 59,
+      "2023": 74,
+      "2024": 94,
+      "2025": 111,
+      "2026": 129
+    },
+    "entirely_new": 182,
+    "prior_both_pass": 111,
+    "feature_counts": {
+      "sales_growth": 644,
+      "net_margin": 644,
+      "asset_growth": 644,
+      "ocf_assets": 644,
+      "accruals": 644,
+      "current_ratio": 644
+    }
+  },
+  "universe": {
+    "equity_rows": 2658,
+    "equity_match": 1267,
+    "total_rows": 751,
+    "industry_match": 689,
+    "micro_match": 224,
+    "index500": 465,
+    "manual": 120,
+    "included": 579,
+    "new_firms": 459,
+    "standalone": 4522,
+    "standalone_firms": 572,
+    "consolidated": 4193
+  },
+  "scale": {
+    "quarantine": 1480,
+    "firms": 391,
+    "corrections": 33,
+    "gland_json": [
+      700.935,
+      604.93,
+      791.287,
+      367.893,
+      1135.969,
+      0.0011,
+      0.0011
+    ]
+  },
+  "verification": {
+    "comparative": {
+      "absent": 4,
+      "match": 69,
+      "mismatch": 17
+    },
+    "own": {
+      "absent": 5,
+      "match": 87,
+      "mismatch": 27
+    }
+  },
+  "repair_rows": 18376,
+  "ledger": "68668228e0021883a29b050a1a218d8ffd32f008fadbc4d5a852cb20a1aadad1",
+  "ledger_part2": "7353dc76a810dec26f2e0749d37955a218337201bba8b03f9a815c37034330a6",
+  "verification_firms": 16,
+  "verification_years": 33,
+  "verification_status": {
+    "manual": {
+      "absent": 9,
+      "match": 105,
+      "mismatch": 38
+    },
+    "pass": {
+      "absent": 0,
+      "match": 51,
+      "mismatch": 6
+    }
+  },
+  "file_count": 15,
+  "manual_standalone": 1021,
+  "repair_fields": {
+    "filled_from_next_prior": 72039,
+    "differs_from_next_report_prior": 65310,
+    "conflict_unresolved": 16715,
+    "replaced_from_next_prior": 13971,
+    "source_report": 2467
+  },
+  "listing_conflicts": 0,
+  "B_all_inputs_original": 2,
+  "B_repaired": 39,
+  "fixed_five": {
+    "B": {
+      "rows": 1082,
+      "firms": 335
+    },
+    "C": {
+      "rows": 1044,
+      "firms": 329
+    }
+  },
+  "brsr": {
+    "rows": 234501,
+    "NIC_token_symbols": 1057,
+    "unclassified_with_NIC": 488
+  },
+  "micro_rows": 251,
+  "micro_absent_total": 0,
+  "micro_sector_conflicts": 0,
+  "universe_reasons": {
+    "included": 579,
+    "no index classification": 578,
+    "financial services": 108,
+    "no equity match": 3,
+    "diversified unresolved": 1,
+    "specialist template": 1
+  },
+  "class_counts": {
+    "A": {
+      "industry": 20,
+      "years": 9,
+      "micro_only": 1091,
+      "duplicate_key": 0
+    },
+    "B": {
+      "industry": 19,
+      "years": 9,
+      "micro_only": 194,
+      "duplicate_key": 0
+    },
+    "C": {
+      "industry": 19,
+      "years": 9,
+      "micro_only": 182,
+      "duplicate_key": 0
+    },
+    "fixed_five_B": {
+      "industry": 19,
+      "years": 9,
+      "micro_only": 310,
+      "duplicate_key": 0
+    },
+    "fixed_five_C": {
+      "industry": 19,
+      "years": 9,
+      "micro_only": 298,
+      "duplicate_key": 0
+    }
+  },
+  "selected_quarantine": 600,
+  "expanded_own": {
+    "match": 36
+  },
+  "quality_B_checks": {
+    "comparative": {
+      "match": 29,
+      "mismatch": 1
+    },
+    "own": {
+      "match": 55,
+      "mismatch": 10
+    }
+  },
+  "source_vintages": {
+    "comparative": 90,
+    "own": 119
+  },
+  "verified_industries": 8,
+  "control_mismatches": [
+    {
+      "symbol": "INDIGO",
+      "fy_end_year": 2018,
+      "field": "cfo"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "fy_end_year": 2024,
+      "field": "total_current_assets"
+    },
+    {
+      "symbol": "INDIGO",
+      "fy_end_year": 2018,
+      "field": "cfi"
+    },
+    {
+      "symbol": "INDIGO",
+      "fy_end_year": 2018,
+      "field": "cff"
+    },
+    {
+      "symbol": "INDIGO",
+      "fy_end_year": 2018,
+      "field": "net_change_in_cash"
+    },
+    {
+      "symbol": "INDIGO",
+      "fy_end_year": 2018,
+      "field": "capex"
+    }
+  ],
+  "old_overlap": {
+    "A": 617,
+    "B": 172,
+    "C": 165,
+    "fixed_five_B": 263,
+    "fixed_five_C": 259
+  },
+  "b_cluster": {
+    "1": 66,
+    "2": 61,
+    "3": 35,
+    "4": 29,
+    "5": 21,
+    "6": 17,
+    "7": 5,
+    "8": 4
+  },
+  "five_min_history_loss": 409,
+  "old_both_pass_b": 111,
+  "raw_commit": "51a6909436220536e7aedf91bcf1d3624b80776c",
+  "license": "PhdSatyam/Phddata CC BY 4.0. Separate exchange and issuer terms.",
+  "raw_files_size_checked": 2537,
+  "B_checked_core": {
+    "comparative": {
+      "match": 30
+    },
+    "own": {
+      "match": 54
+    }
+  },
+  "B_all_inputs_any_vintage": 9,
+  "confirmed_corrections": {
+    "current bucket rather than noncurrent": 7,
+    "discontinued profit selected instead of total": 1,
+    "printed INR million": 23,
+    "wrong year column": 2
+  },
+  "confidence": {
+    "comparative only": 7,
+    "high for linked edition": 26
+  },
+  "all_ledger_firms": 8,
+  "micro_own_checks": 5,
+  "gl_scale_fields": [
+    "cff",
+    "cfi",
+    "capex",
+    "cfo"
+  ],
+  "C_entire_rows_no_exposure": 133,
+  "B_median_other": 2.0,
+  "source_cells_total": 209,
+  "panel_input_checks": "Only displayed issuer cells were compared. Some overlap the correction set.",
+  "source_evidence": {
+    "pdfs": 15,
+    "web_transcriptions": 7
+  },
+  "margin_context": {
+    "fixed_five_B": {
+      "needing_review": 14,
+      "unknown_other_income": 1
+    },
+    "fixed_five_C": {
+      "needing_review": 12,
+      "unknown_other_income": 1
+    },
+    "dataset_B": {
+      "needing_review": 9,
+      "unknown_other_income": 0
+    },
+    "dataset_C": {
+      "needing_review": 9,
+      "unknown_other_income": 0
+    }
+  }
+}

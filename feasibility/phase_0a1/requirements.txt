@@ -1,0 +1,6 @@
+﻿matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+requests==2.34.2
+# Only needed to inspect the archived PDFs or regenerate the evidence page
+pymupdf==2.3

@@ -1,0 +1,2990 @@
+[
+  {
+    "id": "E2E_2025",
+    "selection": "agreement",
+    "stat": [
+      {
+        "id": "E2E_2025",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.7357034879043358,
+        "deviation": 0.5548385091978009,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "E2E_2025",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.2896686281111095,
+        "deviation": 0.0645453013968109,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "E2E_2025",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 9.111213326040724,
+        "deviation": 27.743130270422522,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "E2E_2025",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.03427941022843977,
+        "deviation": -0.837462493845374,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "E2E_2025",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": -0.02889444950403692,
+        "deviation": -0.09151445644249062,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "low",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.03427941022843977,
+      "expected": 0.027417642806138592,
+      "residual": 0.006861767422301178,
+      "predictors": {
+        "sales_growth": 0.7357034879043358,
+        "asset_growth": 9.111213326040724,
+        "net_margin": 0.2896686281111095,
+        "asset_turnover": 0.1156291383442716
+      },
+      "interpretation": "At or above fitted cash yield"
+    },
+    "ML": [
+      {
+        "id": "E2E_2025",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.04071794684092578,
+        "value": 0.7357034879043358,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "E2E_2025",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.008974388276775325,
+        "value": 0.2896686281111095,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "E2E_2025",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.10605768180099934,
+        "value": 9.111213326040724,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "E2E_2025",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.01876966808404157,
+        "value": 0.03427941022843977,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "E2E_2025",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.0031841008255344416,
+        "value": -0.02889444950403692,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "E2E_2025",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 2.3565260418308362,
+        "value": 0.7357034879043358,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "E2E_2025",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.017866332800059177,
+        "value": 0.2896686281111095,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "E2E_2025",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 2.147563144697364,
+        "value": 9.111213326040724,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "E2E_2025",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.8824205486553688,
+        "value": 0.03427941022843977,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "E2E_2025",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.9168643633137159,
+        "value": -0.02889444950403692,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "WEBELSOLAR_2025",
+    "selection": "agreement",
+    "stat": [
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 21.25351132285608,
+        "deviation": 20.66831976090806,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.2689005974371718,
+        "deviation": 0.06318722260601822,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.45846712706735926,
+        "deviation": 0.9952312172188715,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.32511551089041596,
+        "deviation": 2.5032578982875826,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "high",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": -0.02888036105928557,
+        "deviation": -0.091332779506394,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "low",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.32511551089041596,
+      "expected": 0.10979937217730062,
+      "residual": 0.21531613871311533,
+      "predictors": {
+        "sales_growth": 21.25351132285608,
+        "asset_growth": 0.45846712706735926,
+        "net_margin": 0.2689005974371718,
+        "asset_turnover": 1.3271234949136674
+      },
+      "interpretation": "At or above fitted cash yield"
+    },
+    "ML": [
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.10745659087867881,
+        "value": 21.25351132285608,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.004658202380036891,
+        "value": 0.2689005974371718,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.04932033306721162,
+        "value": 0.45846712706735926,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.04353779773894273,
+        "value": 0.32511551089041596,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.001211427826825151,
+        "value": -0.02888036105928557,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 2.74418222656931,
+        "value": 21.25351132285608,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.013542561033167418,
+        "value": 0.2689005974371718,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 1.9082913122889413,
+        "value": 0.45846712706735926,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.03676490944625012,
+        "value": 0.32511551089041596,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "WEBELSOLAR_2025",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.00744521132425682,
+        "value": -0.02888036105928557,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "SUVEN_2025",
+    "selection": "ML-specific",
+    "stat": [
+      {
+        "id": "SUVEN_2025",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": -0.4307827827142967,
+        "deviation": -0.5886608316283659,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": -7.073499804681631,
+        "deviation": -0.41695258536040475,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "low",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": -0.050020117832009325,
+        "deviation": -0.5766357003643215,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "low",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.05858717126796022,
+        "deviation": -1.9041845474231653,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.00037449360099568285,
+        "deviation": 0.2859219462235612,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.05858717126796022,
+      "expected": -0.08018416665073749,
+      "residual": 0.021596995382777276,
+      "predictors": {
+        "sales_growth": -0.4307827827142967,
+        "asset_growth": -0.050020117832009325,
+        "net_margin": -7.073499804681631,
+        "asset_turnover": 0.008017222610186671
+      },
+      "interpretation": "At or above fitted cash yield"
+    },
+    "ML": [
+      {
+        "id": "SUVEN_2025",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.02818918062565212,
+        "value": -0.4307827827142967,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.09784658609917252,
+        "value": -7.073499804681631,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.012200745847031236,
+        "value": -0.050020117832009325,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.05016130033748434,
+        "value": -0.05858717126796022,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.003427920302754961,
+        "value": 0.00037449360099568285,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.8296024040085925,
+        "value": -0.4307827827142967,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.059090989475741214,
+        "value": -7.073499804681631,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.3870043094324002,
+        "value": -0.050020117832009325,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.21109143530698657,
+        "value": -0.05858717126796022,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "SUVEN_2025",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.36405350593363006,
+        "value": 0.00037449360099568285,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "TIPSMUSIC_2024",
+    "selection": "ML-specific",
+    "stat": [
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.29338873505470575,
+        "deviation": 0.12124006825515457,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.5263955274572845,
+        "deviation": 0.08002552608733031,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.758558576324524,
+        "deviation": 1.9228922865349454,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.687445941100699,
+        "deviation": 6.665205655593809,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "high",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": -0.3980170896307318,
+        "deviation": -4.85151965827228,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "low",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.687445941100699,
+      "expected": 0.1286799795796026,
+      "residual": 0.5587659615210965,
+      "predictors": {
+        "sales_growth": 0.29338873505470575,
+        "asset_growth": 0.758558576324524,
+        "net_margin": 0.5263955274572845,
+        "asset_turnover": 0.9089462924463577
+      },
+      "interpretation": "At or above fitted cash yield"
+    },
+    "ML": [
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.007096831826230221,
+        "value": 0.29338873505470575,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.03426201472577817,
+        "value": 0.5263955274572845,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.06486980719216362,
+        "value": 0.758558576324524,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.049135738805777596,
+        "value": 0.687445941100699,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.05974799264282771,
+        "value": -0.3980170896307318,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.08354506666051482,
+        "value": 0.29338873505470575,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.008226972629535976,
+        "value": 0.5263955274572845,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.10642016262513548,
+        "value": 0.758558576324524,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.147122850410366,
+        "value": 0.687445941100699,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "TIPSMUSIC_2024",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.17508429224284291,
+        "value": -0.3980170896307318,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "PDSL_2025",
+    "selection": "ML-specific",
+    "stat": [
+      {
+        "id": "PDSL_2025",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": -0.2714156589566975,
+        "deviation": -0.4324342170883337,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.1596491767086341,
+        "deviation": 0.056042970958624844,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.7316617066449551,
+        "deviation": 1.839747035479085,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.03337154951332516,
+        "deviation": -1.6145425751773383,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.1474643546839044,
+        "deviation": 2.182712952190448,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.03337154951332516,
+      "expected": 0.11035939311304115,
+      "residual": -0.14373094262636632,
+      "predictors": {
+        "sales_growth": -0.2714156589566975,
+        "asset_growth": 0.7316617066449551,
+        "net_margin": 0.1596491767086341,
+        "asset_turnover": 0.6586592388727638
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "PDSL_2025",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.0324751263788684,
+        "value": -0.2714156589566975,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.009056954757272973,
+        "value": 0.1596491767086341,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.0386730105898766,
+        "value": 0.7316617066449551,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.03720926223951426,
+        "value": -0.03337154951332516,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.03890078527114649,
+        "value": 0.1474643546839044,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 3.2266828226191886,
+        "value": -0.2714156589566975,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.017642155847935777,
+        "value": 0.1596491767086341,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 2.2285924981805585,
+        "value": 0.7316617066449551,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.03496569357901912,
+        "value": -0.03337154951332516,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "PDSL_2025",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.004824096491607256,
+        "value": 0.1474643546839044,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "NETWEB_2026",
+    "selection": "statistical",
+    "stat": [
+      {
+        "id": "NETWEB_2026",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.9003682265163127,
+        "deviation": 0.7162583431065609,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.09425695526073669,
+        "deviation": 0.05176679328797767,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 1.5240977881257276,
+        "deviation": 4.289373989298537,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.07605209567666905,
+        "deviation": -0.35763601496802194,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.02180486664498293,
+        "deviation": 0.5622764042744668,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.07605209567666905,
+      "expected": 0.10380663039182042,
+      "residual": -0.027754534715151366,
+      "predictors": {
+        "sales_growth": 0.9003682265163127,
+        "asset_growth": 1.5240977881257276,
+        "net_margin": 0.09425695526073669,
+        "asset_turnover": 1.3871431076191252
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "NETWEB_2026",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.055600337438129144,
+        "value": 0.9003682265163127,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": -0.001452934215086188,
+        "value": 0.09425695526073669,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.11269708838364156,
+        "value": 1.5240977881257276,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.0033703435871939025,
+        "value": 0.07605209567666905,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": -0.003365719832244096,
+        "value": 0.02180486664498293,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.2659730035942045,
+        "value": 0.9003682265163127,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.000628886027872571,
+        "value": 0.09425695526073669,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.19239067338234997,
+        "value": 1.5240977881257276,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.008999585969754012,
+        "value": 0.07605209567666905,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "NETWEB_2026",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.004540900244269066,
+        "value": 0.02180486664498293,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "NAUKRI_2024",
+    "selection": "statistical",
+    "stat": [
+      {
+        "id": "NAUKRI_2024",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.10300057583112165,
+        "deviation": -0.06539627720120163,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.34989361425107035,
+        "deviation": 0.06848357930272256,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 1.2870050696172193,
+        "deviation": 3.5564584553068377,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.028183549328118427,
+        "deviation": -0.907483260768591,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 3.232113221585934e-05,
+        "deviation": 0.2815094758024679,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.028183549328118427,
+      "expected": 0.05521167164397114,
+      "residual": -0.02702812231585271,
+      "predictors": {
+        "sales_growth": 0.10300057583112165,
+        "asset_growth": 1.2870050696172193,
+        "net_margin": 0.34989361425107035,
+        "asset_turnover": 0.1121796768489855
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "NAUKRI_2024",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": -0.0023443183654258126,
+        "value": 0.10300057583112165,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.025213046256516214,
+        "value": 0.34989361425107035,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.10103982661359706,
+        "value": 1.2870050696172193,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.019149526878872725,
+        "value": 0.028183549328118427,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": -0.005631693817955807,
+        "value": 3.232113221585934e-05,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 1.0708671414048034,
+        "value": 0.10300057583112165,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.006682255454583853,
+        "value": 0.34989361425107035,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.9632744747364009,
+        "value": 1.2870050696172193,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.36829691914252927,
+        "value": 0.028183549328118427,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "NAUKRI_2024",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.37835263406060954,
+        "value": 3.232113221585934e-05,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "TBOTEK_2026",
+    "selection": "cash residual",
+    "stat": [
+      {
+        "id": "TBOTEK_2026",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.013688854626239033,
+        "deviation": -0.15294801004043282,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.09674612513638457,
+        "deviation": 0.05192956696969414,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.026107002508612975,
+        "deviation": -0.34130688298566686,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "low",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.10997950825331335,
+        "deviation": -2.49450819629467,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.15089626476218782,
+        "deviation": 2.226969001668296,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.10997950825331335,
+      "expected": 0.09458543208317399,
+      "residual": -0.20456494033648734,
+      "predictors": {
+        "sales_growth": 0.013688854626239033,
+        "asset_growth": 0.026107002508612975,
+        "net_margin": 0.09674612513638457,
+        "asset_turnover": 0.4082813360490222
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "TBOTEK_2026",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": -0.0015245811032641443,
+        "value": 0.013688854626239033,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.000840452932254987,
+        "value": 0.09674612513638457,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.0043860510645731265,
+        "value": 0.026107002508612975,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.10644223551809073,
+        "value": -0.10997950825331335,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.07075669190451672,
+        "value": 0.15089626476218782,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.00025236031423417105,
+        "value": 0.013688854626239033,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.007587143428243443,
+        "value": 0.09674612513638457,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.002781586856570402,
+        "value": 0.026107002508612975,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.07255580607350878,
+        "value": -0.10997950825331335,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "TBOTEK_2026",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.09711518679246851,
+        "value": 0.15089626476218782,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "PTC_2024",
+    "selection": "cash residual",
+    "stat": [
+      {
+        "id": "PTC_2024",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.07518754063828292,
+        "deviation": -0.09266122511397824,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "PTC_2024",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.023051467533465486,
+        "deviation": 0.04711047010603003,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "PTC_2024",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": -0.030810848583404438,
+        "deviation": -0.517254830645936,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "low",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "PTC_2024",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.05716370177649001,
+        "deviation": -1.8878337108285688,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "PTC_2024",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.10065487317546126,
+        "deviation": 1.5790832875384289,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.05716370177649001,
+      "expected": 0.14178015894812515,
+      "residual": -0.19894386072461517,
+      "predictors": {
+        "sales_growth": 0.07518754063828292,
+        "asset_growth": -0.030810848583404438,
+        "net_margin": 0.023051467533465486,
+        "asset_turnover": 1.9254991543426851
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "PTC_2024",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.0,
+        "value": 0.07518754063828292,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "PTC_2024",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.009616007013518502,
+        "value": 0.023051467533465486,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "PTC_2024",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.03411947868608467,
+        "value": -0.030810848583404438,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "PTC_2024",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.08138694816396547,
+        "value": -0.05716370177649001,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "PTC_2024",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.048244401344670784,
+        "value": 0.10065487317546126,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "PTC_2024",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.23519221281501085,
+        "value": 0.07518754063828292,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "PTC_2024",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.004941475610768547,
+        "value": 0.023051467533465486,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "PTC_2024",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.14183828684356706,
+        "value": -0.030810848583404438,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "PTC_2024",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.003378361256589244,
+        "value": -0.05716370177649001,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "PTC_2024",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.011316576671858501,
+        "value": 0.10065487317546126,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "SMLMAH_2024",
+    "selection": "cash residual",
+    "stat": [
+      {
+        "id": "SMLMAH_2024",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.20550327738242435,
+        "deviation": 0.03508649281430317,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.04912625325954727,
+        "deviation": 0.04881557224233871,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.29464855521337086,
+        "deviation": 0.4888252135953786,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.040972317925024156,
+        "deviation": -1.7018496253373687,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.14662779741145648,
+        "deviation": 2.171925163700655,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.040972317925024156,
+      "expected": 0.13149947028227366,
+      "residual": -0.1724717882072978,
+      "predictors": {
+        "sales_growth": 0.20550327738242435,
+        "asset_growth": 0.29464855521337086,
+        "net_margin": 0.04912625325954727,
+        "asset_turnover": 2.0435988339223434
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "SMLMAH_2024",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.0022591524113260153,
+        "value": 0.20550327738242435,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.005887084463467307,
+        "value": 0.04912625325954727,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.03309463617350705,
+        "value": 0.29464855521337086,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.05185672381053541,
+        "value": -0.040972317925024156,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.05941065032938009,
+        "value": 0.14662779741145648,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.0724190609320775,
+        "value": 0.20550327738242435,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 8.04733405714139e-05,
+        "value": 0.04912625325954727,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.05383954684376175,
+        "value": 0.29464855521337086,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.0039037102487034466,
+        "value": -0.040972317925024156,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "SMLMAH_2024",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.002511512299336535,
+        "value": 0.14662779741145648,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "MANORAMA_2025",
+    "selection": "persistent weak cash",
+    "stat": [
+      {
+        "id": "MANORAMA_2025",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.6864481739633819,
+        "deviation": 0.5065538268639092,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.14536067642405012,
+        "deviation": 0.05510860652641701,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.33714962205669097,
+        "deviation": 0.6202071147209968,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.059624449035204384,
+        "deviation": -1.91609935092057,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.1983893408311253,
+        "deviation": 2.8394139307071837,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.059624449035204384,
+      "expected": 0.10595075993401178,
+      "residual": -0.16557520896921615,
+      "predictors": {
+        "sales_growth": 0.6864481739633819,
+        "asset_growth": 0.33714962205669097,
+        "net_margin": 0.14536067642405012,
+        "asset_turnover": 0.89545305800694
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "MANORAMA_2025",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.019100467486506845,
+        "value": 0.6864481739633819,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.002595611308093826,
+        "value": 0.14536067642405012,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.03140627322407319,
+        "value": 0.33714962205669097,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.04051448313150441,
+        "value": -0.059624449035204384,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.04279188849633253,
+        "value": 0.1983893408311253,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.022315829951149037,
+        "value": 0.6864481739633819,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.004190911849605524,
+        "value": 0.14536067642405012,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.0068800473607451215,
+        "value": 0.33714962205669097,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.023650644055132366,
+        "value": -0.059624449035204384,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "MANORAMA_2025",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.03584397125769847,
+        "value": 0.1983893408311253,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "GODREJPROP_2026",
+    "selection": "persistent weak cash",
+    "stat": [
+      {
+        "id": "GODREJPROP_2026",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": -0.28439388188467485,
+        "deviation": -0.4451566894714562,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.24997132945325265,
+        "deviation": 0.06194938557766422,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.2841121992991471,
+        "deviation": 0.45625458481445813,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.029933278396554932,
+        "deviation": -1.5750485013421718,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.040605710212868934,
+        "deviation": 0.8047218775491727,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.029933278396554932,
+      "expected": 0.05099005000627579,
+      "residual": -0.08092332840283072,
+      "predictors": {
+        "sales_growth": -0.28439388188467485,
+        "asset_growth": 0.2841121992991471,
+        "net_margin": 0.24997132945325265,
+        "asset_turnover": 0.027799759873486745
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "GODREJPROP_2026",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.05107163790359498,
+        "value": -0.28439388188467485,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.01070626058757862,
+        "value": 0.24997132945325265,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.014898087585076047,
+        "value": 0.2841121992991471,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.06078725666182555,
+        "value": -0.029933278396554932,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.010039501834135267,
+        "value": 0.040605710212868934,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 1.5544639643090257,
+        "value": -0.28439388188467485,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.0012878407490068459,
+        "value": 0.24997132945325265,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 1.2869750504115316,
+        "value": 0.2841121992991471,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.28487232554396186,
+        "value": -0.029933278396554932,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "GODREJPROP_2026",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.2637957713441129,
+        "value": 0.040605710212868934,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "BBOX_2026",
+    "selection": "persistent weak cash",
+    "stat": [
+      {
+        "id": "BBOX_2026",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.07727007376744677,
+        "deviation": -0.09061973065285221,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.04490368983693778,
+        "deviation": 0.048539447176989145,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.3620361704054831,
+        "deviation": 0.6971379373418132,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.022244635573683277,
+        "deviation": -1.4867320722340567,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.04895632277938977,
+        "deviation": 0.9124068443706639,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.022244635573683277,
+      "expected": 0.0810308320259277,
+      "residual": -0.10327546759961098,
+      "predictors": {
+        "sales_growth": 0.07727007376744677,
+        "asset_growth": 0.3620361704054831,
+        "net_margin": 0.04490368983693778,
+        "asset_turnover": 0.5189370214615316
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "BBOX_2026",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": -8.207432267021142e-05,
+        "value": 0.07727007376744677,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.011921168859951425,
+        "value": 0.04490368983693778,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.03530948007870888,
+        "value": 0.3620361704054831,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.05165064785245066,
+        "value": -0.022244635573683277,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.013346031234771016,
+        "value": 0.04895632277938977,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.332469237490657,
+        "value": 0.07727007376744677,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.0012418339964311237,
+        "value": 0.04490368983693778,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.29047557708279026,
+        "value": 0.3620361704054831,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.09341356979377613,
+        "value": -0.022244635573683277,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "BBOX_2026",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.09319297386035325,
+        "value": 0.04895632277938977,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "DBREALTY_2024",
+    "selection": "quality review",
+    "stat": [
+      {
+        "id": "DBREALTY_2024",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 1.4368506312143894,
+        "deviation": 1.2421687559327164,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 91.87042831436463,
+        "deviation": 6.0532636987873945,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.40363673953975576,
+        "deviation": 0.8257361647914255,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": -0.0022756597764797644,
+        "deviation": -1.2573562674289245,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.14866703781613286,
+        "deviation": 2.198222101029423,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": -0.0022756597764797644,
+      "expected": 0.15763189038561554,
+      "residual": -0.1599075501620953,
+      "predictors": {
+        "sales_growth": 1.4368506312143894,
+        "asset_growth": 0.40363673953975576,
+        "net_margin": 91.87042831436463,
+        "asset_turnover": 0.001589295215361442
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "DBREALTY_2024",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.03989721443439498,
+        "value": 1.4368506312143894,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.05746668226557661,
+        "value": 91.87042831436463,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.0226914408404274,
+        "value": 0.40363673953975576,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.014817250038417162,
+        "value": -0.0022756597764797644,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.033146096435501926,
+        "value": 0.14866703781613286,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 1.1160204706307242,
+        "value": 1.4368506312143894,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.2544831957652896,
+        "value": 91.87042831436463,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.30335208316964035,
+        "value": 0.40363673953975576,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 1.524485024276332,
+        "value": -0.0022756597764797644,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "DBREALTY_2024",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 2.275270248133413,
+        "value": 0.14866703781613286,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "ITC_2025",
+    "selection": "quality review",
+    "stat": [
+      {
+        "id": "ITC_2025",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.058922514977115314,
+        "deviation": -0.1086057300691905,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "ITC_2025",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.4741038958554783,
+        "deviation": 0.07660603210981624,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "ITC_2025",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": -0.037999441184688565,
+        "deviation": -0.5394766484147928,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "low",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "ITC_2025",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.19939494722006637,
+        "deviation": 1.059155017634098,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "high",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "ITC_2025",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.21530225847570403,
+        "deviation": 3.0575137360691125,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.19939494722006637,
+      "expected": 0.15150323748504524,
+      "residual": 0.04789170973502113,
+      "predictors": {
+        "sales_growth": 0.058922514977115314,
+        "asset_growth": -0.037999441184688565,
+        "net_margin": 0.4741038958554783,
+        "asset_turnover": 0.8665513771705788
+      },
+      "interpretation": "At or above fitted cash yield"
+    },
+    "ML": [
+      {
+        "id": "ITC_2025",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": -0.0007193249199586305,
+        "value": 0.058922514977115314,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "ITC_2025",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.030777834723677677,
+        "value": 0.4741038958554783,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "ITC_2025",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.015251008344083106,
+        "value": -0.037999441184688565,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "ITC_2025",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.004917313663494571,
+        "value": 0.19939494722006637,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "ITC_2025",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.09605527773135675,
+        "value": 0.21530225847570403,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "ITC_2025",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.3095720692623039,
+        "value": 0.058922514977115314,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "ITC_2025",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.08021939628862992,
+        "value": 0.4741038958554783,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "ITC_2025",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.505983993875863,
+        "value": -0.037999441184688565,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "ITC_2025",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 1.1684826372614425,
+        "value": 0.19939494722006637,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "ITC_2025",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 1.4404847173258504,
+        "value": 0.21530225847570403,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "SONATSOFTW_2026",
+    "selection": "quality review",
+    "stat": [
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.3787412615629824,
+        "deviation": 0.20491062680214966,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.20393485322953556,
+        "deviation": 0.05893893345806478,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.3628634735331726,
+        "deviation": 0.6996953474445693,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.030796997650833668,
+        "deviation": -0.8774636033546448,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "low",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": 0.19475943207214355,
+        "deviation": 2.7926045977196696,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.030796997650833668,
+      "expected": 0.12260115052859662,
+      "residual": -0.09180415287776295,
+      "predictors": {
+        "sales_growth": 0.3787412615629824,
+        "asset_growth": 0.3628634735331726,
+        "net_margin": 0.20393485322953556,
+        "asset_turnover": 1.1292130886137652
+      },
+      "interpretation": "Cash yield below fitted relationship"
+    },
+    "ML": [
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.0074913558869561525,
+        "value": 0.3787412615629824,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 0.009015037967722628,
+        "value": 0.20393485322953556,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.03646473784393961,
+        "value": 0.3628634735331726,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.007899461164905697,
+        "value": 0.030796997650833668,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.08263528626881106,
+        "value": 0.19475943207214355,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.012861951791435315,
+        "value": 0.3787412615629824,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.014341591425956283,
+        "value": 0.20393485322953556,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 7.718471436957569e-05,
+        "value": 0.3628634735331726,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.11522523601009826,
+        "value": 0.030796997650833668,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "SONATSOFTW_2026",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.1602467263433501,
+        "value": 0.19475943207214355,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "MRF_2026",
+    "selection": "lower comparison",
+    "stat": [
+      {
+        "id": "MRF_2026",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.10796444055026488,
+        "deviation": -0.060530231044241496,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "low",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "MRF_2026",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.07684307231352652,
+        "deviation": 0.0506280514656425,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "MRF_2026",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.07562388086375837,
+        "deviation": -0.1882372755782127,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "low",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "MRF_2026",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.14822602939757404,
+        "deviation": 0.4713976971917792,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "high",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "MRF_2026",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": -0.07562355362978486,
+        "deviation": -0.6941076179973078,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "low",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.14822602939757404,
+      "expected": 0.11803713475626297,
+      "residual": 0.030188894641311068,
+      "predictors": {
+        "sales_growth": 0.10796444055026488,
+        "asset_growth": 0.07562388086375837,
+        "net_margin": 0.07684307231352652,
+        "asset_turnover": 1.0150945745634894
+      },
+      "interpretation": "At or above fitted cash yield"
+    },
+    "ML": [
+      {
+        "id": "MRF_2026",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": -0.0010308522352685534,
+        "value": 0.10796444055026488,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "MRF_2026",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": 6.658624905692134e-05,
+        "value": 0.07684307231352652,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "MRF_2026",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": -0.001103017023962094,
+        "value": 0.07562388086375837,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "MRF_2026",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.0023428822834720697,
+        "value": 0.14822602939757404,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "MRF_2026",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.006469042033234618,
+        "value": -0.07562355362978486,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "MRF_2026",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.0317621718305809,
+        "value": 0.10796444055026488,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "MRF_2026",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.0019240588943514388,
+        "value": 0.07684307231352652,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "MRF_2026",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.015516197883014188,
+        "value": 0.07562388086375837,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "MRF_2026",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.0061197876066999635,
+        "value": 0.14822602939757404,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "MRF_2026",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.010944189569134077,
+        "value": -0.07562355362978486,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  },
+  {
+    "id": "TRITURBINE_2024",
+    "selection": "lower comparison",
+    "stat": [
+      {
+        "id": "TRITURBINE_2024",
+        "model": "Zmax",
+        "feature": "sales_growth",
+        "value": 0.27262169836750827,
+        "deviation": 0.10088226948729669,
+        "reference": 0.16971146649911073,
+        "scale": 1.0201022676373892,
+        "q10": -0.12939600394927214,
+        "q90": 0.3935807604154878,
+        "direction": "high",
+        "interpretation": "Check sales perimeter and base"
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "Zmax",
+        "feature": "net_margin",
+        "value": 0.15163901724250492,
+        "deviation": 0.05551916454420786,
+        "reference": -0.697371894394297,
+        "scale": 15.292213393462827,
+        "q10": 0.007834577250212103,
+        "q90": 0.26443472612742125,
+        "direction": "high",
+        "interpretation": "Reconcile annual profit and operating revenue"
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "Zmax",
+        "feature": "asset_growth",
+        "value": 0.21135620054607673,
+        "deviation": 0.231346784977103,
+        "reference": 0.1365172380401382,
+        "scale": 0.32349255475214633,
+        "q10": -0.029193767097048778,
+        "q90": 0.2878246079987932,
+        "direction": "high",
+        "interpretation": "Check investment or consolidation changes"
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "Zmax",
+        "feature": "ocf_assets",
+        "value": 0.16799292979008518,
+        "deviation": 0.6984523409592418,
+        "reference": 0.10718713597951163,
+        "scale": 0.0870578996514837,
+        "q10": 0.007430698586931958,
+        "q90": 0.21556240005196742,
+        "direction": "high",
+        "interpretation": "Review cash timing relative to closing assets"
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "Zmax",
+        "feature": "accruals",
+        "value": -0.019490860313664322,
+        "deviation": 0.02974912534886323,
+        "reference": -0.0217978064670028,
+        "scale": 0.07754668839118091,
+        "q10": -0.10851732452874381,
+        "q90": 0.06607130426625339,
+        "direction": "high",
+        "interpretation": "Reconcile profit and cash with working capital"
+      }
+    ],
+    "regression": {
+      "actual": 0.16799292979008518,
+      "expected": 0.12118058606745807,
+      "residual": 0.0468123437226271,
+      "predictors": {
+        "sales_growth": 0.27262169836750827,
+        "asset_growth": 0.21135620054607673,
+        "net_margin": 0.15163901724250492,
+        "asset_turnover": 1.0851985178759371
+      },
+      "interpretation": "At or above fitted cash yield"
+    },
+    "ML": [
+      {
+        "id": "TRITURBINE_2024",
+        "model": "IF_signed",
+        "feature": "sales_growth",
+        "impact": 0.0037093939982913438,
+        "value": 0.27262169836750827,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "IF_signed",
+        "feature": "net_margin",
+        "impact": -0.0034556281981723558,
+        "value": 0.15163901724250492,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "IF_signed",
+        "feature": "asset_growth",
+        "impact": 0.014913799390798843,
+        "value": 0.21135620054607673,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "IF_signed",
+        "feature": "ocf_assets",
+        "impact": 0.003820562038272468,
+        "value": 0.16799292979008518,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "IF_signed",
+        "feature": "accruals",
+        "impact": 0.00021876853670621532,
+        "value": -0.019490860313664322,
+        "median": -0.02427965957501838
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "PCA_log",
+        "feature": "sales_growth",
+        "impact": 0.009293865544409944,
+        "value": 0.27262169836750827,
+        "median": 0.0808761882272886
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "PCA_log",
+        "feature": "net_margin",
+        "impact": 0.00042360407725618876,
+        "value": 0.15163901724250492,
+        "median": 0.09123933421180151
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "PCA_log",
+        "feature": "asset_growth",
+        "impact": 0.010278699384693397,
+        "value": 0.21135620054607673,
+        "median": 0.09581285094720898
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "PCA_log",
+        "feature": "ocf_assets",
+        "impact": 0.009492837767906834,
+        "value": 0.16799292979008518,
+        "median": 0.1019538408226972
+      },
+      {
+        "id": "TRITURBINE_2024",
+        "model": "PCA_log",
+        "feature": "accruals",
+        "impact": 0.010903420987699067,
+        "value": -0.019490860313664322,
+        "median": -0.02427965957501838
+      }
+    ],
+    "warning": "Associations only. Confirm input quality and financial scope first."
+  }
+]

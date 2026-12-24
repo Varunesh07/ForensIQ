@@ -1,0 +1,97 @@
+dataset,industry,companies,observations,smallest_nonempty,median_nonempty,largest,years_ge10
+A,Automobile and Auto Components,38,276,28,31.0,33,9
+A,Capital Goods,95,612,45,71.0,87,9
+A,Chemicals,37,238,22,26.0,31,9
+A,Construction,22,155,14,18.0,20,9
+A,Construction Materials,11,75,6,8.0,11,2
+A,Consumer Durables,35,240,21,26.0,32,9
+A,Consumer Services,28,126,7,12.0,24,7
+A,Fast Moving Consumer Goods,40,283,28,30.0,36,9
+A,Forest Materials,1,9,1,1.0,1,0
+A,Healthcare,59,356,29,38.0,54,9
+A,Information Technology,34,200,14,23.0,28,9
+A,Media Entertainment & Publication,8,50,4,6.0,7,0
+A,Metals & Mining,23,161,16,17.0,22,9
+A,Oil Gas & Consumable Fuels,15,115,9,13.0,15,8
+A,Power,20,126,12,14.0,17,9
+A,Realty,16,107,8,12.0,15,8
+A,Services,19,99,8,10.0,16,7
+A,Telecommunication,10,66,6,7.0,10,1
+A,Textiles,12,87,7,10.0,11,5
+A,Utilities,4,13,1,1.5,3,0
+B,Automobile and Auto Components,13,38,1,4.5,8,0
+B,Capital Goods,45,134,2,15.0,27,7
+B,Chemicals,16,54,2,6.5,12,1
+B,Construction,8,20,1,2.0,6,0
+B,Construction Materials,4,10,2,2.0,2,0
+B,Consumer Durables,13,40,2,4.5,9,0
+B,Consumer Services,13,39,1,4.0,7,0
+B,Fast Moving Consumer Goods,19,52,2,4.0,12,2
+B,Healthcare,35,95,3,11.0,16,6
+B,Information Technology,20,58,1,6.0,15,2
+B,Media Entertainment & Publication,3,10,1,1.0,2,0
+B,Metals & Mining,9,21,1,2.0,7,0
+B,Oil Gas & Consumable Fuels,8,27,1,3.5,6,0
+B,Power,6,17,2,2.0,3,0
+B,Realty,6,10,1,1.0,2,0
+B,Services,8,19,1,2.5,4,0
+B,Telecommunication,2,8,1,1.0,2,0
+B,Textiles,9,29,1,3.0,6,0
+B,Utilities,1,2,1,1.0,1,0
+C,Automobile and Auto Components,12,36,1,4.0,8,0
+C,Capital Goods,43,126,1,14.0,27,7
+C,Chemicals,16,53,2,6.5,11,1
+C,Construction,8,19,1,1.5,6,0
+C,Construction Materials,4,10,2,2.0,2,0
+C,Consumer Durables,12,35,2,3.5,8,0
+C,Consumer Services,12,34,1,3.0,7,0
+C,Fast Moving Consumer Goods,18,50,2,4.0,12,2
+C,Healthcare,34,90,2,10.0,16,6
+C,Information Technology,20,54,1,5.5,14,2
+C,Media Entertainment & Publication,3,9,1,1.5,2,0
+C,Metals & Mining,9,21,1,2.0,7,0
+C,Oil Gas & Consumable Fuels,8,26,1,3.5,6,0
+C,Power,5,15,1,2.0,3,0
+C,Realty,6,10,1,1.0,2,0
+C,Services,7,17,1,2.0,4,0
+C,Telecommunication,2,8,1,1.0,2,0
+C,Textiles,9,29,1,3.0,6,0
+C,Utilities,1,2,1,1.0,1,0
+fixed_five_B,Automobile and Auto Components,24,91,2,11.0,15,6
+fixed_five_B,Capital Goods,67,213,2,21.0,42,8
+fixed_five_B,Chemicals,20,65,1,8.0,13,3
+fixed_five_B,Construction,11,29,2,3.0,7,0
+fixed_five_B,Construction Materials,7,19,1,2.5,3,0
+fixed_five_B,Consumer Durables,21,85,6,10.5,14,6
+fixed_five_B,Consumer Services,16,54,1,6.0,10,1
+fixed_five_B,Fast Moving Consumer Goods,28,105,8,10.0,17,5
+fixed_five_B,Healthcare,39,111,4,13.0,17,7
+fixed_five_B,Information Technology,24,71,1,7.0,18,2
+fixed_five_B,Media Entertainment & Publication,3,12,1,1.0,3,0
+fixed_five_B,Metals & Mining,14,33,1,4.5,8,0
+fixed_five_B,Oil Gas & Consumable Fuels,10,33,2,4.0,6,0
+fixed_five_B,Power,12,48,2,5.0,8,0
+fixed_five_B,Realty,13,31,1,4.0,6,0
+fixed_five_B,Services,10,29,2,3.5,5,0
+fixed_five_B,Telecommunication,5,17,1,2.0,3,0
+fixed_five_B,Textiles,9,33,1,3.0,6,0
+fixed_five_B,Utilities,2,3,1,1.0,1,0
+fixed_five_C,Automobile and Auto Components,23,90,2,10.0,15,6
+fixed_five_C,Capital Goods,67,205,1,21.0,42,8
+fixed_five_C,Chemicals,20,64,1,8.0,12,3
+fixed_five_C,Construction,11,29,2,3.0,7,0
+fixed_five_C,Construction Materials,7,19,1,2.5,3,0
+fixed_five_C,Consumer Durables,21,83,6,10.5,13,5
+fixed_five_C,Consumer Services,15,49,1,5.0,9,0
+fixed_five_C,Fast Moving Consumer Goods,28,103,8,10.0,17,5
+fixed_five_C,Healthcare,38,108,4,13.0,17,7
+fixed_five_C,Information Technology,24,68,1,7.0,17,2
+fixed_five_C,Media Entertainment & Publication,3,11,1,1.5,3,0
+fixed_five_C,Metals & Mining,14,33,1,4.5,8,0
+fixed_five_C,Oil Gas & Consumable Fuels,10,33,2,4.0,6,0
+fixed_five_C,Power,11,45,2,5.0,8,0
+fixed_five_C,Realty,12,26,1,3.0,6,0
+fixed_five_C,Services,9,26,2,3.0,4,0
+fixed_five_C,Telecommunication,5,16,1,2.0,3,0
+fixed_five_C,Textiles,9,33,1,3.0,6,0
+fixed_five_C,Utilities,2,3,1,1.0,1,0

@@ -1,0 +1,10 @@
+qc_flags,count
+values_filled_from_next_report,53
+row_from_next_report_prior_column_only,14
+cross_year_conflict,14
+values_replaced_from_next_report,12
+check_mismatch,10
+check_no,9
+check_jump,8
+unit_corrected,4
+unit_inferred_from_neighbours,2

@@ -1,0 +1,16 @@
+qc_flags,count
+values_filled_from_next_report,209
+unit_inferred_from_neighbours,199
+row_from_next_report_prior_column_only,97
+values_replaced_from_next_report,67
+no_balance_sheet,58
+no_pl,57
+cross_year_conflict,49
+pl_mismatch,23
+income_mismatch,18
+pl_unit_corrected,12
+cf_unit_corrected,11
+bs_unit_unresolved,10
+pl_unit_unresolved,7
+bs_mismatch,6
+bs_unit_corrected,5

@@ -1,0 +1,27 @@
+symbol,basis,fy_end_year,industry,status,later,review_scope,total_assets,pages,asset_quartile
+ITC,standalone,2023,,pass,False,False,82261.74,BS:186 PL:187 CF:190,4
+ITC,standalone,2024,,manual,False,False,87327.6,BS:200 PL:201 CF:204,4
+ITC,standalone,2025,,manual,False,False,84009.2,BS:158 PL:159 CF:162,4
+DABUR,standalone,2020,,pass,False,False,6100.11,BS:205 PL:206 CF:207,3
+DABUR,standalone,2021,,manual,False,False,7504.16,BS:228 PL:229 CF:230,3
+DABUR,standalone,2024,,pass,False,False,10532.81,BS:323 PL:324 CF:325,3
+DABUR,standalone,2025,,pass,False,False,11005.47,BS:253 PL:254 CF:255,4
+MARICO,standalone,2024,,manual,False,False,4965.0,BS:235 PL:235 CF:237,3
+MARICO,standalone,2025,,manual,False,False,6038.0,BS:238 PL:238 CF:240,3
+JSWSTEEL,standalone,2024,,manual,False,False,185438.0,BS:203 PL:203 CF:204,4
+JSWSTEEL,standalone,2025,,manual,False,False,192261.0,BS:220 PL:220 CF:221,4
+TECHM,standalone,2024,,manual,False,False,34663.7,BS:276 PL:277 CF:278,4
+TECHM,standalone,2025,,manual,False,False,36181.3,BS:468 PL:469 CF:470,4
+SUVEN,standalone,2024,,manual,False,True,851.4834,BS:60 PL:60 CF:61,1
+SUVEN,standalone,2025,,pass,False,True,808.8921,BS:62 PL:62 CF:63,1
+DMART,standalone,2024,,manual,True,False,21566.12,BS:127 PL:128 CF:130,4
+DMART,standalone,2025,,manual,False,False,24891.47,BS:137 PL:138 CF:139,4
+EMAMILTD,standalone,2023,,manual,False,False,2751.3764,BS:161 PL:162 CF:163,2
+EMAMILTD,standalone,2024,,manual,True,False,2846.6691,BS:182 PL:183 CF:186,2
+SUBROS,standalone,2023,,pass,False,False,1542.8889,BS:79 PL:80 CF:82,1
+SUBROS,standalone,2024,,manual,True,False,1650.9697,BS:84 PL:85 CF:87,1
+CERA,standalone,2022,,pass,False,False,1427.4942,BS:62 PL:63 CF:65,1
+CERA,standalone,2023,,manual,False,False,1655.6262,BS:71 PL:72 CF:74,1
+GODREJPROP,standalone,2025,,manual,False,True,43943.59,BS:161 PL:161 CF:163,4
+DBREALTY,standalone,2024,,manual,False,True,6411.679,BS:112 PL:113 CF:114,3
+INDHOTEL,standalone,2025,,manual,True,False,13908.93,BS:110 PL:110 CF:111,4
