@@ -45,3 +45,20 @@ The original private commit hashes above identify the preserved research history
 After consolidation, D:/ForensIQ is the active workspace. The analytics runner automatically uses `.local-data/` with the exact full catalog inputs, including the original industry labels, corrected values and eligibility information. Local profiling outputs are written under that ignored root. The verified backup preserves the original research tree for historical regression checks. Phase 1B may begin from the private PAT_v1 matrix and eligibility masks after the consolidation verification.
 
 Consolidation verification passed all 10 Phase 1A tests and all 14 saved Phase 0C.3 regression tests. All 10 regenerated profiling CSVs matched the saved records exactly, including 1,029 core observations across 325 issuers, 19 industry labels and the five receivables investigations.
+
+## Phase 1B checkpoint
+
+Implemented the reusable calculation, input selection, versioned correction, eligibility, registry, validation and export modules under `analytics/features/`. The complete private inputs resolve through the existing Phase 1A configuration. Nine previously archived supplemental files were mirrored into `.local-data/` with verified SHA-256 values.
+
+Run from the project root with the existing virtual environment:
+
+```powershell
+.\.venv\Scripts\python.exe -B -m analytics.features.pipeline
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+```
+
+Generated local datasets are in `.local-data/analytics/phase_1b/`. The replay produced 1,082 standalone FY2018–26 observations across 335 companies and 1,029 provisional core observations across 325 companies. The historical 9 receivables, 12 inventory, 6 joint and 5 joint-core gates matched. All 26 feature definitions, 7 deferred entries and 28,132 final eligibility decisions matched the approved contracts. No numerical, missing-value, metadata, source flag or classification discrepancies remained across 114 validation comparisons. The 10 inherited corrections, 2 PAT_v1 corrections and 2 C3 trade corrections retain provenance; the seven revised Astra feature cells remain outside the approved trade-receivable screen.
+
+All 26 application tests passed (16 new Phase 1B tests and 10 Phase 1A tests), as did all 14 saved Phase 0C.3 regressions. A second pipeline execution reproduced all 12 generated files byte for byte.
+
+The Phase 1B commit is `Implement reusable financial feature engineering pipeline` on phase-1. Phase 1C starts from `core_financial_features.parquet`, `extended_financial_features.parquet`, `feature_eligibility.parquet` and `feature_provenance.parquet` in the private output directory, using the frozen model specification and stable observation IDs. No anomaly scoring or new model experiments have been performed.

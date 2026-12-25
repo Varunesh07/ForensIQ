@@ -54,3 +54,41 @@ DuckDB operationalizes the earlier Pandas investigations. The general growth que
 The upstream normalized inputs can have uncertain units, non-current/current classification errors, gaps, reporting-scope changes and restated comparatives. Financial distributions of archived C3 ratios include research-only values. Use the eligibility mask for any later screening and preserve the Astra working-capital hold. An unusual value is an investigation candidate and requires financial context.
 
 Public extracts withhold issuer-level industry assignments. For full original data and industry profiles, use the authorized private input root as described in [RESTORE.md](../RESTORE.md). Historical aggregate outputs remain available.
+
+## Phase 1B financial feature pipeline
+
+Run from the active workspace with the complete private input root.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r analytics/requirements.txt
+.\.venv\Scripts\python.exe -B -m analytics.features.pipeline
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+```
+
+The pipeline uses Phase 1A's data catalog and DuckDB, plus the exact supplemental archived paths in `analytics/features/inputs.py` (`FEATURE_INPUTS`). These are restored into `.local-data/` and fingerprinted in the local input manifest. The command supports `--root` and `--output`; by default it writes to `.local-data/analytics/phase_1b/`. Generated private files must stay ignored.
+
+The five core calculations, in numerical fraction units, use INR crore inputs with S = operating revenue, P = total annual PAT, C = CFO and A = closing assets. Subscript 0 denotes the immediately preceding compatible fiscal year.
+
+| Feature | Formula |
+|---|---|
+| sales_growth | (S − S0) / S0 |
+| net_margin | P / S |
+| asset_growth | (A − A0) / A0 |
+| ocf_assets | C / A |
+| accruals | (P − C) / ((A + A0) / 2) |
+
+The registry implements 26 definitions from the final Phase 0C.3 dictionary (5 core, 5 specialized, 8 descriptive and 8 exploratory) and records 7 deferred definitions and their evidence requirements. Missing values remain null, negative earnings and cash flows are retained, denominators must be positive and relevant bases below 0.1% of closing assets are flagged. Fiscal joins require exact adjacent years and consistent basis. Earlier field and feature quality gates, edition/scope holds and the four-slot common-edition working-capital evidence gates are preserved. The two Astra C3 corrections are calculable in their seven approved affected feature cells and remain held for receivables eligibility. The 2 PAT_v1 overrides and 10 inherited 0A.1 ledger corrections retain source keys and edition information. Provisional admission does not imply independent source audit.
+
+| Local output | Use |
+|---|---|
+| extended_financial_features.parquet | 1,082 observations, 26 calculated feature columns and metadata |
+| core_financial_features.parquet | 1,029 jointly eligible observations with five approved features |
+| feature_eligibility.parquet | Per-observation, per-feature calculability, role, gates and review reasons |
+| feature_provenance.parquet | Original and selected amounts, source flags, corrections and evidence references |
+| feature_registry.csv, feature_coverage.csv | Definition contract and available/eligible counts |
+| correction_application.csv, correction_feature_changes.csv, working_capital_evidence.csv | Correction and specialized evidence replay |
+| input_manifest.csv, discrepancy_report.csv, validation_summary.json | Input fingerprints and observation-level validation |
+
+The frozen replay matched 5,410 comparable F1 core values, 23,885 PAT_v1 extended values and 23,887 C3_TR_v1 extended values, with zero numerical or missing-value mismatches at absolute and relative tolerance 1e-9. All 28,132 archived per-feature eligibility decisions matched exactly. The core cohort is 1,029 observations across 325 issuers; receivables and inventory gap gates admit 9 and 12 observations, respectively, with 6 jointly eligible and 5 jointly core-eligible. The pipeline also checks the earlier source-cell flags, common-edition evidence and correction sensitivity; a mismatch fails generation.
+
+For Phase 1C consume the core Parquet file by stable observation ID, keep the extended and eligibility Parquet files for contextual and specialized modules, and join source input provenance when investigating exclusions. Use the approved final model specification for chronological reference sets. This phase performs no scoring, training, or independent financial source research.

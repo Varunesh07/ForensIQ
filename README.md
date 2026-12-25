@@ -1,6 +1,6 @@
 # ForensIQ India
 
-An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on main. The phase-1 branch adds the Phase 1A DuckDB data foundation.
+An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on main. The phase-1 branch adds the Phase 1A DuckDB data foundation and Phase 1B reusable financial features.
 
 ## Data attribution and local reproduction
 
@@ -16,4 +16,4 @@ On the phase-1 branch, analytics/README.md and analytics/CHECKPOINT.md describe 
 
 D:/ForensIQ is the active development workspace. Complete authorized financial inputs, including issuer-industry assignments and the original versioned corrections, reside in the Git-ignored `.local-data/` input root. The analytics runner selects it automatically and stores regenerated outputs there. Explicit `--root` and `FORENSIQ_ROOT` settings remain available for alternate authorized inputs.
 
-Tracked extracts and the recorded output summaries are the publication versions. Keep complete exchange metadata, original private extracts, raw inputs and generated local outputs out of commits. See [RESTORE.md](RESTORE.md) for local restoration and verification. Phase 1A is complete; Phase 1B financial feature engineering is the next development milestone.
+Tracked extracts and the recorded output summaries are the publication versions. Keep complete exchange metadata, original private extracts, raw inputs and generated local outputs out of commits. See [RESTORE.md](RESTORE.md) for local restoration and verification. Phase 1A and Phase 1B are complete. The next development milestone is Phase 1C statistical and ML integration.
