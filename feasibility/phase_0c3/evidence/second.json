@@ -1,0 +1,65 @@
+[
+  {
+    "key": "TRITURBINE_2024",
+    "url": "https://nsearchives.nseindia.com/annual_reports/AR_24984_TRITURBINE_2023_2024_17082024145912.pdf",
+    "status": "ReadTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "DBREALTY_2024",
+    "url": "https://www.dbrealty.co.in/pdf/Annual%20Report%2031-03-2024.pdf",
+    "status": "ValueError ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "ITC_2025",
+    "url": "https://itcportal.com/content/dam/itc-corporate/pdfs/report-and-accounts/ITC-Report-and-Accounts-2025.pdf",
+    "status": "HTTPError 406",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "TBOTEK_2026",
+    "url": "https://tbo-static-files.s3.eu-west-1.amazonaws.com/tbo-investor-relations/Financial-Reporting/Annual-Report/2025-2026/TBOTekAR2026040626FinalWEB.pdf",
+    "status": "HTTPError 403",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "GODREJPROP_2026",
+    "url": "https://nsearchives.nseindia.in/annual_reports/AR_29650_GODREJPROP_2025_2026_A_25096475_08072026152536.pdf",
+    "status": "ReadTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "BBOX_2026",
+    "url": "https://nsearchives.nseindia.com/annual_reports/AR_30571_BBOX_2025_2026_A_17394158_24082026210925.pdf",
+    "status": "ReadTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "SONATSOFTW_2026",
+    "url": "https://www.sonata-software.com/sites/default/files/financial-reports/2026-05/outcomeofboardmeeting_1.pdf",
+    "status": "downloaded",
+    "date": "2026-12-24",
+    "sha256": "9417714306079a4a4adf0eed6997421cff2ceeec149aff7d1ce048a06c3f9ac9"
+  },
+  {
+    "key": "MRF_2026",
+    "url": "https://www.mrftyres.com/downloads/Attachment-4-Stock-Exchange-intimation-07.05.2026.pdf",
+    "status": "downloaded",
+    "date": "2026-12-24",
+    "sha256": "21f76b64c5accf39708ef69d27c8a2a90d26955ebc2cdad6f07d035cc76318e2"
+  },
+  {
+    "key": "PDSL_2025",
+    "url": "https://pdsltd.com/wp-content/uploads/2025/05/Ltr_BoardMeetingOutcome_15052025.pdf",
+    "status": "HTTPError 404",
+    "date": "2026-12-24",
+    "sha256": ""
+  }
+]

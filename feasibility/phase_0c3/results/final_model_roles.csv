@@ -1,0 +1,20 @@
+component,role,decision
+Directional empirical tail,Essential prototype component,Primary rank with explicit tie groups and configurable budget
+Directional Z maximum,Essential prototype component,Show strongest signed component and magnitude
+Directional Z mean,Essential prototype component,Show coordinated deviations separately
+Modified Z,Optional diagnostic component,Median and scaled MAD context
+IQR,Optional diagnostic component,Show quartile distance and heavy tails
+Two-sided Z,Optional diagnostic component,Surface opposite-direction unusualness without adverse labels
+RidgePlus cash,Essential prototype component,Show fitted and actual CFO over closing assets plus median comparator
+Receivables Huber,Experimental research component,Use only on source-cleared paired balances alongside median
+Inventory Huber,Experimental research component,Small incremental gain and limited applicability
+Asset growth Ridge,Optional diagnostic component,Low R squared limits inference about expected investment
+Historical change,Essential prototype component,Show adjacent changes and two-year flags without filtering
+Median slope EWMA,Optional diagnostic component,Require three consecutive prior eligible observations
+Industry reference,Essential prototype component,Context with visible pooled fallback
+Signed Isolation Forest,Experimental research component,Separate novelty view without reserved slots
+LOF,Deferred,Unstable neighborhood choice and lower AP
+One-Class SVM,Deferred,Scaling sensitivity
+PCA,Deferred,Reconstruction confounded by repeated ratios
+Source quality rules,Essential prototype component,Prioritize input reconciliation before interpretation
+Composite fraud or credit probability,Rejected,No target labels or calibration

@@ -1,0 +1,8 @@
+feature,current_fields_checked,joint_current_higher,computed,required_evidence,decision,reason
+debt_equity,current_borrowings non_current_borrowings total_equity,347,0,"Complete interest-bearing debt reconciliation including current maturities, lease policy and equity scope",deferred,insufficient comparable field evidence for systematic coverage
+debt_change,current_borrowings non_current_borrowings total_equity,347,0,Same reconciled debt and positive equity at both comparable fiscal closes,deferred,insufficient comparable field evidence for systematic coverage
+interest_cover,profit_before_tax finance_costs,1053,0,EBIT bridge and separately disclosed interest expense excluding non-interest finance charges,deferred,insufficient comparable field evidence for systematic coverage
+quick_ratio,total_current_assets inventories total_current_liabilities,556,0,Aligned liquid asset breakdown excluding prepayments and other illiquid current assets,deferred,insufficient comparable field evidence for systematic coverage
+cash_ratio,total_current_liabilities,694,0,Unrestricted cash and equivalents plus consistent liability totals,deferred,insufficient comparable field evidence for systematic coverage
+inventory_days,inventories,899,0,Comparable cost of goods sold and average inventories,deferred,insufficient comparable field evidence for systematic coverage
+credit_sales_days,trade_receivables,881,0,Net credit sales and verified comparable trade receivables,deferred,insufficient comparable field evidence for systematic coverage

@@ -53,6 +53,7 @@ perturbations.csv
 statistical_deviations.csv
 triage.csv
 suspicious_records.csv
+!feasibility/phase_0c3/evidence/readings.txt
 
 # Public copy: private exchange source inputs and crosswalk
 /feasibility/phase_0a1/expanded_universe.csv

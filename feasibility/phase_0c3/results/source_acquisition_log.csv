@@ -1,0 +1,46 @@
+key,url,status,date,sha256
+E2E_2025,https://e2e-mainsite-ui.objectstore.e2enetworks.net/Financial_Compliance/Financial_Information/Annual_Reports/FY_2024_2025_2024_2025.pdf,downloaded,2026-12-24,825da3879bf6b40613df10dc823f080aca181313fb7aeebdef05792350bd491d
+NAUKRI_2024,https://www.infoedge.in/pdfs/Report_filings/InfoEdge_Annual_Report_2024.pdf,downloaded,2026-12-24,b6f5678d820837705ca8d6214c64dff5e21f935e7cd064ecb657327493a1509d
+WEBELSOLAR_2025,https://www.webelsolar.com/storage/invcpdfs/1757397572_68bfc24461b5e.pdf,SSLError ,2026-12-24,
+PTC_2024,https://www.ptcindia.com/wp-content/uploads/2019/07/PTC-AR-2023-24-020924-LRP-web.pdf,downloaded,2026-12-24,59620cc7f142c8c6221295b55e6db0bcbdb5c0870739524d471d4556fcc6fd81
+MANORAMA_2025,https://manoramagroup.co.in/uploads/image/Manorama-68943916995510.17139130f4hcdy91.pdf,ConnectTimeout ,2026-12-24,
+SMLMAH_2024,https://smlmahindra.com/storage/uploads/annual_reports/2024-SMLI%20Annual%20Report%202024%20.pdf,downloaded,2026-12-24,92d0f5cf81bc225e9fe150063963fede4fdf45ceeb16491f061fc74cb746f951
+TRITURBINE_2024,https://nsearchives.nseindia.com/annual_reports/AR_24984_TRITURBINE_2023_2024_17082024145912.pdf,ReadTimeout ,2026-12-24,
+DBREALTY_2024,https://www.dbrealty.co.in/pdf/Annual%20Report%2031-03-2024.pdf,ValueError ,2026-12-24,
+ITC_2025,https://itcportal.com/content/dam/itc-corporate/pdfs/report-and-accounts/ITC-Report-and-Accounts-2025.pdf,HTTPError 406,2026-12-24,
+TBOTEK_2026,https://tbo-static-files.s3.eu-west-1.amazonaws.com/tbo-investor-relations/Financial-Reporting/Annual-Report/2025-2026/TBOTekAR2026040626FinalWEB.pdf,HTTPError 403,2026-12-24,
+GODREJPROP_2026,https://nsearchives.nseindia.in/annual_reports/AR_29650_GODREJPROP_2025_2026_A_25096475_08072026152536.pdf,ReadTimeout ,2026-12-24,
+BBOX_2026,https://nsearchives.nseindia.com/annual_reports/AR_30571_BBOX_2025_2026_A_17394158_24082026210925.pdf,ReadTimeout ,2026-12-24,
+SONATSOFTW_2026,https://www.sonata-software.com/sites/default/files/financial-reports/2026-05/outcomeofboardmeeting_1.pdf,downloaded,2026-12-24,9417714306079a4a4adf0eed6997421cff2ceeec149aff7d1ce048a06c3f9ac9
+MRF_2026,https://www.mrftyres.com/downloads/Attachment-4-Stock-Exchange-intimation-07.05.2026.pdf,downloaded,2026-12-24,21f76b64c5accf39708ef69d27c8a2a90d26955ebc2cdad6f07d035cc76318e2
+PDSL_2025,https://pdsltd.com/wp-content/uploads/2025/05/Ltr_BoardMeetingOutcome_15052025.pdf,HTTPError 404,2026-12-24,
+PDSL_2025,https://nsearchives.nseindia.com/corporate/PDSL_15052025234303_Ltr_BoardMeetingOutcome_15052025.pdf,ReadTimeout ,2026-12-24,
+MANORAMA_2025,https://nsearchives.nseindia.com/corporate/MANORAMA_26042025183612_OutcomeofBMSigned.pdf,ReadTimeout ,2026-12-24,
+BBOX_2026,https://cdn.blackbox.com/cms/docs/investors/outcome-announcements/se_bmoutcome_q4fy26.pdf,downloaded,2026-12-24,6cfbc02bd5943493bb8743d196210bf3772a3ff0fa13375e11e25a6d2ba7d701
+GODREJPROP_2026,https://nsearchives.nseindia.com/corporate/GODREJPROP_04052026123331_SEFinancials04052026.pdf,ReadTimeout ,2026-12-24,
+WEBELSOLAR_2025,https://nsearchives.nseindia.com/corporate/WEBELSOLAR_15052025163116_OUTCOMEBMFS15052025WEBSOL.pdf,ReadTimeout ,2026-12-24,
+websol,https://nsearchives.nseindia.com/corporate/WEBELSOLAR_15052025163116_OUTCOMEBMFS15052025WEBSOL.pdf,"online filing read, no binary",online review 2026-12-24,
+SUVEN2025,https://www.suven.com/pdf/SuvenLifeAR2025%28Spread%20Page%29.pdf,reused PDF,unknown (0B archive),69d4576819053e77468d5274ec3400f0b9211cbf14b6d48123de0e88ef77caa5
+TIPSMUSIC2024,https://website-cms.tips.in/assets/946c22b3-d99e-43ad-987a-32bfc6b9f901.pdf,reused PDF,unknown (0B archive),08fd37957ddc24f15e3b70379335dfbcd99ebe765d2d62010468aad9548e417b
+NETWEBresults2026,https://www.netwebindia.com/investors/board-meeting/2025-26/Q4/Netweb_Q4_Results.pdf,reused PDF,unknown (0B archive),84bf2a7b31af6bd5015585e3cab2a7ddc22acf55e029101469b8e46c44b3af82
+godrej,https://nsearchives.nseindia.com/corporate/GODREJPROP_04052026123331_SEFinancials04052026.pdf,"online filing read, no binary",online review 2026-12-24,
+valor,https://nsearchives.nseindia.com/annual_reports/AR_26084_DBREALTY_2023_2024_06092024212930.pdf,"online filing read, no binary",online review 2026-12-24,
+itc,https://nsearchives.nseindia.com/corporate/ITC_22052025181810_SE_Results_.pdf,"online filing read, no binary",online review 2026-12-24,
+turbine,https://nsearchives.nseindia.com/annual_reports/AR_24984_TRITURBINE_2023_2024_17082024145912.pdf,"online filing read, no binary",online review 2026-12-24,
+CERA2022,https://www.cera-india.com/sites/default/files/2022-06/CERA%20Annual%20Report%202021-22.pdf,reused PDF,unknown (0B archive),6a112699ec1606f906d737c30db9e0e6d593cba6400abfef0cc7e3a665a89b45
+DABUR2024,https://dabur.com/Investors/Financial%20Information/Reports/Annual%20Reports/2023-24/Annual%20Report%202023-24.pdf,reused PDF,unknown (0B archive),2bf69a09dcad74cb68412234e0bf333a4dbd10da8d10939544c8c0b83db48a62
+TECHM2025,https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2024-2025.pdf,reused PDF,unknown (0B archive),4cea7e471f74ded4c1c8aaa57573377148e854ac571ae762be40c85e064981b8
+SUBROS2023,https://www.subros.com/zip/SubrosAR2022-23.pdf,reused PDF,unknown (0B archive),5334f6768df5db64683cf04c0acc95ed1de01780a423a478a371611a86aaac44
+DMART2025,https://api.dmartindia.com/corporate/content/file/v1/6/vLobSX3O9BXYtJt1WfpFGuYr1752926697/Annual%20Report%202024-25.pdf,reused PDF,unknown (0B archive),8c53a2428cad4374fb28d8f4ed80901ea30714652c880def07a24daeb6e4172b
+GRSE2024,https://grse.in/annual-reports/Annual_Report_2023_24_English.pdf,reused PDF,unknown (0B archive),7680c27aa08296039a1b31f44b01633cf4cac379fb763c9aebd3fd6310f0a131
+EMAMILTD2024,https://www.emamiltd.in/wp-content/themes/emami/pdf/Annual-Reports/2023-2024/Emami-Ltd-AR-FY24.pdf,reused PDF,unknown (0B archive),67a5c1e1524de552937abb721760d5efea98675e60c28b719ab83d708d06ecd4
+ASTRAMICRO2025,https://astramwp.com/wp-content/uploads/2025/08/Astra-Annual-Report-FY25.pdf,reused PDF,unknown (0B archive),2761bdffb9363e2591c8ab6da4c1f4751c5729e5155790748bd504022f4efdcb
+astra,https://nsearchives.nseindia.com/corporate/ASTRAMICRO_26052026120501_OutcomeofBM.pdf,"online filing read, no binary",online review 2026-12-24,
+CERA2021,https://www.cera-india.com/sites/default/files/2022-04/Annual%20Report%202020-21.pdf,reused PDF,unknown (0B archive),8e0e02356af0706dce9c90eb15f5fa9fdd427f1cf4d7ea32174f98a98459d895
+DABUR2023,https://www.dabur.com/Investors/Financial%20Information/Reports/Annual%20Reports/2022-23/Annual%20Report.pdf,reused PDF,unknown (0B archive),714d03444081f534146cbfd8b55e1173a4554f405f1127b0526275c4ed85b4b4
+TECHM2024,https://insights.techmahindra.com/investors/tml-integrated-annual-report-fy-2023-2024.pdf,reused PDF,unknown (0B archive),5a3e42c5dd875ade9b3cbe18e5cfaf27202adfd43a1c00a6b7276bc8e9ca0757
+SUBROS2022,https://www.subros.com/zip/SubrosAR2021-22.pdf,reused PDF,unknown (0B archive),4b3af81e110cb5bffadd228669124f34bcb4bd4d8c61fbf92a66acaab5bd9d12
+DMART2024,https://api.dmartindia.com/corporate/content/file/v1/2/7pPxJIxiKL8bKR0RgZGhV9Nu1714823934/Outcome%20of%20Board%20Meeting%20held%20on%204th%20May%2C%202024.pdf,reused PDF,unknown (0B archive),5eb34af7b0799c53db873295168e901b622a42da6cdb70e7493a87e4f6a2c51c
+SUVEN2024,https://www.suven.com/pdf/Suven%20Life%20AR%202024%20Spread.pdf,reused PDF,unknown (0B archive),e591dfe3c600200d023deef7cc20c874587d8d15d75d3875eca89e1116b0033a
+NETWEB2025,https://www.netwebindia.com/investors/board-meeting/2025-26/annual-report-2024-25.pdf,reused PDF,unknown (0B archive),bde36ce62b819ca8b19aecc28a9dc55ad849e77c1bb0ad9d7a17826fbbc03b54
+SONATSOFTW2025,https://www.sonata-software.com/sites/default/files/financial-reports/2025-07/sonata-software-limited-annual-report-fy25.pdf,reused PDF,unknown (0B archive),639871d80b38f9e8a40957a78ccd951a16a8d8fc545f06421041a9369cc57f92

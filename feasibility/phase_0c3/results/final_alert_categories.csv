@@ -1,0 +1,9 @@
+category,role,driver,reference,review_prompt
+Earnings quality,MVP,Accruals and margin,Training midrank and Z,Reconcile annual PAT with cash and unusual gains
+Unusual growth,MVP,Operating sales or assets,Prior comparable base and historical scale,Check business perimeter and capital events
+Weak cash generation,MVP,CFO to assets,Ridge fitted and median,What explains the cash bridge
+Working capital,MVP conditional,Receivable or inventory gap,Applicable comparable sales growth,Check ageing and operating cycle
+Liquidity,Optional,Current ratio,Prior eligible ratio,Check liability maturity and seasonality
+Historical deterioration,MVP conditional,Declines and repeated negative cash,Consecutive company observations,Has weakness persisted or worsened
+Multivariate unusualness,Experimental,Signed IF,Training feature medians,Inspect feature combinations and contrary evidence
+Data quality,MVP separate queue,Missing or incompatible evidence,Original filing and edition,Resolve units buckets perimeter and source availability

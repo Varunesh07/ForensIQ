@@ -1,0 +1,37 @@
+[
+  {
+    "key": "PDSL_2025",
+    "url": "https://nsearchives.nseindia.com/corporate/PDSL_15052025234303_Ltr_BoardMeetingOutcome_15052025.pdf",
+    "status": "ReadTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "MANORAMA_2025",
+    "url": "https://nsearchives.nseindia.com/corporate/MANORAMA_26042025183612_OutcomeofBMSigned.pdf",
+    "status": "ReadTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "BBOX_2026",
+    "url": "https://cdn.blackbox.com/cms/docs/investors/outcome-announcements/se_bmoutcome_q4fy26.pdf",
+    "status": "downloaded",
+    "date": "2026-12-24",
+    "sha256": "6cfbc02bd5943493bb8743d196210bf3772a3ff0fa13375e11e25a6d2ba7d701"
+  },
+  {
+    "key": "GODREJPROP_2026",
+    "url": "https://nsearchives.nseindia.com/corporate/GODREJPROP_04052026123331_SEFinancials04052026.pdf",
+    "status": "ReadTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "WEBELSOLAR_2025",
+    "url": "https://nsearchives.nseindia.com/corporate/WEBELSOLAR_15052025163116_OUTCOMEBMFS15052025WEBSOL.pdf",
+    "status": "ReadTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  }
+]

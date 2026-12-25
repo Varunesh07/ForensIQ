@@ -1,0 +1,19 @@
+test_artifacts (__main__.Validation.test_artifacts) ... ok
+test_cases (__main__.Validation.test_cases) ... ok
+test_comparison (__main__.Validation.test_comparison) ... ok
+test_coverage (__main__.Validation.test_coverage) ... ok
+test_deduplication (__main__.Validation.test_deduplication) ... ok
+test_document_references (__main__.Validation.test_document_references) ... ok
+test_features (__main__.Validation.test_features) ... ok
+test_no_spillover (__main__.Validation.test_no_spillover) ... ok
+test_prior_integrity (__main__.Validation.test_prior_integrity) ... ok
+test_provenance (__main__.Validation.test_provenance) ... ok
+test_recalculation (__main__.Validation.test_recalculation) ... ok
+test_snapshot_identity (__main__.Validation.test_snapshot_identity) ... ok
+test_units (__main__.Validation.test_units) ... ok
+test_working_capital (__main__.Validation.test_working_capital) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.275s
+
+OK

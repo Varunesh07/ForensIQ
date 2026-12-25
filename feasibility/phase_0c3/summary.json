@@ -1,0 +1,70 @@
+{
+  "phase": "0C.3",
+  "verdict": 3,
+  "decision": "Proceed with the five-feature prototype and evidence-gated extensions",
+  "input_rows": 1082,
+  "input_companies": 335,
+  "core_gate_rows": 1029,
+  "core_gate_companies": 325,
+  "source_documents": 32,
+  "documents": [
+    {
+      "status": "new PDF",
+      "document_type": "annual report",
+      "count": 4
+    },
+    {
+      "status": "new PDF",
+      "document_type": "audited results",
+      "count": 3
+    },
+    {
+      "status": "online filing read, no binary",
+      "document_type": "annual report",
+      "count": 2
+    },
+    {
+      "status": "online filing read, no binary",
+      "document_type": "audited results",
+      "count": 4
+    },
+    {
+      "status": "reused PDF",
+      "document_type": "annual report",
+      "count": 17
+    },
+    {
+      "status": "reused PDF",
+      "document_type": "audited results",
+      "count": 2
+    }
+  ],
+  "issuers": 23,
+  "issuer_years": 46,
+  "comparisons": 287,
+  "distinct_cells": 253,
+  "cell_results": {
+    "confirmed match": 237,
+    "absent in dataset": 12,
+    "confirmed extraction error": 2,
+    "comparative difference": 1,
+    "reporting-scope mismatch": 1
+  },
+  "investigations": 18,
+  "outcomes": {
+    "Valid unusual financial behaviour": 6,
+    "Inconclusive due to insufficient evidence": 5,
+    "Potential financial concern requiring further investigation": 4,
+    "Explained exceptional business event": 2,
+    "Confirmed extraction or reporting inconsistency": 1
+  },
+  "feature_roles": {
+    "descriptive": 8,
+    "exploratory": 8,
+    "core": 5,
+    "specialized": 5
+  },
+  "correction_version": "C3_TR_v1",
+  "historical_metrics_unchanged": true,
+  "phase1_started": false
+}

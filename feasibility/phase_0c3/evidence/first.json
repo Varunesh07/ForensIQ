@@ -1,0 +1,44 @@
+[
+  {
+    "key": "E2E_2025",
+    "url": "https://e2e-mainsite-ui.objectstore.e2enetworks.net/Financial_Compliance/Financial_Information/Annual_Reports/FY_2024_2025_2024_2025.pdf",
+    "status": "downloaded",
+    "date": "2026-12-24",
+    "sha256": "825da3879bf6b40613df10dc823f080aca181313fb7aeebdef05792350bd491d"
+  },
+  {
+    "key": "NAUKRI_2024",
+    "url": "https://www.infoedge.in/pdfs/Report_filings/InfoEdge_Annual_Report_2024.pdf",
+    "status": "downloaded",
+    "date": "2026-12-24",
+    "sha256": "b6f5678d820837705ca8d6214c64dff5e21f935e7cd064ecb657327493a1509d"
+  },
+  {
+    "key": "WEBELSOLAR_2025",
+    "url": "https://www.webelsolar.com/storage/invcpdfs/1757397572_68bfc24461b5e.pdf",
+    "status": "SSLError ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "PTC_2024",
+    "url": "https://www.ptcindia.com/wp-content/uploads/2019/07/PTC-AR-2023-24-020924-LRP-web.pdf",
+    "status": "downloaded",
+    "date": "2026-12-24",
+    "sha256": "59620cc7f142c8c6221295b55e6db0bcbdb5c0870739524d471d4556fcc6fd81"
+  },
+  {
+    "key": "MANORAMA_2025",
+    "url": "https://manoramagroup.co.in/uploads/image/Manorama-68943916995510.17139130f4hcdy91.pdf",
+    "status": "ConnectTimeout ",
+    "date": "2026-12-24",
+    "sha256": ""
+  },
+  {
+    "key": "SMLMAH_2024",
+    "url": "https://smlmahindra.com/storage/uploads/annual_reports/2024-SMLI%20Annual%20Report%202024%20.pdf",
+    "status": "downloaded",
+    "date": "2026-12-24",
+    "sha256": "92d0f5cf81bc225e9fe150063963fede4fdf45ceeb16491f061fc74cb746f951"
+  }
+]

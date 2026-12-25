@@ -1,0 +1,8 @@
+id,feature,before,after,effect,core_change
+ASTRAMICRO_2025,receivable_days,0.0,273.6041637797816,revised,False
+ASTRAMICRO_2025,receivables_assets,0.0,0.4269394643543508,revised,False
+ASTRAMICRO_2026,receivable_days,2.056273971535931,216.9545275782178,revised,False
+ASTRAMICRO_2026,receivables_assets,0.003320258534037469,0.35031573207707556,revised,False
+ASTRAMICRO_2026,receivables_growth,,-0.12243129487496907,newly calculable,False
+ASTRAMICRO_2026,tr_gap,,-0.22914455135898099,newly calculable,False
+ASTRAMICRO_2026,days_change,2.056273971535931,-56.649636201563766,revised,False

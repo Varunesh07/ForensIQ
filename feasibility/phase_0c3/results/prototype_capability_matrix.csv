@@ -1,0 +1,19 @@
+module,capability,status
+Market intelligence,Year and industry coverage with categorized priorities,Essential MVP
+Market intelligence,Trend distributions and industry concentration,Optional enhancement
+Company explorer,Statement summary ratios profit and cash charts,Essential MVP
+Company explorer,Historical changes and supported peer medians,Essential MVP
+Company explorer,Source-gated receivables and inventory gaps,Essential MVP
+Company explorer,Liquidity comparisons,Optional enhancement
+Anomaly intelligence,Tail screen Z explanations and cash regression,Essential MVP
+Anomaly intelligence,Two-year cash and accrual flags where consecutive,Essential MVP
+Anomaly intelligence,Experimental forest and disagreement overlay,Optional enhancement
+Anomaly intelligence,Live fitting and forecasting,Deferred
+Data quality centre,Lineage exceptions evidence editions and corrections,Essential MVP
+Investigation workspace,Queue budget case statuses notes and questions,Essential MVP
+Investigation workspace,Personal watchlist,Optional enhancement
+Research evaluation,Frozen metrics intervention designs coverage and limitations,Essential MVP
+Research evaluation,Interactive ablation and stability comparisons,Optional enhancement
+Platform,Concurrent multi-user authentication,Deferred
+Platform,Automated financial decisions or fraud and default probabilities,Unsupported
+Platform,Price forecasts and trading advice,Unsupported
