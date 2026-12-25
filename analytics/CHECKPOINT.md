@@ -62,3 +62,15 @@ Generated local datasets are in `.local-data/analytics/phase_1b/`. The replay pr
 All 26 application tests passed (16 new Phase 1B tests and 10 Phase 1A tests), as did all 14 saved Phase 0C.3 regressions. A second pipeline execution reproduced all 12 generated files byte for byte.
 
 The Phase 1B commit is `Implement reusable financial feature engineering pipeline` on phase-1. Phase 1C starts from `core_financial_features.parquet`, `extended_financial_features.parquet`, `feature_eligibility.parquet` and `feature_provenance.parquet` in the private output directory, using the frozen model specification and stable observation IDs. No anomaly scoring or new model experiments have been performed.
+
+## Phase 1C.1 checkpoint
+
+The statistical scoring, historical context and archived replay modules are under `analytics/statistics/`. Run `.\.venv\Scripts\python.exe -B -m analytics.statistics.pipeline` from the active workspace. Outputs remain in `.local-data/analytics/phase_1c1/`. The exact supplemental archive files in `replay.py` were mirrored with verified SHA-256 fingerprints.
+
+The Phase 1B population remains unchanged: 1,082 observations and 1,029 joint core-eligible rows. The frozen application reference uses 412 FY2018–22 rows, 126 FY2023 and 491 FY2024–26 observations are scored, and 53 quality-withheld rows remain separate. Working-capital eligibility is unchanged. Industry support covers 353 scored observations across all five features; the remaining 264 use pooled fallback. Historical eligible adjacent periods cover 559 rows, and three-to-five-year prior cash context covers 163 rows.
+
+The original F1 benchmark replay matched 3,633 scores and 3,633 original ordinal ranks, 18,165 feature deviations and 7,090 historical indicator values. The largest score difference was approximately 1.78e-15 at 1e-9 absolute and relative tolerance. This comparison uses the archived population and operations, separate from application scores. No model selection, synthetic experiments, Ridge or Isolation Forest were performed.
+
+All 36 application tests passed, including 10 Phase 1C.1 tests and the 26 Phase 1A/1B regressions. Deterministic generation reproduced all 13 output files byte for byte. The archived reference-detail comparison also matched 18,165 feature records (observed value, reference center, scale and reference percentiles).
+
+Phase 1C.2 should use the existing Phase 1B Parquet inputs, frozen statistical `reference_population.parquet`, `statistical_scores.parquet`, `ranked_investigation_candidates.parquet` and `feature_statistical_contributions.parquet`. Join on observation ID and keep model scores and quality reviews separate. The complete command and output contract are in analytics/README.md.

@@ -92,3 +92,36 @@ The registry implements 26 definitions from the final Phase 0C.3 dictionary (5 c
 The frozen replay matched 5,410 comparable F1 core values, 23,885 PAT_v1 extended values and 23,887 C3_TR_v1 extended values, with zero numerical or missing-value mismatches at absolute and relative tolerance 1e-9. All 28,132 archived per-feature eligibility decisions matched exactly. The core cohort is 1,029 observations across 325 issuers; receivables and inventory gap gates admit 9 and 12 observations, respectively, with 6 jointly eligible and 5 jointly core-eligible. The pipeline also checks the earlier source-cell flags, common-edition evidence and correction sensitivity; a mismatch fails generation.
 
 For Phase 1C consume the core Parquet file by stable observation ID, keep the extended and eligibility Parquet files for contextual and specialized modules, and join source input provenance when investigating exclusions. Use the approved final model specification for chronological reference sets. This phase performs no scoring, training, or independent financial source research.
+
+## Phase 1C.1 statistical scoring
+
+Run with the validated Phase 1B output directory and the original archived F1 benchmark inputs restored under the private root. The additional archived paths are listed in `analytics/statistics/replay.py` (`ARCHIVE`).
+
+```powershell
+.\.venv\Scripts\python.exe -B -m analytics.statistics.pipeline
+```
+
+The application freezes a pooled reference of 412 provisional core-eligible FY2018–22 observations (201 issuers). FY2023 is the validation partition and FY2024–26 is the historical-test partition. Both later partitions receive retrospective scores from the same frozen reference. The 412 reference rows are excluded from the ranked queue; the 53 quality-withheld observations enter only the separate review outputs. This is retrospective screening because actual filing-date availability has not been established. The original 1,082-observation F1 benchmark remains a separate population.
+
+The primary score is the maximum positive oriented empirical deviation, `(L+U+1)/(n+1) - 1`, where L and U are strict-below and at-or-below counts. All five core features point toward the upper tail except operating cash yield, which points toward the lower tail. Tied candidate scores use stable observation IDs, with tie counts displayed. Review capacities are 5, 10, 20 and 50; `analytics.statistics.scoring.review_queue(scores, budget=20)` selects a capacity without changing the rank.
+
+Supporting scores use sample-standard-deviation Z, positive oriented mean and maximum, modified Z with `1.4826 × MAD` and `IQR / 1.349` fallback, and distance beyond the nearest quartile divided by IQR. The MAD and IQR directional aggregate is the mean; maximum absolute Z, MAD and IQR and opposite-direction Z are separate contextual views. Zero or numerically degenerate scales (machine epsilon relative to reference magnitude) suppress the affected dispersion component in the application. Empirical tails remain defined on a sufficiently supported constant reference. No combined risk score is fitted.
+
+Industry context requires at least 25 finite reference observations and 8 distinct reference issuers for each feature. Unsupported or degenerate industry spreads fall back to the pooled reference with explicit reasons and actual support. Historical indicators use consecutive eligible fiscal observations, reset at gaps and quality/scope breaks, and use three to five prior years for cash medians, strict lower-tail comparisons, median pairwise slopes and EWMA alpha 0.5. Repeated top-20 annual primary membership uses the approved default review budget within each scored year against the frozen reference. It is supporting context, separate from the combined later-year queue.
+
+Private outputs under `.local-data/analytics/phase_1c1/`:
+
+| File | Contents |
+|---|---|
+| `statistical_scores.parquet` | Observation-level primary and diagnostic scores, chronology and quality flags |
+| `feature_statistical_contributions.parquet`, `empirical_tail_scores.parquet` | Signed inputs, directions, reference statistics, counts, tail contributions and source-quality context |
+| `industry_comparisons.parquet` | Feature values, selected peer/pooled quartiles, percentiles, reference period and support |
+| `historical_indicators.parquet` | Adjacent changes, repeated cash/accrual flags, rolling references, support and history status |
+| `ranked_investigation_candidates.parquet` | Stable primary ranks with exact tie groups, configurable budgets and historical diagnostics |
+| `reference_population.parquet` | Frozen reference IDs, five feature values and reference/version metadata |
+| `withheld_observations.parquet`, `withheld_feature_reasons.parquet` | Separate quality queue, input restrictions and correction/evidence references |
+| `historical_benchmark.csv`, `historical_indicator_benchmark.csv`, `input_manifest.csv`, `validation_summary.json` | Archived numerical comparisons, immutable input hashes and run outcomes |
+
+The original F1 chronological replay matched all 3,633 real-observation scores and ordinal ranks over seven statistical methods, 18,165 signed feature deviations and 7,090 historical indicator values within absolute and relative tolerance 1e-9. Archived zero-scale conventions are used only for the benchmark replay. The new application has 617 scored later-year observations, 353 with fully supported industry comparisons and 264 using pooled fallback. Adjacent historical context is available for 559 eligible observations and three-to-five-year cash context for 163. New scores are investigation priorities; prior synthetic performance is not an application evaluation.
+
+Phase 1C.2 should join its approved ML or regression outputs to these files by `id`, using `reference_population.parquet` and the existing feature versions. Keep statistical tail rank, contextual methods, future ML diagnostics and quality items distinct.
