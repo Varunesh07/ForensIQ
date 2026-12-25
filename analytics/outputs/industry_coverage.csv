@@ -1,0 +1,312 @@
+population,industry,fy_end_year,observations,companies,thin_group
+F1 all,Automobile and Auto Components,2018,2,2,true
+F1 all,Automobile and Auto Components,2019,7,7,true
+F1 all,Automobile and Auto Components,2020,7,7,true
+F1 all,Automobile and Auto Components,2021,11,11,false
+F1 all,Automobile and Auto Components,2022,11,11,false
+F1 all,Automobile and Auto Components,2023,14,14,false
+F1 all,Automobile and Auto Components,2024,10,10,false
+F1 all,Automobile and Auto Components,2025,14,14,false
+F1 all,Automobile and Auto Components,2026,15,15,false
+F1 all,Capital Goods,2018,2,2,true
+F1 all,Capital Goods,2019,10,10,false
+F1 all,Capital Goods,2020,18,18,false
+F1 all,Capital Goods,2021,21,21,false
+F1 all,Capital Goods,2022,21,21,false
+F1 all,Capital Goods,2023,26,26,false
+F1 all,Capital Goods,2024,33,33,false
+F1 all,Capital Goods,2025,40,40,false
+F1 all,Capital Goods,2026,42,42,false
+F1 all,Chemicals,2018,1,1,true
+F1 all,Chemicals,2019,2,2,true
+F1 all,Chemicals,2020,8,8,true
+F1 all,Chemicals,2021,6,6,true
+F1 all,Chemicals,2022,5,5,true
+F1 all,Chemicals,2023,8,8,true
+F1 all,Chemicals,2024,10,10,false
+F1 all,Chemicals,2025,13,13,false
+F1 all,Chemicals,2026,12,12,false
+F1 all,Construction,2019,3,3,true
+F1 all,Construction,2020,3,3,true
+F1 all,Construction,2021,5,5,true
+F1 all,Construction,2022,2,2,true
+F1 all,Construction,2023,4,4,true
+F1 all,Construction,2024,7,7,true
+F1 all,Construction,2025,2,2,true
+F1 all,Construction,2026,3,3,true
+F1 all,Construction Materials,2018,3,3,true
+F1 all,Construction Materials,2020,2,2,true
+F1 all,Construction Materials,2021,3,3,true
+F1 all,Construction Materials,2022,3,3,true
+F1 all,Construction Materials,2023,2,2,true
+F1 all,Construction Materials,2024,3,3,true
+F1 all,Construction Materials,2025,1,1,true
+F1 all,Construction Materials,2026,2,2,true
+F1 all,Consumer Durables,2019,6,6,true
+F1 all,Consumer Durables,2020,10,10,false
+F1 all,Consumer Durables,2021,9,9,true
+F1 all,Consumer Durables,2022,10,10,false
+F1 all,Consumer Durables,2023,12,12,false
+F1 all,Consumer Durables,2024,13,13,false
+F1 all,Consumer Durables,2025,11,11,false
+F1 all,Consumer Durables,2026,14,14,false
+F1 all,Consumer Services,2018,1,1,true
+F1 all,Consumer Services,2019,5,5,true
+F1 all,Consumer Services,2020,6,6,true
+F1 all,Consumer Services,2021,5,5,true
+F1 all,Consumer Services,2022,6,6,true
+F1 all,Consumer Services,2023,6,6,true
+F1 all,Consumer Services,2024,6,6,true
+F1 all,Consumer Services,2025,10,10,false
+F1 all,Consumer Services,2026,9,9,true
+F1 all,Fast Moving Consumer Goods,2018,8,8,true
+F1 all,Fast Moving Consumer Goods,2019,10,10,false
+F1 all,Fast Moving Consumer Goods,2020,8,8,true
+F1 all,Fast Moving Consumer Goods,2021,9,9,true
+F1 all,Fast Moving Consumer Goods,2022,9,9,true
+F1 all,Fast Moving Consumer Goods,2023,12,12,false
+F1 all,Fast Moving Consumer Goods,2024,16,16,false
+F1 all,Fast Moving Consumer Goods,2025,17,17,false
+F1 all,Fast Moving Consumer Goods,2026,16,16,false
+F1 all,Healthcare,2018,4,4,true
+F1 all,Healthcare,2019,11,11,false
+F1 all,Healthcare,2020,8,8,true
+F1 all,Healthcare,2021,14,14,false
+F1 all,Healthcare,2022,14,14,false
+F1 all,Healthcare,2023,13,13,false
+F1 all,Healthcare,2024,17,17,false
+F1 all,Healthcare,2025,13,13,false
+F1 all,Healthcare,2026,17,17,false
+F1 all,Information Technology,2018,1,1,true
+F1 all,Information Technology,2019,1,1,true
+F1 all,Information Technology,2020,5,5,true
+F1 all,Information Technology,2021,7,7,true
+F1 all,Information Technology,2022,5,5,true
+F1 all,Information Technology,2023,8,8,true
+F1 all,Information Technology,2024,9,9,true
+F1 all,Information Technology,2025,18,18,false
+F1 all,Information Technology,2026,17,17,false
+F1 all,Media Entertainment & Publication,2020,3,3,true
+F1 all,Media Entertainment & Publication,2021,3,3,true
+F1 all,Media Entertainment & Publication,2022,2,2,true
+F1 all,Media Entertainment & Publication,2023,1,1,true
+F1 all,Media Entertainment & Publication,2024,1,1,true
+F1 all,Media Entertainment & Publication,2025,1,1,true
+F1 all,Media Entertainment & Publication,2026,1,1,true
+F1 all,Metals & Mining,2019,5,5,true
+F1 all,Metals & Mining,2020,4,4,true
+F1 all,Metals & Mining,2021,5,5,true
+F1 all,Metals & Mining,2022,2,2,true
+F1 all,Metals & Mining,2023,3,3,true
+F1 all,Metals & Mining,2024,1,1,true
+F1 all,Metals & Mining,2025,5,5,true
+F1 all,Metals & Mining,2026,8,8,true
+F1 all,Oil Gas & Consumable Fuels,2019,2,2,true
+F1 all,Oil Gas & Consumable Fuels,2020,2,2,true
+F1 all,Oil Gas & Consumable Fuels,2021,3,3,true
+F1 all,Oil Gas & Consumable Fuels,2022,4,4,true
+F1 all,Oil Gas & Consumable Fuels,2023,4,4,true
+F1 all,Oil Gas & Consumable Fuels,2024,6,6,true
+F1 all,Oil Gas & Consumable Fuels,2025,6,6,true
+F1 all,Oil Gas & Consumable Fuels,2026,6,6,true
+F1 all,Power,2018,2,2,true
+F1 all,Power,2019,5,5,true
+F1 all,Power,2020,5,5,true
+F1 all,Power,2021,7,7,true
+F1 all,Power,2022,4,4,true
+F1 all,Power,2023,5,5,true
+F1 all,Power,2024,8,8,true
+F1 all,Power,2025,4,4,true
+F1 all,Power,2026,8,8,true
+F1 all,Realty,2018,1,1,true
+F1 all,Realty,2019,4,4,true
+F1 all,Realty,2020,4,4,true
+F1 all,Realty,2021,2,2,true
+F1 all,Realty,2022,4,4,true
+F1 all,Realty,2023,2,2,true
+F1 all,Realty,2024,3,3,true
+F1 all,Realty,2025,5,5,true
+F1 all,Realty,2026,6,6,true
+F1 all,Services,2019,3,3,true
+F1 all,Services,2020,2,2,true
+F1 all,Services,2021,3,3,true
+F1 all,Services,2022,3,3,true
+F1 all,Services,2023,5,5,true
+F1 all,Services,2024,5,5,true
+F1 all,Services,2025,4,4,true
+F1 all,Services,2026,4,4,true
+F1 all,Telecommunication,2018,1,1,true
+F1 all,Telecommunication,2019,1,1,true
+F1 all,Telecommunication,2020,1,1,true
+F1 all,Telecommunication,2021,1,1,true
+F1 all,Telecommunication,2022,2,2,true
+F1 all,Telecommunication,2023,3,3,true
+F1 all,Telecommunication,2024,3,3,true
+F1 all,Telecommunication,2025,3,3,true
+F1 all,Telecommunication,2026,2,2,true
+F1 all,Textiles,2018,1,1,true
+F1 all,Textiles,2019,2,2,true
+F1 all,Textiles,2020,5,5,true
+F1 all,Textiles,2021,3,3,true
+F1 all,Textiles,2022,2,2,true
+F1 all,Textiles,2023,3,3,true
+F1 all,Textiles,2024,6,6,true
+F1 all,Textiles,2025,6,6,true
+F1 all,Textiles,2026,5,5,true
+F1 all,Utilities,2022,1,1,true
+F1 all,Utilities,2025,1,1,true
+F1 all,Utilities,2026,1,1,true
+F1 eligible core,Automobile and Auto Components,2018,2,2,true
+F1 eligible core,Automobile and Auto Components,2019,7,7,true
+F1 eligible core,Automobile and Auto Components,2020,7,7,true
+F1 eligible core,Automobile and Auto Components,2021,11,11,false
+F1 eligible core,Automobile and Auto Components,2022,10,10,false
+F1 eligible core,Automobile and Auto Components,2023,14,14,false
+F1 eligible core,Automobile and Auto Components,2024,10,10,false
+F1 eligible core,Automobile and Auto Components,2025,14,14,false
+F1 eligible core,Automobile and Auto Components,2026,15,15,false
+F1 eligible core,Capital Goods,2018,1,1,true
+F1 eligible core,Capital Goods,2019,10,10,false
+F1 eligible core,Capital Goods,2020,17,17,false
+F1 eligible core,Capital Goods,2021,19,19,false
+F1 eligible core,Capital Goods,2022,21,21,false
+F1 eligible core,Capital Goods,2023,26,26,false
+F1 eligible core,Capital Goods,2024,29,29,false
+F1 eligible core,Capital Goods,2025,40,40,false
+F1 eligible core,Capital Goods,2026,42,42,false
+F1 eligible core,Chemicals,2018,1,1,true
+F1 eligible core,Chemicals,2019,2,2,true
+F1 eligible core,Chemicals,2020,8,8,true
+F1 eligible core,Chemicals,2021,6,6,true
+F1 eligible core,Chemicals,2022,5,5,true
+F1 eligible core,Chemicals,2023,8,8,true
+F1 eligible core,Chemicals,2024,10,10,false
+F1 eligible core,Chemicals,2025,12,12,false
+F1 eligible core,Chemicals,2026,12,12,false
+F1 eligible core,Construction,2019,3,3,true
+F1 eligible core,Construction,2020,3,3,true
+F1 eligible core,Construction,2021,5,5,true
+F1 eligible core,Construction,2022,2,2,true
+F1 eligible core,Construction,2023,4,4,true
+F1 eligible core,Construction,2024,7,7,true
+F1 eligible core,Construction,2025,2,2,true
+F1 eligible core,Construction,2026,3,3,true
+F1 eligible core,Construction Materials,2018,3,3,true
+F1 eligible core,Construction Materials,2020,2,2,true
+F1 eligible core,Construction Materials,2021,3,3,true
+F1 eligible core,Construction Materials,2022,3,3,true
+F1 eligible core,Construction Materials,2023,2,2,true
+F1 eligible core,Construction Materials,2024,3,3,true
+F1 eligible core,Construction Materials,2025,1,1,true
+F1 eligible core,Construction Materials,2026,2,2,true
+F1 eligible core,Consumer Durables,2019,6,6,true
+F1 eligible core,Consumer Durables,2020,10,10,false
+F1 eligible core,Consumer Durables,2021,9,9,true
+F1 eligible core,Consumer Durables,2022,9,9,true
+F1 eligible core,Consumer Durables,2023,12,12,false
+F1 eligible core,Consumer Durables,2024,13,13,false
+F1 eligible core,Consumer Durables,2025,11,11,false
+F1 eligible core,Consumer Durables,2026,13,13,false
+F1 eligible core,Consumer Services,2018,1,1,true
+F1 eligible core,Consumer Services,2019,5,5,true
+F1 eligible core,Consumer Services,2020,6,6,true
+F1 eligible core,Consumer Services,2021,5,5,true
+F1 eligible core,Consumer Services,2022,4,4,true
+F1 eligible core,Consumer Services,2023,6,6,true
+F1 eligible core,Consumer Services,2024,4,4,true
+F1 eligible core,Consumer Services,2025,9,9,true
+F1 eligible core,Consumer Services,2026,9,9,true
+F1 eligible core,Fast Moving Consumer Goods,2018,8,8,true
+F1 eligible core,Fast Moving Consumer Goods,2019,10,10,false
+F1 eligible core,Fast Moving Consumer Goods,2020,8,8,true
+F1 eligible core,Fast Moving Consumer Goods,2021,8,8,true
+F1 eligible core,Fast Moving Consumer Goods,2022,9,9,true
+F1 eligible core,Fast Moving Consumer Goods,2023,12,12,false
+F1 eligible core,Fast Moving Consumer Goods,2024,15,15,false
+F1 eligible core,Fast Moving Consumer Goods,2025,16,16,false
+F1 eligible core,Fast Moving Consumer Goods,2026,16,16,false
+F1 eligible core,Healthcare,2018,4,4,true
+F1 eligible core,Healthcare,2019,11,11,false
+F1 eligible core,Healthcare,2020,7,7,true
+F1 eligible core,Healthcare,2021,14,14,false
+F1 eligible core,Healthcare,2022,13,13,false
+F1 eligible core,Healthcare,2023,13,13,false
+F1 eligible core,Healthcare,2024,16,16,false
+F1 eligible core,Healthcare,2025,10,10,false
+F1 eligible core,Healthcare,2026,16,16,false
+F1 eligible core,Information Technology,2019,1,1,true
+F1 eligible core,Information Technology,2020,5,5,true
+F1 eligible core,Information Technology,2021,6,6,true
+F1 eligible core,Information Technology,2022,5,5,true
+F1 eligible core,Information Technology,2023,8,8,true
+F1 eligible core,Information Technology,2024,9,9,true
+F1 eligible core,Information Technology,2025,16,16,false
+F1 eligible core,Information Technology,2026,16,16,false
+F1 eligible core,Media Entertainment & Publication,2020,3,3,true
+F1 eligible core,Media Entertainment & Publication,2021,3,3,true
+F1 eligible core,Media Entertainment & Publication,2022,2,2,true
+F1 eligible core,Media Entertainment & Publication,2023,1,1,true
+F1 eligible core,Media Entertainment & Publication,2024,1,1,true
+F1 eligible core,Media Entertainment & Publication,2026,1,1,true
+F1 eligible core,Metals & Mining,2019,5,5,true
+F1 eligible core,Metals & Mining,2020,4,4,true
+F1 eligible core,Metals & Mining,2021,5,5,true
+F1 eligible core,Metals & Mining,2022,2,2,true
+F1 eligible core,Metals & Mining,2023,3,3,true
+F1 eligible core,Metals & Mining,2024,1,1,true
+F1 eligible core,Metals & Mining,2025,5,5,true
+F1 eligible core,Metals & Mining,2026,8,8,true
+F1 eligible core,Oil Gas & Consumable Fuels,2019,2,2,true
+F1 eligible core,Oil Gas & Consumable Fuels,2020,2,2,true
+F1 eligible core,Oil Gas & Consumable Fuels,2021,3,3,true
+F1 eligible core,Oil Gas & Consumable Fuels,2022,4,4,true
+F1 eligible core,Oil Gas & Consumable Fuels,2023,4,4,true
+F1 eligible core,Oil Gas & Consumable Fuels,2024,6,6,true
+F1 eligible core,Oil Gas & Consumable Fuels,2025,6,6,true
+F1 eligible core,Oil Gas & Consumable Fuels,2026,6,6,true
+F1 eligible core,Power,2018,2,2,true
+F1 eligible core,Power,2019,5,5,true
+F1 eligible core,Power,2020,5,5,true
+F1 eligible core,Power,2021,6,6,true
+F1 eligible core,Power,2022,3,3,true
+F1 eligible core,Power,2023,4,4,true
+F1 eligible core,Power,2024,6,6,true
+F1 eligible core,Power,2025,4,4,true
+F1 eligible core,Power,2026,8,8,true
+F1 eligible core,Realty,2019,3,3,true
+F1 eligible core,Realty,2020,3,3,true
+F1 eligible core,Realty,2021,1,1,true
+F1 eligible core,Realty,2022,3,3,true
+F1 eligible core,Realty,2023,1,1,true
+F1 eligible core,Realty,2024,2,2,true
+F1 eligible core,Realty,2025,3,3,true
+F1 eligible core,Realty,2026,5,5,true
+F1 eligible core,Services,2019,3,3,true
+F1 eligible core,Services,2020,2,2,true
+F1 eligible core,Services,2021,3,3,true
+F1 eligible core,Services,2022,3,3,true
+F1 eligible core,Services,2023,3,3,true
+F1 eligible core,Services,2024,4,4,true
+F1 eligible core,Services,2025,3,3,true
+F1 eligible core,Services,2026,4,4,true
+F1 eligible core,Telecommunication,2018,1,1,true
+F1 eligible core,Telecommunication,2019,1,1,true
+F1 eligible core,Telecommunication,2020,1,1,true
+F1 eligible core,Telecommunication,2021,1,1,true
+F1 eligible core,Telecommunication,2022,2,2,true
+F1 eligible core,Telecommunication,2023,2,2,true
+F1 eligible core,Telecommunication,2024,3,3,true
+F1 eligible core,Telecommunication,2025,3,3,true
+F1 eligible core,Telecommunication,2026,2,2,true
+F1 eligible core,Textiles,2018,1,1,true
+F1 eligible core,Textiles,2019,2,2,true
+F1 eligible core,Textiles,2020,5,5,true
+F1 eligible core,Textiles,2021,3,3,true
+F1 eligible core,Textiles,2022,2,2,true
+F1 eligible core,Textiles,2023,3,3,true
+F1 eligible core,Textiles,2024,6,6,true
+F1 eligible core,Textiles,2025,6,6,true
+F1 eligible core,Textiles,2026,5,5,true
+F1 eligible core,Utilities,2022,1,1,true
+F1 eligible core,Utilities,2025,1,1,true
+F1 eligible core,Utilities,2026,1,1,true

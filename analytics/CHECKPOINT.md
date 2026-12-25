@@ -1,0 +1,43 @@
+# Phase 1A checkpoint
+
+Status — Data foundation and SQL profiling implemented and validated on branch `phase-1`. The approved Phase 0C.3 commit `6ba3bbe450ac3757101683c59315b6eb5182b09c` was fast-forwarded into `main` before branching.
+
+## Deliverables
+
+- `analytics/config.py`, `data_catalog.py` and `profiling.py` provide root resolution, immutable input loading, schema validation, views and export.
+- `analytics/queries/` holds reusable SQL, `analytics/requirements.txt` pins DuckDB, and `analytics/outputs/` holds the lightweight reproducible catalog and profiling artifacts.
+- `tests/test_data_foundation.py` and `tests/test_profiling.py` cover local data and synthetic edge cases.
+- Five historical receivables cases reproduced from source evidence (Bharat Forge, Caplin Point, Ashok Leyland, Dr. Reddy's and Coforge). Four were confirmed extraction errors. Caplin Point was classified as financially valid but unusual.
+
+## Phase 1B input contracts
+
+| Path relative to repository root | Required keys and purpose |
+|---|---|
+| data/raw/Phddata/downloads/fin_core_wide.csv.gz | symbol, basis, fy, fy_end_year, period_type, pages; as-extracted financial rows |
+| feasibility/phase_0a1/field_quality.csv.gz | symbol, basis, fy, fy_end_year, field; raw, value, missing, future, eligible, unit, verified, corrected, suspected, higher |
+| feasibility/phase_0b/matrix.csv and B5_PAT_v1.csv | id, symbol, basis, fy_end_year; original and PAT-corrected amounts, prior assets and sales |
+| feasibility/phase_0c2/datasets/F0.csv and F1.csv | id, symbol, basis, fy_end_year; archived core feature observations and PAT sensitivity |
+| feasibility/phase_0c3/datasets/extended_C3_TR_v1.csv | id, symbol, basis, fy_end_year; 26 ratios and TR_override |
+| feasibility/phase_0c3/datasets/feature_eligibility.csv | id and 26 boolean masks |
+| feasibility/phase_0a1/corrections_all.csv, feasibility/phase_0c3/results/correction_ledger.csv | symbol, basis, year, field, amounts and source provenance |
+
+All amounts must be traceable to a version and input key. Use `analytics.profiling.open_database()` to inspect the provisional `core_population` (1,029 observations, 325 issuers). Start Phase 1B from the PAT_v1 matrix and 0A.1 field-quality inputs, using the final feature dictionary and eligibility flags to build and test the five core feature calculations. Check parity against F1 for eligible rows, preserving nulls and denominator and period rules. Keep versioned correction ledgers, unresolved fields and the C3 Astra working-capital hold visible.
+
+## Reproduction and tests
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r analytics/requirements.txt
+.\.venv\Scripts\python.exe -m analytics.profiling
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -B feasibility/phase_0c3/tests/test_phase.py
+git log -1 --oneline
+git status -sb
+```
+
+All 10 new tests passed, covering the catalog, actual population and correction counts, verified versus unresolved zero, duplicate handling, reporting basis separation, missing periods, denominator handling and reproduction of the five archived cases. All 14 saved Phase 0C.3 regression tests also passed.
+
+The phase commit uses the message `Implement financial data foundation and DuckDB profiling`. Retrieve its hash using the Git command above. No remotes or upstream dataset changes were made.
+
+Remaining development begins with Phase 1B financial feature engineering. Subsequent scoring, explanations, backend, frontend and deployment remain deferred. Earlier unresolved evidence and scope limitations carry forward.
+
+The original private commit hashes above identify the preserved research history. The sanitized public history has different hashes. Public issuer-level industry fields are blank; use the exact authorized data root documented in RESTORE.md for full reproduction.
