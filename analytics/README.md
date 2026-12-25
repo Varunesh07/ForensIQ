@@ -12,7 +12,7 @@ From the repository root, with the existing archived research inputs restored as
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-The runner creates an in-memory DuckDB database for each execution and exports CSVs to [outputs](outputs/). No persistent database is needed. Supply `--root` or the `FORENSIQ_ROOT` environment variable to resolve inputs elsewhere and `--output` to use a different results directory. The default root derives from the package location.
+The runner creates an in-memory DuckDB database for each execution. No persistent database is needed. In the active D:/ForensIQ workspace it automatically uses the complete ignored `.local-data/` root and exports regenerated CSVs to `.local-data/analytics/outputs/`. The tracked [outputs](outputs/) document the established publication results. Supply `--root` or the `FORENSIQ_ROOT` environment variable to resolve inputs elsewhere and `--output` to use a different results directory. Without a local input mirror or explicit setting, the default root derives from the package location.
 
 Use `open_database()` and `run_query(db, name)` from `analytics.profiling` for interactive SQL.
 

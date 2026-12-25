@@ -11,3 +11,9 @@ NSE exchange metadata and underlying issuer reports have separate rights. Redist
 The [publication redaction manifest](PUBLICATION_REDACTIONS.csv) identifies each modified historical file by original and public SHA-256. The original research manifests continue to fingerprint exact private historical inputs. Blanked industry values in the public extracts are deliberate omissions. The saved industry aggregates document the original local runs. For full industry profiling and historical parity use the authorized, exact local inputs described in [RESTORE.md](RESTORE.md).
 
 On the phase-1 branch, analytics/README.md and analytics/CHECKPOINT.md describe implementation and testing. The proposed core population is provisional. The platform is intended for investigation and educational demonstration.
+
+## Local development
+
+D:/ForensIQ is the active development workspace. Complete authorized financial inputs, including issuer-industry assignments and the original versioned corrections, reside in the Git-ignored `.local-data/` input root. The analytics runner selects it automatically and stores regenerated outputs there. Explicit `--root` and `FORENSIQ_ROOT` settings remain available for alternate authorized inputs.
+
+Tracked extracts and the recorded output summaries are the publication versions. Keep complete exchange metadata, original private extracts, raw inputs and generated local outputs out of commits. See [RESTORE.md](RESTORE.md) for local restoration and verification. Phase 1A is complete; Phase 1B financial feature engineering is the next development milestone.

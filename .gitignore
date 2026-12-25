@@ -62,3 +62,6 @@ suspicious_records.csv
 /feasibility/phase_0a1/evidence/micro.csv
 *.duckdb
 *.duckdb.wal
+
+# Complete private local inputs and locally regenerated outputs
+/.local-data/

@@ -29,15 +29,19 @@ All amounts must be traceable to a version and input key. Use `analytics.profili
 .\.venv\Scripts\python.exe -m pip install -r analytics/requirements.txt
 .\.venv\Scripts\python.exe -m analytics.profiling
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe -B feasibility/phase_0c3/tests/test_phase.py
+.\.venv\Scripts\python.exe -B D:\ForensIQ_Publication_Backup\workspace\feasibility\phase_0c3\tests\test_phase.py
 git log -1 --oneline
 git status -sb
 ```
 
 All 10 new tests passed, covering the catalog, actual population and correction counts, verified versus unresolved zero, duplicate handling, reporting basis separation, missing periods, denominator handling and reproduction of the five archived cases. All 14 saved Phase 0C.3 regression tests also passed.
 
-The phase commit uses the message `Implement financial data foundation and DuckDB profiling`. Retrieve its hash using the Git command above. No remotes or upstream dataset changes were made.
+The Phase 1A implementation commit uses the message `Implement financial data foundation and DuckDB profiling`. The active branch is phase-1. The origin is the approved GitHub repository, and the upstream dataset checkout remains unchanged. Retrieve the current consolidation commit using the Git command above.
 
 Remaining development begins with Phase 1B financial feature engineering. Subsequent scoring, explanations, backend, frontend and deployment remain deferred. Earlier unresolved evidence and scope limitations carry forward.
 
 The original private commit hashes above identify the preserved research history. The sanitized public history has different hashes. Public issuer-level industry fields are blank; use the exact authorized data root documented in RESTORE.md for full reproduction.
+
+After consolidation, D:/ForensIQ is the active workspace. The analytics runner automatically uses `.local-data/` with the exact full catalog inputs, including the original industry labels, corrected values and eligibility information. Local profiling outputs are written under that ignored root. The verified backup preserves the original research tree for historical regression checks. Phase 1B may begin from the private PAT_v1 matrix and eligibility masks after the consolidation verification.
+
+Consolidation verification passed all 10 Phase 1A tests and all 14 saved Phase 0C.3 regression tests. All 10 regenerated profiling CSVs matched the saved records exactly, including 1,029 core observations across 325 issuers, 19 industry labels and the five receivables investigations.

@@ -12,12 +12,15 @@ The original Phase 0A.1 exchange crosswalk is intentionally local-only: `feasibi
 
 The public copies of issuer-level research tables and explanation JSONs deliberately have blank industry fields. See `PUBLICATION_REDACTIONS.csv` for affected file versions, original SHA-256 and public SHA-256. Keep exact original datasets in a separate authorized private data root. Do not overwrite the public tracked extracts or stage private replacements. Historical manifests validate the exact private versions, and their hashes are intentionally retained.
 
-For full Phase 1A reproduction from the sanitized code checkout, set `FORENSIQ_ROOT` to the authorized original workspace or verified private backup and choose an independent output directory. For example in PowerShell:
+The consolidated active workspace is D:/ForensIQ. The ignored `.local-data/` directory mirrors the complete Phase 1A catalog inputs and the original versions of the redacted research artifacts. Its `LOCAL_INPUT_SHA256.csv` records the verified original file hashes. The existing raw data, exchange crosswalk and evidence remain in their legacy local paths. The original full research workspace is also preserved in D:/ForensIQ_Publication_Backup/workspace. The public publication copy and the verified backup remain separate and unchanged.
+
+The analytics runner automatically uses `.local-data/` when present. Its default regenerated outputs go to `.local-data/analytics/outputs/`. From D:/ForensIQ run:
 
 ```powershell
-$env:FORENSIQ_ROOT = 'D:\ForensIQ_Publication_Backup\workspace'
-D:\ForensIQ\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
-D:\ForensIQ\.venv\Scripts\python.exe -B -m analytics.profiling --output D:\ForensIQ_Publication_Backup/verification_outputs
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -B -m analytics.profiling
 ```
 
-These paths illustrate the local development layout. Other users must supply appropriately authorized data. The precomputed industry aggregates in the public tree come from the preserved original workflow. The public row-level extracts preserve financial amounts, results and feature eligibility but omit issuer-industry mappings.
+If rebuilding the local input mirror, restore the catalog paths from `analytics/data_catalog.py` and the original paths listed in `PUBLICATION_REDACTIONS.csv` from the verified private workspace into `.local-data/`, preserving their repository-relative paths. Restore the original issuer JSON directory used by the catalog and the archived exchange inputs only from authorized local sources. Verify exact input hashes against the archive manifests. `FORENSIQ_ROOT` or `--root` can select a different complete private input root. Run older historical scripts requiring their original relative paths in the preserved private research workspace.
+
+Other users must supply appropriately authorized data. The precomputed industry aggregates in the public tree come from the preserved original workflow. The public row-level extracts preserve financial amounts, results and feature eligibility but omit issuer-industry mappings. Keep private input versions and regenerated local outputs in ignored directories; never stage them over the public extracts.
