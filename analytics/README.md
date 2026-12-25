@@ -125,3 +125,53 @@ Private outputs under `.local-data/analytics/phase_1c1/`:
 The original F1 chronological replay matched all 3,633 real-observation scores and ordinal ranks over seven statistical methods, 18,165 signed feature deviations and 7,090 historical indicator values within absolute and relative tolerance 1e-9. Archived zero-scale conventions are used only for the benchmark replay. The new application has 617 scored later-year observations, 353 with fully supported industry comparisons and 264 using pooled fallback. Adjacent historical context is available for 559 eligible observations and three-to-five-year cash context for 163. New scores are investigation priorities; prior synthetic performance is not an application evaluation.
 
 Phase 1C.2 should join its approved ML or regression outputs to these files by `id`, using `reference_population.parquet` and the existing feature versions. Keep statistical tail rank, contextual methods, future ML diagnostics and quality items distinct.
+
+## Phase 1C.2 machine learning integration
+
+Run with the validated Phase 1B and Phase 1C.1 private outputs and the exact archived research artifacts enumerated in `analytics/models/replay.py` (`ARCHIVE`). The pipeline verifies the Phase 1B fingerprints recorded by Phase 1C.1 before fitting either model.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r analytics/requirements.txt
+.\.venv\Scripts\python.exe -B -m analytics.models.pipeline
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+```
+
+The default private output is `.local-data/analytics/phase_1c2/`; `--root` and `--output` can select an alternate authorized local input and output directory. No external fitting service is used.
+
+| Model | Approved configuration |
+|---|---|
+| Signed Isolation Forest | Ordered sales growth, net margin, asset growth, OCF/assets, accruals. Apply `asinh(x / d)` with training-only `d = 1.4826 MAD`, falling back to `IQR / 1.349` when scaled MAD is at most `1e-10`, then the archived unit-scale fallback for a zero IQR. No centering. Use 128 trees, at most 128 samples, all features, seed 19027 and negative `score_samples` for higher anomaly priority. |
+| RidgePlus cash | Target is OCF/closing assets; ordered sales growth, asset growth, net margin, asset turnover. Transform predictors with `sign(x) log1p(abs(x)/0.1)`, center using training median and divide by training IQR, with the archived unit-scale fallback for zero IQR. Ridge alpha 5, fitted intercept, default deterministic solver. Residual is actual minus expected; weak-cash score is its negative. |
+| Median cash | Training median of the identical RidgePlus target. Actual minus median is the residual; its negative is the weak-cash comparator. |
+
+Both application models fit the exact frozen 412 FY2018–22 core-eligible references and exclude FY2023–26 from preprocessing and fitting. The 617 Phase 1C.1 candidates receive Isolation Forest scores and median comparison values. All 617 have eligible Ridge inputs, but 16 fall outside at least one training predictor's raw min/max envelope. Their raw extrapolations remain explicitly diagnostic; expected cash yield, operational residual and residual rank are withheld. The remaining 601 receive conditional cash estimates. No point-in-time future cash flow forecast or calibrated financial-risk probability is claimed.
+
+The model-specific queues order higher Isolation Forest novelty and larger positive weak-cash residuals separately. Median-replacement diagnostics use the transformed training median, with impact equal to original anomaly score minus the replacement score from the fixed fitted forest. Such combinations may violate financial identities, so impact is investigative context only. The primary statistical ranking, tie groups and review capacities are preserved exactly. At review budget 20 the statistical and Isolation Forest views have 11 shared candidates and 9 unique to each. No automatic reranking or combined score is performed.
+
+| Private output | Contents |
+|---|---|
+| `isolation_forest_scores`, `isolation_forest_diagnostics` | Raw and oriented scores, independent ranks, model/reference and median-replacement diagnostics |
+| `ridge_cash_predictions` | Actual, supported Ridge expected yield, residual and weak-cash rank; raw diagnostic extrapolation, predictor support and median comparator |
+| `model_rank_agreement`, `model_agreement_summary.csv` | Separate method membership at 5, 10, 20 and 50 |
+| `integrated_analytical_dataset`, `integrated_primary_queue` | One row per stable observation ID; the 1,082-row integrated table includes all features, historical/industry context, original statistical scores/rank, ML context, quality status and model versions. The 617-row primary queue retains its original order. |
+| `model_training_membership`, `working_capital_context` | Frozen training IDs and evidence-gated descriptive working-capital gaps (9 receivables, 12 inventory, 6 joint, 5 joint/core) |
+| `historical_*` | Archived synthetic summary/trial records, split memberships, feature/dataset configurations, regression evaluation, real rankings, source case investigations and perturbations; separate historical model numerical validation CSV |
+| `application_cash_evaluation.csv`, `research_evaluation_metadata.json`, `input_manifest.csv`, `validation_summary.json` | Conditional retrospective evaluation, archived scenario/metric definitions, input hashes and validation |
+| `models/IF_signed.joblib`, `models/RidgePlus_cash.joblib` and matching JSONs, `model_metadata.json` | Fitted estimators and preprocessing, feature order, reference membership and training-input fingerprints, seed/parameters, versions and artifact SHA-256 |
+
+Table names without a suffix are Parquet files. `output_schema.json` lists actual Parquet column names, types, row counts and application unique keys. Observation-level joins use `id`, with `symbol`, `fy_end_year` and `basis` consistency checked when available; median-replacement diagnostic rows use `id` and `feature` together. Training membership, statistical ranking and quality-withheld status remain distinct. Historical evaluations retain original population/configuration, partition, scenario and metric fields. Archived Huber, LOF, SVM and PCA rows are research context; these estimators are not trained in this pipeline.
+
+Model reload is verified against locally produced artifacts and an independently known checksum with `load_trusted_model(..., trusted=True)`. A checksum checks bytes but does not establish trust; never load downloaded or untrusted Joblib files. The loader checks model type, feature order, preprocessing, estimator parameters and recorded dependency versions. The fresh application run verifies identical before/after reload predictions and diagnostics.
+
+Archived real F1 chronological and company-grouped replay reproduced all 11,991 compared values, including signed forest scores/ranks, cash predictions/residuals/ranks, original regression metrics and median-replacement impacts, with zero mismatches and maximum absolute difference zero at relative and absolute tolerance 1e-9. This is historical reproduction, separate from the newly generated application conditional evaluation.
+
+Application evaluation uses only the common in-support cohorts and compares both cash methods on the same rows. Values are cash-yield fractions.
+
+| Partition | n | Model | MAE | RMSE | R² |
+|---|---:|---|---:|---:|---:|
+| FY2023 | 124 | RidgePlus | 0.05138 | 0.06902 | 0.25308 |
+| FY2023 | 124 | Training median | 0.05858 | 0.07988 | -0.00048 |
+| FY2024–26 | 477 | RidgePlus | 0.05194 | 0.07480 | 0.21554 |
+| FY2024–26 | 477 | Training median | 0.05909 | 0.08445 | -0.00006 |
+
+These conditional retrospective errors do not validate prospective forecasting. Historical synthetic AP/AUC and review-budget metrics are archived injection experiments and cannot estimate real misconduct or credit risk accuracy. Phase 1D can join the private integrated queue, model-specific scores/diagnostics, gated working-capital context, Phase 1C.1 feature contributions and Phase 1B provenance by observation ID. Explain each method independently and keep quality restrictions visible.
