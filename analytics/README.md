@@ -1,6 +1,6 @@
 # ForensIQ India analytics
 
-Phase 1A provides an offline DuckDB data foundation for the historical standalone prototype. The original normalized files cover both reporting bases. The earlier feasibility experiments and their inputs remain immutable.
+The `analytics/` package implements the complete offline analytical engine across Phases 1A–1D for the historical standalone prototype: DuckDB data foundation (`profiling.py`), reusable financial features (`features/`), frozen-reference statistical scoring and historical indicators (`statistics/`), approved ML diagnostics (`models/`), structured financial explainability and evidence integration (`explanations/`), and unified orchestration (`pipeline.py`). Earlier feasibility experiments and their inputs remain immutable.
 
 ## Reproduce locally
 
@@ -174,4 +174,45 @@ Application evaluation uses only the common in-support cohorts and compares both
 | FY2024–26 | 477 | RidgePlus | 0.05194 | 0.07480 | 0.21554 |
 | FY2024–26 | 477 | Training median | 0.05909 | 0.08445 | -0.00006 |
 
-These conditional retrospective errors do not validate prospective forecasting. Historical synthetic AP/AUC and review-budget metrics are archived injection experiments and cannot estimate real misconduct or credit risk accuracy. Phase 1D can join the private integrated queue, model-specific scores/diagnostics, gated working-capital context, Phase 1C.1 feature contributions and Phase 1B provenance by observation ID. Explain each method independently and keep quality restrictions visible.
+These conditional retrospective errors do not validate prospective forecasting. Historical synthetic AP/AUC and review-budget metrics are archived injection experiments and cannot estimate real misconduct or credit risk accuracy.
+
+## Phase 1D financial explainability and unified pipeline
+
+Run independently against validated Phase 1B, 1C.1, and 1C.2 private artifacts, or orchestrate all stages through the unified entry point `analytics/pipeline.py`:
+
+```powershell
+# Run Phase 1D independently:
+.\.venv\Scripts\python.exe -B -m analytics.explanations.pipeline
+# Validate existing outputs and SHA-256 manifests without rebuilding or retraining:
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --validate-only
+# Rebuild specific stages in dependency order or the full engine:
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --stages 1d
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --stages all
+```
+
+`analytics/explanations/` separates rule constants/formatting (`rules.py`), statistical/peer/tie explanations (`statistical.py`), Isolation Forest and RidgePlus diagnostics (`model_context.py`), financial alerts/historical/working-capital explanations (`financial.py`), source evidence links and authoritative historical case integration (`evidence.py`), separate quality-review explanations (`quality.py`), deterministic human investigation questions (`investigation.py`), and DuckDB Parquet export + validation (`pipeline.py`). All Parquet I/O uses DuckDB.
+
+Generated outputs reside in `.local-data/analytics/phase_1d/`:
+
+| File | Rows | Key | Purpose |
+|---|---:|---|---|
+| `observation_summary.parquet` | 1,082 | `id` | Compact Phase 2 index across scored (617), reference-only (412), and quality-withheld (53) rows; `rank`, `Tail`, and `if_rank` are strictly NULL for non-scored rows |
+| `enriched_primary_queue.parquet` | 617 | `id` | Primary empirical-tail queue preserving exact Phase 1C.1/1C.2 score, rank, tie group, and ID order with concise headline, peer/history status, IF/Ridge status, WC gates, and alert/evidence counts |
+| `observation_explanations.parquet` | 11,592 | `explanation_id` | Structured component explanations (`statistical_feature`, `industry_context`, `historical_context`, `isolation_forest`, `isolation_forest_feature`, `ridge_cash`, `working_capital`, `reference_only`, `quality_review`) |
+| `financial_alerts.parquet` | 2,934 | `explanation_id` | One-to-many alerts across the 8 approved Phase 0C.3 categories (`Earnings quality`, `Unusual growth`, `Weak cash generation`, `Working capital`, `Liquidity`, `Historical deterioration`, `Multivariate unusualness`, `Data quality`) |
+| `investigation_questions.parquet` | 5,123 | `question_id` | Deterministic suggested human-review questions linked to alerts (`is_verified_finding=False`) |
+| `observation_evidence_links.parquet` | 15,862 | `evidence_link_id` | Deduplicated `(id, field, input_year)` provenance linking original extracted, corrected, and selected INR crore values, units, editions, and existing manifest URLs/pages |
+| `quality_review_explanations.parquet` | 53 | `id` | Separate data-quality review explanations for withheld rows using exact Phase 1B restriction tokens, with `anomaly_rank=NULL` |
+| `historical_case_investigations.parquet` | 27 | `case_id` | Authoritative research cases (18 Phase 0C.3, 7 Phase 0A.1, 2 Astra `C3_TR_v1` correction-ledger records) with `in_application_panel` and `automatic_new_investigation=False` |
+| `validation_summary.json` | — | — | Baseline counts, primary-queue preservation checks, coverage breakdowns, and integrity checks |
+| `output_manifest.json` | — | — | Exact Parquet column names/types, row counts, primary keys, SHA-256 digests, versions, and Phase 2 query keys |
+
+Key rules and limitations:
+
+- Statistical tail rarity is separated from adverse performance and never described as fraud or default probability.
+- Primary alert headlines distinguish primary tail drivers (`tail_directional == Tail`) from above-/below-median contributing signals without introducing new numerical cutoffs.
+- Pooled fallback rows (264) explicitly state that industry support (<25 obs or <8 distinct companies) was unavailable and must not be displayed as industry comparisons.
+- Isolation Forest median-replacement shifts are framed strictly as non-causal sensitivity diagnostics that may break financial identities.
+- RidgePlus out-of-support observations (16) keep operational expected cash yield, residual, and weak-cash rank as NULL; the frozen training median comparator stays separate.
+- Working-capital alerts enforce strict common-edition eligibility (`9/12/6/5`); Astra Microwave `C3_TR_v1` receivables overrides remain held outside receivables-gap alerts.
+- Suggested investigation questions remain distinct from historical verified findings. No editable notes, backend APIs, or frontend UI exist in Phase 1.

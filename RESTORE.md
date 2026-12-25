@@ -14,11 +14,18 @@ The public copies of issuer-level research tables and explanation JSONs delibera
 
 The consolidated active workspace is D:/ForensIQ. The ignored `.local-data/` directory mirrors the complete Phase 1A catalog inputs and the original versions of the redacted research artifacts. Its `LOCAL_INPUT_SHA256.csv` records the verified original file hashes. The existing raw data, exchange crosswalk and evidence remain in their legacy local paths. The original full research workspace is also preserved in D:/ForensIQ_Publication_Backup/workspace. The public publication copy and the verified backup remain separate and unchanged.
 
-The analytics runner automatically uses `.local-data/` when present. Its default regenerated outputs go to `.local-data/analytics/outputs/`. From D:/ForensIQ run:
+The analytics runner automatically uses `.local-data/` when present. Generated outputs are written under `.local-data/analytics/` (`outputs/`, `phase_1b/`, `phase_1c1/`, `phase_1c2/`, and `phase_1d/`). From `D:\ForensIQ` run:
 
 ```powershell
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --validate-only
+# Rebuild individual stages or the full Phase 1A-1D engine:
 .\.venv\Scripts\python.exe -B -m analytics.profiling
+.\.venv\Scripts\python.exe -B -m analytics.features.pipeline
+.\.venv\Scripts\python.exe -B -m analytics.statistics.pipeline
+.\.venv\Scripts\python.exe -B -m analytics.models.pipeline
+.\.venv\Scripts\python.exe -B -m analytics.explanations.pipeline
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --stages all
 ```
 
 If rebuilding the local input mirror, restore the catalog paths from `analytics/data_catalog.py` and the original paths listed in `PUBLICATION_REDACTIONS.csv` from the verified private workspace into `.local-data/`, preserving their repository-relative paths. Restore the original issuer JSON directory used by the catalog and the archived exchange inputs only from authorized local sources. Verify exact input hashes against the archive manifests. `FORENSIQ_ROOT` or `--root` can select a different complete private input root. Run older historical scripts requiring their original relative paths in the preserved private research workspace.

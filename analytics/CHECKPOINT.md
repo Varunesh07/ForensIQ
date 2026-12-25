@@ -91,4 +91,25 @@ All 47 application tests passed, including 11 new Phase 1C.2 tests and all 36 Ph
 
 The prior session stopped after validation and staging, immediately before committing. On resumption the base was `f67712274be2b9f551add8c84187cf4698ace18f` on `phase-1`. The complete Phase 1C.2 implementation, documentation and 11 tests were already staged. All 11 focused tests passed again, and 25 input fingerprints and both model checksums were reverified. No partial modules, outstanding acceptance criteria or known failing operations remained. The implementation commit is titled `Integrate multivariate anomaly detection and cash flow regression`; use `git log -1 --oneline` to retrieve its actual ID. All historical results and private input versions are preserved.
 
-Phase 1A, 1B, 1C.1 and 1C.2 are complete. The next requested milestone is Phase 1D financial explanation integration. Read the root `HANDOFF.md` for the next-agent instructions. Run the model pipeline and test commands above only if regeneration or changes require it; no pending Phase 1C.2 tests or fitting operations remain. Application prediction eligibility, archived replay, local model reload and the original 617-row primary queue have all been validated. Phase 1D has not started.
+Phase 1A, 1B, 1C.1 and 1C.2 are complete (Phase 1C.2 committed as `42ea6db` on `phase-1`).
+
+## Phase 1D checkpoint
+
+Structured financial explainability, source evidence integration, separate quality-review explanations, authoritative historical case integration, and the unified pipeline orchestrator (`analytics/pipeline.py`) are implemented under `analytics/explanations/` and `analytics/pipeline.py`.
+
+Execute independently or through the unified runner from `D:\ForensIQ`:
+
+```powershell
+.\.venv\Scripts\python.exe -B -m analytics.explanations.pipeline
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --stages 1d
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --validate-only
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+```
+
+Generated private outputs reside in `.local-data/analytics/phase_1d/` (8 Parquet tables + `validation_summary.json` + `output_manifest.json`, written via DuckDB): `observation_summary` (1,082 rows, 45 cols), `enriched_primary_queue` (617 rows, 58 cols), `observation_explanations` (11,592 rows, 33 cols), `financial_alerts` (2,934 rows, 29 cols), `investigation_questions` (5,123 rows, 14 cols), `observation_evidence_links` (15,862 rows, 37 cols), `quality_review_explanations` (53 rows, 30 cols), and `historical_case_investigations` (27 rows, 26 cols: 18 Phase 0C.3, 7 Phase 0A.1, 2 Astra `C3_TR_v1` correction-ledger records).
+
+All 25 upstream Phase 1C.2 input fingerprints verified before generation. All baseline populations matched exactly (1,082 extended / 335 firms, 1,029 core / 325 firms, 412 frozen FY2018–22 reference-only, 617 scored [126 FY2023 + 491 FY2024–26], 53 quality-withheld, 353 industry-supported, 264 pooled fallback, 617 IF, 601 RidgePlus supported, 16 RidgePlus out-of-support withheld, WC gates 9/12/6/5). Exact primary tail score, rank, tie group, and observation-ID ordering matched Phases 1C.1 and 1C.2. Zero anomaly ranks appear on reference-only or quality-withheld observations, zero out-of-support RidgePlus extrapolations leak into operational columns, Astra receivables-gap holds remain enforced, and all integrity checks reported zero orphans or missing references.
+
+All 60 application tests passed (47 existing Phase 1A–1C.2 regressions + 13 new Phase 1D tests), including byte-for-byte deterministic replay of all 8 Parquet tables and both JSON manifests. Full rebuild of Phases 1A–1C.2 was not rerun in this phase because upstream artifacts and all 25 input fingerprints matched unchanged; `--validate-only` and independent Phase 1D execution both passed.
+
+The Phase 1D commit is titled `Implement financial explainability and integrated analytical pipeline` on `phase-1`. Phase 1A–1D analytical engine implementation is complete. Next requested phase is Phase 2 (backend/API and UI); stop here without starting Phase 2. See root `HANDOFF.md` for Phase 2 handoff guidance.
