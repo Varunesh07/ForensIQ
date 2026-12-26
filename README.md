@@ -1,6 +1,6 @@
 # ForensIQ India
 
-An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on `main`. The `phase-1` branch implements the complete offline analytical engine across Phases 1A–1D: DuckDB data foundation (`analytics/profiling.py`), reusable financial features (`analytics/features/`), statistical scoring and historical context (`analytics/statistics/`), approved ML diagnostics (`analytics/models/`), structured financial explainability and evidence linkage (`analytics/explanations/`), and unified orchestration (`analytics/pipeline.py`).
+An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on `main`. The `phase-1` branch implements the complete offline analytical engine across Phases 1A–1D (`analytics/`) and the Phase 2A FastAPI backend foundation with read-only DuckDB analytical access (`backend/`).
 
 ## Data attribution and local reproduction
 
@@ -23,4 +23,4 @@ Tracked extracts and the recorded output summaries are the publication versions.
 .\.venv\Scripts\python.exe -B -m analytics.pipeline --stages all
 ```
 
-The next development milestone is Phase 2 (backend/API and investigation UI consuming the Phase 1D Parquet outputs).
+The next development milestone is Phase 2B (read-only analytical API routers exposing the reusable queries in `backend/app/queries.py`). See [backend/README.md](backend/README.md) for FastAPI installation, startup, and API conventions.
