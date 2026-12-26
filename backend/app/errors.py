@@ -33,6 +33,11 @@ class InvalidQueryError(BackendError):
         super().__init__(message, status_code=400, code="invalid_query")
 
 
+class ConflictError(BackendError):
+    def __init__(self, message: str) -> None:
+        super().__init__(message, status_code=409, code="conflict")
+
+
 def register_exception_handlers(app: FastAPI) -> None:
     """Register concise JSON error handlers without leaking internal paths or tracebacks."""
 

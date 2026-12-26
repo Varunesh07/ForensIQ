@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import tempfile
 import unittest
 
 import duckdb
@@ -16,7 +17,8 @@ class Phase2BAnalyticalAPITests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.root = project_root()
-        cls.settings = load_settings(data_root=cls.root)
+        cls.tmp_dir = tempfile.TemporaryDirectory()
+        cls.settings = load_settings(data_root=cls.root, sqlite_path=f"{cls.tmp_dir.name}/api_test.sqlite3")
         cls.app = create_app(cls.settings)
         cls.client_cm = TestClient(cls.app)
         cls.client = cls.client_cm.__enter__()
@@ -24,6 +26,7 @@ class Phase2BAnalyticalAPITests(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):
         cls.client_cm.__exit__(None, None, None)
+        cls.tmp_dir.cleanup()
 
     def _assert_no_private_paths(self, text: str) -> None:
         self.assertNotIn(".local-data", text)

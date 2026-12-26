@@ -212,15 +212,33 @@ APPLICATION_LIMITATIONS = (
 @dataclass(frozen=True)
 class Settings:
     data_root: Path
+    sqlite_path: Path | None = None
     cors_origins: tuple[str, ...] = DEFAULT_CORS_ORIGINS
     max_page_size: int = 200
     default_page_size: int = 20
     enforce_snapshot_invariants: bool = True
 
+    @property
+    def resolved_sqlite_path(self) -> Path:
+        if self.sqlite_path is not None:
+            return Path(self.sqlite_path).resolve()
+        return (self.data_root.resolve() / "app" / "investigations.sqlite3").resolve()
 
-def load_settings(data_root: Path | None = None, cors_origins: tuple[str, ...] | None = None) -> Settings:
+
+def load_settings(
+    data_root: Path | None = None,
+    cors_origins: tuple[str, ...] | None = None,
+    sqlite_path: Path | None = None,
+) -> Settings:
     """Resolve centralized backend settings from environment or defaults."""
     resolved_root = Path(data_root).resolve() if data_root is not None else project_root()
+    if sqlite_path is not None:
+        resolved_db: Path | None = Path(sqlite_path).resolve()
+    else:
+        env_db = os.environ.get("FORENSIQ_SQLITE_PATH", "").strip()
+        if "\x00" in env_db:
+            raise ValueError("Invalid SQLite database path.")
+        resolved_db = Path(env_db).resolve() if env_db else None
     if cors_origins is None:
         env_origins = os.environ.get("FORENSIQ_CORS_ORIGINS", "").strip()
         if env_origins:
@@ -229,4 +247,4 @@ def load_settings(data_root: Path | None = None, cors_origins: tuple[str, ...] |
             parsed = DEFAULT_CORS_ORIGINS
     else:
         parsed = cors_origins
-    return Settings(data_root=resolved_root, cors_origins=parsed)
+    return Settings(data_root=resolved_root, sqlite_path=resolved_db, cors_origins=parsed)

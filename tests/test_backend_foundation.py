@@ -109,7 +109,11 @@ class SerializationAndValidationUnitTests(unittest.TestCase):
 class RealBackendIntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.settings = load_settings(data_root=project_root())
+        cls.tmp_dir = tempfile.TemporaryDirectory()
+        cls.settings = load_settings(
+            data_root=project_root(),
+            sqlite_path=Path(cls.tmp_dir.name) / "foundation_test.sqlite3",
+        )
         cls.app = create_app(cls.settings)
         cls.client_cm = TestClient(cls.app)
         cls.client = cls.client_cm.__enter__()
@@ -117,6 +121,7 @@ class RealBackendIntegrationTests(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):
         cls.client_cm.__exit__(None, None, None)
+        cls.tmp_dir.cleanup()
 
     def test_health_ready_metadata_openapi_and_cors(self):
         h = self.client.get("/api/v1/health")
