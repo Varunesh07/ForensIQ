@@ -10,6 +10,7 @@ import {
   formatPercentagePoints,
   formatScore,
   formatStatusLabel,
+  parseBudgetParam,
   splitPipe,
 } from "./format.js";
 
@@ -53,4 +54,15 @@ test("workflow status, disposition, and activity labels map cleanly", () => {
   assert.equal(formatStatusLabel("source_or_scope_issue"), "Source or scope issue");
   assert.equal(formatStatusLabel("note_updated"), "Note edited");
   assert.equal(formatStatusLabel("archived"), "Archived");
+});
+
+test("parseBudgetParam accepts only supported review budgets and falls back safely", () => {
+  assert.equal(parseBudgetParam("5"), "5");
+  assert.equal(parseBudgetParam("10"), "10");
+  assert.equal(parseBudgetParam("20"), "20");
+  assert.equal(parseBudgetParam("50"), "50");
+  assert.equal(parseBudgetParam(" 5 "), "5");
+  for (const invalid of [null, undefined, "", "0", "-5", "15", "999", "abc", "5;drop"]) {
+    assert.equal(parseBudgetParam(invalid), "");
+  }
 });

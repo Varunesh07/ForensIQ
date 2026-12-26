@@ -146,17 +146,20 @@ class RealBackendIntegrationTests(unittest.TestCase):
 
         # OpenAPI docs available
         self.assertEqual(self.client.get("/openapi.json").status_code, 200)
-        # Explicit CORS origin check
-        ok_cors = self.client.options(
-            "/api/v1/investigations",
-            headers={
-                "Origin": "http://127.0.0.1:5173",
-                "Access-Control-Request-Method": "POST",
-                "Access-Control-Request-Headers": "content-type",
-            },
-        )
-        self.assertEqual(ok_cors.status_code, 200)
-        self.assertEqual(ok_cors.headers.get("access-control-allow-origin"), "http://127.0.0.1:5173")
+        # Explicit CORS origin check for all supported mutation methods
+        for method in ("POST", "PATCH", "DELETE"):
+            ok_cors = self.client.options(
+                "/api/v1/investigations",
+                headers={
+                    "Origin": "http://127.0.0.1:5173",
+                    "Access-Control-Request-Method": method,
+                    "Access-Control-Request-Headers": "content-type",
+                },
+            )
+            self.assertEqual(ok_cors.status_code, 200, f"CORS preflight failed for {method}")
+            self.assertEqual(ok_cors.headers.get("access-control-allow-origin"), "http://127.0.0.1:5173")
+            allow_methods = ok_cors.headers.get("access-control-allow-methods", "")
+            self.assertIn(method, allow_methods)
         bad_cors = self.client.options(
             "/api/v1/health",
             headers={"Origin": "https://untrusted.example", "Access-Control-Request-Method": "GET"},

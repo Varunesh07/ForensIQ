@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { api } from "../api/client.js";
 import { Badge, PageHeader, PaginationBar, SectionCard, StatePanel } from "../components/UI.jsx";
 import {
   formatFiscalYear,
   formatScore,
   formatStatusLabel,
+  parseBudgetParam,
 } from "../utils/format.js";
 
 const SCORED_YEARS = [2023, 2024, 2025, 2026];
@@ -20,9 +21,11 @@ const ALERT_CATEGORIES = [
 ];
 
 export default function AnomaliesPage() {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const urlBudget = parseBudgetParam(searchParams.get("budget"));
   const [symbolInput, setSymbolInput] = useState("");
-  const [filters, setFilters] = useState({
-    budget: "",
+  const [filters, setFilters] = useState(() => ({
+    budget: urlBudget,
     fy_end_year: "",
     symbol: "",
     alert_category: "",
@@ -30,8 +33,13 @@ export default function AnomaliesPage() {
     peer_support_status: "",
     page: 1,
     page_size: 20,
-  });
+  }));
   const [state, setState] = useState({ loading: true, error: null, data: null });
+
+  // Keep budget filter synced if the user navigates directly to /anomalies?budget=...
+  useEffect(() => {
+    setFilters((prev) => (prev.budget === urlBudget ? prev : { ...prev, budget: urlBudget, page: 1 }));
+  }, [urlBudget]);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -51,6 +59,15 @@ export default function AnomaliesPage() {
   );
 
   function updateFilter(key, value) {
+    if (key === "budget") {
+      const safeBudget = parseBudgetParam(value);
+      const nextParams = new URLSearchParams(searchParams);
+      if (safeBudget) nextParams.set("budget", safeBudget);
+      else nextParams.delete("budget");
+      setSearchParams(nextParams, { replace: true });
+      setFilters((prev) => ({ ...prev, budget: safeBudget, page: 1 }));
+      return;
+    }
     setFilters((prev) => ({ ...prev, [key]: value, page: 1 }));
   }
 

@@ -208,3 +208,15 @@ export function splitPipe(value) {
 export function metricLabel(key) {
   return METRIC_MAP[key]?.label || String(key || "").replaceAll("_", " ");
 }
+
+export const SUPPORTED_REVIEW_BUDGETS = ["5", "10", "20", "50"];
+
+/**
+ * Safely validates a review-budget query parameter from the URL.
+ * Returns "" for empty or unsupported values so invalid URLs cannot break the queue.
+ */
+export function parseBudgetParam(rawValue) {
+  if (rawValue === null || rawValue === undefined) return "";
+  const normalized = String(rawValue).trim();
+  return SUPPORTED_REVIEW_BUDGETS.includes(normalized) ? normalized : "";
+}
