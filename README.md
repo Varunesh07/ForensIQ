@@ -1,6 +1,6 @@
 # ForensIQ India
 
-An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on `main`. The `phase-1` branch implements the complete offline analytical engine across Phases 1A–1D (`analytics/`) and the complete Phase 2A–2C FastAPI backend with read-only DuckDB analytical access and a single-user SQLite investigation workspace (`backend/`).
+An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on `main`. The `phase-1` branch implements the complete offline analytical engine (`analytics/`, Phases 1A–1D), the complete FastAPI + DuckDB + SQLite backend (`backend/`, Phases 2A–2C), and the core React/Vite/Tailwind frontend (`frontend/`, Phase 3A: Overview, Company Explorer, and Anomaly Intelligence).
 
 ## Data attribution and local reproduction
 
@@ -23,4 +23,15 @@ Tracked extracts and the recorded output summaries are the publication versions.
 .\.venv\Scripts\python.exe -B -m analytics.pipeline --stages all
 ```
 
-The next development milestone is Phase 3 (frontend UI consuming the 34-path / 39-operation `/api/v1` API). See [backend/README.md](backend/README.md) for FastAPI/SQLite setup, startup commands, security notes, and API conventions.
+To run the frontend locally alongside the backend:
+
+```powershell
+# Terminal 1 — backend (127.0.0.1:8000):
+.\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
+# Terminal 2 — frontend (127.0.0.1:5173):
+cd frontend
+npm install
+npm run dev
+```
+
+Copy `frontend/.env.example` to `frontend/.env.local` to customize `VITE_API_BASE_URL`. The next development milestone is Phase 3B (Data Quality Centre, Investigation Workspace, and Research & Evaluation pages). See [backend/README.md](backend/README.md) for API conventions.

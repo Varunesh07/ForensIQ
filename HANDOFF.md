@@ -9,7 +9,8 @@ ForensIQ is an offline educational financial anomaly investigation prototype in 
   - Phase 2A commit: `6598524`
   - Phase 2B commit: `a94b01d`
   - Phase 2C commit title: `Implement investigation persistence and complete backend integration` (verify exact hash with `git log -1 --oneline`).
-- **Not started:** Phase 3 (frontend UI).
+- **Frontend core complete (Phase 3A):** `frontend/` — React 19 + Vite + JavaScript + Tailwind CSS v4 + React Router + Plotly (`plotly.js-basic-dist-min`) + Lucide. Implements Overview, Companies (list + detail with single configurable history chart and peer/pooled comparison), and Anomalies (ranked queue preserving global rank vs. filtered position + detail view with explanations, statistical tabs, Isolation Forest diagnostics, RidgePlus conditional chart/withholding, evidence preview, suggested questions, and "Start Investigation" hook). Commit title: `Implement core financial analytics frontend`.
+- **Not started:** Phase 3B pages (Data Quality Centre, Investigation Workspace, Research & Evaluation — currently clearly labelled Phase 3B placeholders).
 
 Read these files first:
 
@@ -33,17 +34,16 @@ git status -sb
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
 .\.venv\Scripts\python.exe -B -m analytics.pipeline --validate-only
 .\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
+# Frontend (separate terminal):
+cd frontend; npm test; npm run build; npm run dev
 ```
 
-## Next phase — Phase 3 (when explicitly requested)
+## Next phase — Phase 3B (when explicitly requested)
 
-Build the frontend UI against `http://127.0.0.1:8000/api/v1` (OpenAPI spec at `/openapi.json`, local CORS preconfigured for `localhost`/`127.0.0.1` ports `3000` and `5173`):
+Replace the three Phase 3B placeholder routes in `frontend/src/App.jsx` using the existing `/api/v1` backend:
 
-1. **Market Overview** (`/overview`, `/overview/trends`, `/overview/distributions`)
-2. **Company Explorer** (`/companies`, `/companies/{id}`, `/history`, `/observations`, `/peers`)
-3. **Anomaly Intelligence** (`/anomalies`, `/anomalies/{id}`, `/explanations`, `/models`, `/questions`)
-4. **Data-Quality Centre** (`/data-quality`, `/data-quality/observations`, `/corrections`)
-5. **Investigation Workspace** (`/investigations`, notes CRUD, activity log)
-6. **Research & Evaluation** (`/research/summary`, `/models`, `/experiments`, `/limitations`)
+1. **Data Quality Centre** (`/data-quality`, `/data-quality/observations`, `/data-quality/observations/{id}`, `/data-quality/corrections`) — keep the 53 withheld rows unranked and separate from the anomaly queue.
+2. **Investigation Workspace** (`/investigations`, notes CRUD, activity log, archival) — connect directly to SQLite persistence and link cleanly from Anomaly Detail's "Start Investigation" action.
+3. **Research & Evaluation** (`/research/summary`, `/models`, `/experiments`, `/limitations`, `/cases`, `/cases/{id}`) — distinguish synthetic injection metrics from real-world fraud accuracy and label archived cases `automatic_new_investigation: false`.
 
-Keep primary tail rank vs. filtered position, tie groups, pooled fallback vs. industry reference, null unsupported RidgePlus estimates, unranked withheld rows, suggested questions, historical cases, and user-authored notes visually distinct. Do not modify analytical outputs, retrain models, or expose restricted metadata.
+Reuse `frontend/src/api/client.js`, `frontend/src/components/UI.jsx`, and `frontend/src/utils/format.js`. Do not modify analytical outputs or retrain models.

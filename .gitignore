@@ -65,3 +65,8 @@ suspicious_records.csv
 
 # Complete private local inputs and locally regenerated outputs
 /.local-data/
+
+# Frontend dependencies and build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
