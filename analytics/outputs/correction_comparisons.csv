@@ -1,0 +1,38 @@
+version,symbol,basis,fy_end_year,field,original_value,corrected_value,reason,url,page
+0A.1,ASHOKLEY,standalone,2022,trade_receivables,0.03,3096.35,current bucket rather than noncurrent,https://www.ashokleyland.com/backend/wp-content/uploads/2024/03/Financial-Results-for-the-year-ended-March-31-2023.pdf,3.0
+0A.1,ASHOKLEY,standalone,2023,trade_receivables,0.63,4062.08,current bucket rather than noncurrent,https://www.ashokleyland.com/backend/wp-content/uploads/2024/03/Financial-Results-for-the-year-ended-March-31-2023.pdf,3.0
+0A.1,BHARATFORG,standalone,2018,trade_receivables,23.377,1790.803,current bucket rather than noncurrent,https://www.bharatforge.com/AR2018/pdf/05-standalone/05-06-standalone-notes-to-financial-statements.pdf,32.0
+0A.1,CAPLIPOINT,standalone,2018,inventories,22.2949,28.4556,wrong year column,https://www.caplinpoint.net/wp-content/uploads/2021/10/AnnualReport-3.pdf,96.0
+0A.1,CAPLIPOINT,standalone,2018,total_assets,317.0651,410.8023,wrong year column,https://www.caplinpoint.net/wp-content/uploads/2021/10/AnnualReport-3.pdf,96.0
+0A.1,COFORGE,standalone,2025,trade_receivables,77.2,1447.0,current bucket rather than noncurrent,https://investors.coforge.com/hubfs/Outcome-of-Board-Meeting-Q4-FY26.pdf?hsLang=en,16.0
+0A.1,COFORGE,standalone,2026,trade_receivables,762.2,2462.3,current bucket rather than noncurrent,https://investors.coforge.com/hubfs/Outcome-of-Board-Meeting-Q4-FY26.pdf?hsLang=en,16.0
+0A.1,DRREDDY,standalone,2019,trade_receivables,11.3,3717.7,current bucket rather than noncurrent,https://www.drreddys.com/media/904463/annualreport2019forwebsite.pdf,140.0
+0A.1,DRREDDY,standalone,2020,trade_receivables,173.7,4638.7,current bucket rather than noncurrent,https://www.drreddys.com/cms/cms/sites/default/files/2021-08/annualreport2020.pdf,114.0
+0A.1,GLAND,standalone,2025,capex,-0.000135,-135.109,printed INR million,https://glandpharma.com/images/Gland%20Pharma_AR%2024-25_0408%20%28spread%29.pdf,109.0
+0A.1,GLAND,standalone,2025,cff,-0.00034,-339.544,printed INR million,https://glandpharma.com/images/Gland%20Pharma_AR%2024-25_0408%20%28spread%29.pdf,109.0
+0A.1,GLAND,standalone,2025,cfi,0.001578,1578.198,printed INR million,https://glandpharma.com/images/Gland%20Pharma_AR%2024-25_0408%20%28spread%29.pdf,109.0
+0A.1,GLAND,standalone,2025,cfo,0.001074,1073.673,printed INR million,https://glandpharma.com/images/Gland%20Pharma_AR%2024-25_0408%20%28spread%29.pdf,109.0
+0A.1,GLAND,standalone,2026,capex,-0.000218,-217.933,printed INR million,https://glandpharma.com/images/Standalone_Financial_Results_for_Q4_FY26.pdf,7.0
+0A.1,GLAND,standalone,2026,cff,-0.000316,-316.183,printed INR million,https://glandpharma.com/images/Standalone_Financial_Results_for_Q4_FY26.pdf,7.0
+0A.1,GLAND,standalone,2026,cfi,-9.6e-05,-95.557,printed INR million,https://glandpharma.com/images/Standalone_Financial_Results_for_Q4_FY26.pdf,7.0
+0A.1,GLAND,standalone,2026,cfo,0.001135,1135.233,printed INR million,https://glandpharma.com/images/Standalone_Financial_Results_for_Q4_FY26.pdf,7.0
+0A.1,INDIGO,standalone,2018,capex,-0.00122,-1220.215,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2018,cff,0.000766,765.955,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2018,cfi,-0.00416,-4159.633,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2018,cfo,0.003903,3903.104,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2018,net_change_in_cash,0.000509,509.426,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2019,capex,-0.001712,-1711.562,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2019,cff,-0.000592,-592.158,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2019,cfi,-0.002536,-2536.051,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2019,cfo,0.00316,3159.997,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2019,net_change_in_cash,3.2e-05,31.788,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2018-19/Annual-Report-and-Notice-InterGlobe-Aviation-Limited-2018-19.pdf,102.0
+0A.1,INDIGO,standalone,2020,capex,-0.001087,-1087.215,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2019-20/Annual-Report-InterGlobe-Aviation-Limited-FY-2019-2020.pdf,106.0
+0A.1,INDIGO,standalone,2020,cff,-0.002407,-2407.484,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2019-20/Annual-Report-InterGlobe-Aviation-Limited-FY-2019-2020.pdf,106.0
+0A.1,INDIGO,standalone,2020,cfi,-0.004567,-4566.907,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2019-20/Annual-Report-InterGlobe-Aviation-Limited-FY-2019-2020.pdf,106.0
+0A.1,INDIGO,standalone,2020,cfo,0.006943,6943.301,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2019-20/Annual-Report-InterGlobe-Aviation-Limited-FY-2019-2020.pdf,106.0
+0A.1,INDIGO,standalone,2020,net_change_in_cash,-3.1e-05,-31.09,printed INR million,https://www.goindigo.in/content/dam/goindigo/investor-relations/annual-report/2019-20/Annual-Report-InterGlobe-Aviation-Limited-FY-2019-2020.pdf,107.0
+0A.1,TATACHEM,standalone,2020,profit_for_year,6168.4,6840.22,discontinued profit selected instead of total,https://www.tatachemicals.com/tata/sites/default/files/2025-09/integrated-annual-report-fy-2019-20_68d3e1ed58b2f.pdf,63.0
+C3_TR_v1,ASTRAMICRO,standalone,2025,trade_receivables,0.0,782.7582000000001,Non-current line or dash taken instead of current trade line. FY26 balance p8 and FY25 p172,https://astramwp.com/wp-content/uploads/2025/08/Astra-Annual-Report-FY25.pdf,172.0
+C3_TR_v1,ASTRAMICRO,standalone,2026,trade_receivables,6.5106,686.9241000000001,Non-current line or dash taken instead of current trade line. FY26 balance p8 and FY25 p172,https://nsearchives.nseindia.com/corporate/ASTRAMICRO_26052026120501_OutcomeofBM.pdf,8.0
+PAT_v1,ITC,standalone,2025,profit_for_year,15103.76,35195.61,Earlier extraction used discontinued PAT only. F1 total confirmed p4,https://nsearchives.nseindia.com/corporate/ITC_22052025181810_SE_Results_.pdf,4.0
+PAT_v1,ITC,standalone,2026,profit_for_year,0.0,20286.42,Archived PAT mismatch; corrected to total annual PAT,https://nsearchives.nseindia.com/corporate/ITC_21052026154027_Results.pdf,4.0

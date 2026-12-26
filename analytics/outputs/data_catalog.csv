@@ -1,0 +1,21 @@
+dataset,path,version,parent,rows,companies,basis,use,limitations
+raw_issuer_json,data/raw/Phddata/data/f,upstream 51a6909,issuer filings,1270,1270,standalone/consolidated,raw issuer files (row count = files),source extraction; retained locally
+statements,data/raw/Phddata/downloads/fin_core_wide.csv.gz,upstream 51a6909,raw issuer JSON,28060,1270,standalone/consolidated,normalized statements,as-extracted; units and maturity may be wrong
+tidy,data/raw/Phddata/downloads/fin_tidy.csv.gz,upstream 51a6909,raw issuer JSON,1220350,1270,standalone/consolidated,financial values,as printed or normalized; scale flags
+field_quality,feasibility/phase_0a1/field_quality.csv.gz,0A.1,statements,392840,1270,standalone/consolidated,field-level normalized values and flags,provisional eligibility; uncertain units and future repairs
+original_matrix,feasibility/phase_0b/matrix.csv,0B original,0A.1,1082,335,standalone,five-feature amounts and observations,historical research control
+pat_matrix,feasibility/phase_0b/B5_PAT_v1.csv,PAT_v1,original_matrix,1082,335,standalone,corrected PAT amounts,ITC corrections; scope still under review
+f0,feasibility/phase_0c2/datasets/F0.csv,F0,original_matrix,1082,335,standalone,archived five-feature controls,historical research
+f1,feasibility/phase_0c2/datasets/F1.csv,F1,pat_matrix,1082,335,standalone,provisional core observations,apply eligibility mask
+extended,feasibility/phase_0c2/datasets/extended.csv,0C.2,pat_matrix,1082,335,standalone,26 research ratios,specialized features need evidence gates
+extended_c3,feasibility/phase_0c3/datasets/extended_C3_TR_v1.csv,C3_TR_v1,extended,1082,335,standalone,latest extended ratios,Astra overrides held outside approved working-capital view
+eligibility,feasibility/phase_0c3/datasets/feature_eligibility.csv,0C.3,extended_c3,1082,335,standalone,per-feature eligibility,provisional; no independent audit
+ledger_a1,feasibility/phase_0a1/corrections_all.csv,0A.1,statements,33,8,standalone,archived corrections,edition-specific source values
+ledger_c3,feasibility/phase_0c3/results/correction_ledger.csv,C3_TR_v1,field_quality,2,1,standalone,Astra correction ledger,hold corrected cases pending review
+evidence_a1,feasibility/phase_0a1/evidence_manifest.csv,0A.1,issuer documents,30,,mixed,source manifest,local archives
+pat_evidence,feasibility/phase_0b/targeted_followup.csv,0B,issuer documents,2,,standalone,targeted PAT repair evidence,some indexed filing extracts only
+evidence_b,feasibility/phase_0b/evidence_manifest.csv,0B,issuer documents,92,,standalone,source manifest,prior targeted checks
+evidence_c3,feasibility/phase_0c3/results/evidence_manifest.csv,0C.3,issuer documents,32,23,standalone,source manifest,some online-only evidence
+comparisons_c3,feasibility/phase_0c3/results/financial_cell_comparisons.csv,0C.3,evidence_c3,287,23,standalone,targeted cell checks,selected cases only
+cases_a1,feasibility/phase_0a1/anomaly_case_investigations.csv,0A.1,ledger_a1,7,7,standalone,historical case evidence,"prior source verification, edition differences"
+core_population,SQL view core_population,F1 with 0C.3 gates,f1 + eligibility,1029,325,standalone,provisional core population,selected gates; not independently audited

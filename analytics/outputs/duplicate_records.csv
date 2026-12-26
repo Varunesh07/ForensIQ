@@ -1,0 +1,11 @@
+symbol,basis,fy_end_year,records,distinct_periods,distinct_source_keys,periods
+ANDHRAPAP,standalone,2011,2,2,2,2010-2011:fiscal; 2011-2011:calendar_year
+BALRAMCHIN,consolidated,2011,2,2,2,2009-2011:irregular; 2010-2011:fiscal
+BALRAMCHIN,standalone,2011,2,2,2,2009-2011:irregular; 2010-2011:fiscal
+CIEINDIA,consolidated,2015,2,2,2,2014-2015:fiscal; 2015-2015:calendar_year
+CIEINDIA,standalone,2015,2,2,2,2014-2015:fiscal; 2015-2015:calendar_year
+DHAMPURSUG,consolidated,2011,2,2,2,2009-2011:irregular; 2010-2011:fiscal
+DHAMPURSUG,standalone,2011,2,2,2,2009-2011:irregular; 2010-2011:fiscal
+HUHTAMAKI,standalone,2010,2,2,2,2009-2010:fiscal; 2010-2010:calendar_year
+RELIGARE,standalone,2011,2,2,2,2010-2011:fiscal; 2011-2011:calendar_year
+STYRENIX,standalone,2010,2,2,2,2009-2010:fiscal; 2010-2010:calendar_year
