@@ -112,6 +112,33 @@ export function formatMetricValue(key, value) {
   return formatFractionPct(value);
 }
 
+export const INVESTIGATION_STATUSES = [
+  { value: "open", label: "Open" },
+  { value: "in_review", label: "In review" },
+  { value: "closed", label: "Closed" },
+];
+
+export const INVESTIGATION_DISPOSITIONS = [
+  { value: "unusual_financial_behaviour", label: "Unusual financial behaviour" },
+  { value: "explained_exceptional_event", label: "Explained exceptional event" },
+  { value: "data_quality_or_scope_issue", label: "Data-quality or scope issue" },
+  { value: "further_investigation_required", label: "Further investigation required" },
+  { value: "inconclusive", label: "Inconclusive" },
+];
+
+export const INVESTIGATION_TYPES = [
+  { value: "financial_anomaly", label: "Financial anomaly" },
+  { value: "quality_review", label: "Quality review" },
+];
+
+export const CASE_OUTCOMES = [
+  { value: "valid_unusual", label: "Valid unusual behaviour" },
+  { value: "explained_exceptional", label: "Explained exceptional event" },
+  { value: "source_or_scope_issue", label: "Source or scope issue" },
+  { value: "further_investigation", label: "Further investigation required" },
+  { value: "inconclusive", label: "Inconclusive" },
+];
+
 export function formatStatusLabel(value) {
   if (!value) return MISSING_LABEL;
   const labels = {
@@ -143,6 +170,29 @@ export function formatStatusLabel(value) {
     online_or_indexed_extract: "Online / indexed extract",
     unavailable_blocked: "Source unavailable / blocked",
     url_linked_no_local_binary: "URL linked (no local binary)",
+    open: "Open",
+    in_review: "In review",
+    closed: "Closed",
+    financial_anomaly: "Financial anomaly",
+    quality_review: "Quality review",
+    unusual_financial_behaviour: "Unusual financial behaviour",
+    explained_exceptional_event: "Explained exceptional event",
+    data_quality_or_scope_issue: "Data-quality or scope issue",
+    further_investigation_required: "Further investigation required",
+    inconclusive: "Inconclusive",
+    valid_unusual: "Valid unusual behaviour",
+    explained_exceptional: "Explained exceptional event",
+    source_or_scope_issue: "Source or scope issue",
+    further_investigation: "Further investigation required",
+    created: "Created",
+    status_changed: "Status changed",
+    disposition_changed: "Disposition changed",
+    title_updated: "Title updated",
+    summary_updated: "Summary updated",
+    note_created: "Note added",
+    note_updated: "Note edited",
+    note_deleted: "Note deleted",
+    archived: "Archived",
   };
   return labels[value] || String(value).replaceAll("_", " ");
 }

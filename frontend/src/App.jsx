@@ -7,7 +7,10 @@ import CompaniesPage from "./pages/CompaniesPage.jsx";
 import CompanyDetailPage from "./pages/CompanyDetailPage.jsx";
 import AnomaliesPage from "./pages/AnomaliesPage.jsx";
 import AnomalyDetailPage from "./pages/AnomalyDetailPage.jsx";
-import PlaceholderPage from "./pages/PlaceholderPage.jsx";
+import DataQualityPage from "./pages/DataQualityPage.jsx";
+import InvestigationsPage from "./pages/InvestigationsPage.jsx";
+import InvestigationDetailPage from "./pages/InvestigationDetailPage.jsx";
+import ResearchPage from "./pages/ResearchPage.jsx";
 
 export default function App() {
   const [readiness, setReadiness] = useState(null);
@@ -30,33 +33,10 @@ export default function App() {
           <Route path="/companies/:companyId" element={<CompanyDetailPage />} />
           <Route path="/anomalies" element={<AnomaliesPage />} />
           <Route path="/anomalies/:observationId" element={<AnomalyDetailPage />} />
-          <Route
-            path="/data-quality"
-            element={
-              <PlaceholderPage
-                title="Data Quality Centre"
-                description="Separate review queue for the 53 quality-withheld observations, versioned corrections, and provenance coverage."
-              />
-            }
-          />
-          <Route
-            path="/investigations"
-            element={
-              <PlaceholderPage
-                title="Investigation Workspace"
-                description="Editable single-user investigation workflow, review dispositions, plain-text notes, and activity history backed by SQLite."
-              />
-            }
-          />
-          <Route
-            path="/research"
-            element={
-              <PlaceholderPage
-                title="Research & Evaluation"
-                description="Archived Phase 0C.2/0C.3 model comparisons, historical cases, deferred features, and methodological limitations."
-              />
-            }
-          />
+          <Route path="/data-quality" element={<DataQualityPage />} />
+          <Route path="/investigations" element={<InvestigationsPage />} />
+          <Route path="/investigations/:investigationId" element={<InvestigationDetailPage />} />
+          <Route path="/research" element={<ResearchPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

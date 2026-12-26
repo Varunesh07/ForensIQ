@@ -84,5 +84,37 @@ export const api = {
   anomalyQuestions: (id, signal) => apiRequest(`/anomalies/${encodeURIComponent(id)}/questions`, { signal }),
   observationEvidence: (id, params, signal) =>
     apiRequest(`/observations/${encodeURIComponent(id)}/evidence`, { params, signal }),
+  dataQualitySummary: (signal) => apiRequest("/data-quality", { signal }),
+  dataQualityObservations: (params, signal) => apiRequest("/data-quality/observations", { params, signal }),
+  dataQualityObservationDetail: (id, signal) =>
+    apiRequest(`/data-quality/observations/${encodeURIComponent(id)}`, { signal }),
+  dataQualityCorrections: (signal) => apiRequest("/data-quality/corrections", { signal }),
+  cases: (params, signal) => apiRequest("/cases", { params, signal }),
+  caseDetail: (id, signal) => apiRequest(`/cases/${encodeURIComponent(id)}`, { signal }),
+  researchSummary: (signal) => apiRequest("/research/summary", { signal }),
+  researchModels: (params, signal) => apiRequest("/research/models", { params, signal }),
+  researchExperiments: (params, signal) => apiRequest("/research/experiments", { params, signal }),
+  researchLimitations: (signal) => apiRequest("/research/limitations", { signal }),
+  investigations: (params, signal) => apiRequest("/investigations", { params, signal }),
+  investigationDetail: (id, signal) => apiRequest(`/investigations/${encodeURIComponent(id)}`, { signal }),
   createInvestigation: (body) => apiRequest("/investigations", { method: "POST", body }),
+  updateInvestigation: (id, body) =>
+    apiRequest(`/investigations/${encodeURIComponent(id)}`, { method: "PATCH", body }),
+  archiveInvestigation: (id) =>
+    apiRequest(`/investigations/${encodeURIComponent(id)}`, { method: "DELETE" }),
+  investigationNotes: (id, signal) =>
+    apiRequest(`/investigations/${encodeURIComponent(id)}/notes`, { signal }),
+  createNote: (id, body) =>
+    apiRequest(`/investigations/${encodeURIComponent(id)}/notes`, { method: "POST", body }),
+  updateNote: (id, noteId, body) =>
+    apiRequest(`/investigations/${encodeURIComponent(id)}/notes/${encodeURIComponent(noteId)}`, {
+      method: "PATCH",
+      body,
+    }),
+  deleteNote: (id, noteId) =>
+    apiRequest(`/investigations/${encodeURIComponent(id)}/notes/${encodeURIComponent(noteId)}`, {
+      method: "DELETE",
+    }),
+  investigationActivity: (id, signal) =>
+    apiRequest(`/investigations/${encodeURIComponent(id)}/activity`, { signal }),
 };

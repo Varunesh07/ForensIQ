@@ -70,3 +70,4 @@ suspicious_records.csv
 frontend/node_modules/
 frontend/dist/
 frontend/.env.local
+!frontend/.env.example

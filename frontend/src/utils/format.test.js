@@ -45,3 +45,12 @@ test("status labels clearly distinguish pooled fallback and dataset-only provena
   assert.deepEqual(splitPipe("a|b||c"), ["a", "b", "c"]);
   assert.deepEqual(splitPipe(""), []);
 });
+
+test("workflow status, disposition, and activity labels map cleanly", () => {
+  assert.equal(formatStatusLabel("in_review"), "In review");
+  assert.equal(formatStatusLabel("explained_exceptional_event"), "Explained exceptional event");
+  assert.equal(formatStatusLabel("data_quality_or_scope_issue"), "Data-quality or scope issue");
+  assert.equal(formatStatusLabel("source_or_scope_issue"), "Source or scope issue");
+  assert.equal(formatStatusLabel("note_updated"), "Note edited");
+  assert.equal(formatStatusLabel("archived"), "Archived");
+});

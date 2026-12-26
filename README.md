@@ -1,6 +1,6 @@
 # ForensIQ India
 
-An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on `main`. The `phase-1` branch implements the complete offline analytical engine (`analytics/`, Phases 1A–1D), the complete FastAPI + DuckDB + SQLite backend (`backend/`, Phases 2A–2C), and the core React/Vite/Tailwind frontend (`frontend/`, Phase 3A: Overview, Company Explorer, and Anomaly Intelligence).
+An explainable financial anomaly screening and investigation prototype. Research through Phase 0C.3 is on `main`. The `phase-1` branch implements the complete offline analytical engine (`analytics/`, Phases 1A–1D), the complete FastAPI + DuckDB + SQLite backend (`backend/`, Phases 2A–2C), and the complete React/Vite/Tailwind frontend (`frontend/`, Phases 3A–3B: Overview, Companies, Anomalies, Data Quality Centre, Investigation Workspace, and Research & Evaluation with Historical Case Library).
 
 ## Data attribution and local reproduction
 
@@ -34,4 +34,4 @@ npm install
 npm run dev
 ```
 
-Copy `frontend/.env.example` to `frontend/.env.local` to customize `VITE_API_BASE_URL`. The next development milestone is Phase 3B (Data Quality Centre, Investigation Workspace, and Research & Evaluation pages). See [backend/README.md](backend/README.md) for API conventions.
+Copy `frontend/.env.example` to `frontend/.env.local` to customize `VITE_API_BASE_URL`. Run `npm test` and `npm run build` inside `frontend/` to test and build. All core prototype phases (Phases 1A–3B) are complete; see [backend/README.md](backend/README.md) for API conventions and [HANDOFF.md](HANDOFF.md) for Phase 4 packaging/verification handoff.

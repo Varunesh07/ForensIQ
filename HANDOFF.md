@@ -2,48 +2,40 @@
 
 ## Current state
 
-ForensIQ is an offline educational financial anomaly investigation prototype in `D:\ForensIQ` on branch `phase-1`.
+ForensIQ is an offline educational financial anomaly investigation prototype in `D:\ForensIQ` on branch `phase-1`. **All core application phases (1A–3B) are complete:**
 
-- **Analytical engine complete (Phases 1A–1D):** `analytics/` — data foundation (`profiling.py`), reusable features (`features/`), statistical scoring and historical indicators (`statistics/`), approved ML diagnostics (`models/`), explainability and evidence integration (`explanations/`), and unified orchestrator (`pipeline.py`). Phase 1D commit: `a3d36e3`.
-- **Backend complete (Phases 2A–2C):** `backend/` — lean FastAPI modular monolith with read-only DuckDB Parquet/CSV access, startup/readiness validation, Pydantic JSON-safe schemas, single-user SQLite investigation workspace (`backend/app/investigations/`), and **34 OpenAPI paths / 39 operations** under `/api/v1`.
-  - Phase 2A commit: `6598524`
-  - Phase 2B commit: `a94b01d`
-  - Phase 2C commit title: `Implement investigation persistence and complete backend integration` (verify exact hash with `git log -1 --oneline`).
-- **Frontend core complete (Phase 3A):** `frontend/` — React 19 + Vite + JavaScript + Tailwind CSS v4 + React Router + Plotly (`plotly.js-basic-dist-min`) + Lucide. Implements Overview, Companies (list + detail with single configurable history chart and peer/pooled comparison), and Anomalies (ranked queue preserving global rank vs. filtered position + detail view with explanations, statistical tabs, Isolation Forest diagnostics, RidgePlus conditional chart/withholding, evidence preview, suggested questions, and "Start Investigation" hook). Commit title: `Implement core financial analytics frontend`.
-- **Not started:** Phase 3B pages (Data Quality Centre, Investigation Workspace, Research & Evaluation — currently clearly labelled Phase 3B placeholders).
+- **Analytical engine (Phases 1A–1D):** `analytics/` — DuckDB data foundation, 26+7 feature registry, frozen-reference statistical scoring & historical indicators, approved ML diagnostics (signed Isolation Forest + RidgePlus cash), structured explainability & evidence integration, and unified orchestrator (`analytics/pipeline.py`). Phase 1D commit: `a3d36e3`.
+- **Backend (Phases 2A–2C):** `backend/` — FastAPI modular monolith with read-only DuckDB Parquet/CSV access, single-user SQLite investigation workspace (`.local-data/app/investigations.sqlite3`, schema v1), and **34 OpenAPI paths / 39 operations** under `/api/v1`. Commits: `6598524` (2A), `a94b01d` (2B), `3515423` (2C).
+- **Frontend (Phases 3A–3B):** `frontend/` — React 19 + Vite + JavaScript + Tailwind CSS v4 + React Router + Plotly (`plotly.js-basic-dist-min`) + Lucide. All **6 navigation pages** complete with zero placeholders:
+  - `Overview`, `Companies` (+ detail with configurable history chart & peer/pooled table), `Anomalies` (+ detail with statistical tabs, IF diagnostics, RidgePlus conditional bar chart / withholding, evidence, questions, and `Start Investigation`).
+  - `Data Quality` (53 unranked withheld rows, reason/feature/provenance summaries, restriction detail + `EvidenceTable`, `Start Quality Review`, 14 versioned corrections incl. Astra `C3_TR_v1` holds).
+  - `Investigations` (create/list/filter, status & disposition workflow, plain-text notes CRUD, soft archival, activity log, linked read-only DuckDB context, duplicate conflict link).
+  - `Research` (methodology, cash regression MAE/RMSE/R², configurable synthetic model-comparison bar chart, 27-record Historical Case Library, model roles, deferred features & limitations).
+  - Phase 3A commit: `7907159`. Phase 3B commit title: `Complete financial investigation and research frontend` (check `git log -1 --oneline`).
 
-Read these files first:
+## Verified Phase 3B baseline
 
-- `AGENTS.md`, `README.md`, `RESTORE.md`
-- `backend/README.md`, `backend/app/main.py`, `backend/app/routes.py`, `backend/app/investigations/`
-- `feasibility/phase_0c3/FINAL_PROJECT_SCOPE.md`, `FINAL_FEATURE_DICTIONARY.md`, `FINAL_MODEL_SPECIFICATION.md`
-
-## Verified Phase 2C baseline
-
-- **SQLite schema v1** (`.local-data/app/investigations.sqlite3`, Git-ignored, overridable via `FORENSIQ_SQLITE_PATH`): `schema_meta`, `investigations` (partial unique index on active `(observation_id, investigation_type)`), `investigation_notes`, and `investigation_activity`. Foreign keys enforced, WAL mode, atomic transactions, idempotent init.
-- **Workflow:** statuses `open`, `in_review`, `closed` (closing requires a disposition); dispositions `unusual_financial_behaviour`, `explained_exceptional_event`, `data_quality_or_scope_issue`, `further_investigation_required`, `inconclusive`. Soft archival preserves activity history. Notes and dispositions remain strictly separate from immutable DuckDB analytical outputs, rankings, suggested questions, and historical research cases.
-- **Research CSV integrity:** `final_model_roles.csv` (19 rows), `remaining_limitations.csv` (12 rows), and `unsupported_features.csv` (7 rows) verified against Python `csv.DictReader` with **0 cell mismatches**.
-- **Combined test suite:** **80 / 80 passed** (`Ran 80 tests in 69.686s — OK`: 60 analytical + 10 Phase 2A + 6 Phase 2B + 4 Phase 2C persistence/E2E suites using temp SQLite files).
-- **Live Uvicorn E2E smoke test:** Verified full create → note → update → close → activity → **server restart** persistence on a temp SQLite DB with zero change to the primary top-5 ranking. Persistent-client timings: `2.6–4.1 ms` system, `80–175 ms` DuckDB analytical queries.
-- **Codebase size:** 33 analytical files (`6,296` lines) + 15 backend files (`4,333` lines) = `10,629` combined app lines; 10 test files (`2,081` lines); 10 SQL files (`118` lines).
+- **CORS fix:** Updated `CORSMiddleware` `allow_methods` in `backend/app/main.py` to include `POST`, `PATCH`, `DELETE` alongside `GET` and `OPTIONS` (caught during live browser QA), with regression check added to `tests/test_backend_foundation.py`.
+- **Tests:** **80 / 80** analytical + backend tests passed (`unittest`), **4 / 4** frontend formatting/label tests passed (`node --test`), `vite build` succeeded cleanly.
+- **Live E2E browser validation:** All 6 pages and full mutation workflow verified on `http://127.0.0.1:5173` against live FastAPI on `127.0.0.1:8000` (temp SQLite DB): create `E2E_2025` anomaly investigation → add/edit note → `in_review` → close-without-disposition error → close with `explained_exceptional_event` → hard reload persistence → duplicate `409` link → create `ITC_2025` quality review → delete note → archive → filter list incl. archived → unchanged top-5 ranking → mobile `390×844` layout.
 
 ## Local commands
 
 ```powershell
-git status -sb
-.\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe -B -m analytics.pipeline --validate-only
+# Backend (localhost only, 127.0.0.1:8000):
 .\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
-# Frontend (separate terminal):
-cd frontend; npm test; npm run build; npm run dev
+# Frontend (127.0.0.1:5173):
+cd frontend; npm install; npm run dev
+# Tests & production build:
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+cd frontend; npm test; npm run build
+# Validate analytical outputs without rebuilding:
+.\.venv\Scripts\python.exe -B -m analytics.pipeline --validate-only
 ```
 
-## Next phase — Phase 3B (when explicitly requested)
+## Remaining limitations & Phase 4 handoff
 
-Replace the three Phase 3B placeholder routes in `frontend/src/App.jsx` using the existing `/api/v1` backend:
-
-1. **Data Quality Centre** (`/data-quality`, `/data-quality/observations`, `/data-quality/observations/{id}`, `/data-quality/corrections`) — keep the 53 withheld rows unranked and separate from the anomaly queue.
-2. **Investigation Workspace** (`/investigations`, notes CRUD, activity log, archival) — connect directly to SQLite persistence and link cleanly from Anomaly Detail's "Start Investigation" action.
-3. **Research & Evaluation** (`/research/summary`, `/models`, `/experiments`, `/limitations`, `/cases`, `/cases/{id}`) — distinguish synthetic injection metrics from real-world fraud accuracy and label archived cases `automatic_new_investigation: false`.
-
-Reuse `frontend/src/api/client.js`, `frontend/src/components/UI.jsx`, and `frontend/src/utils/format.js`. Do not modify analytical outputs or retrain models.
+- Single-user local prototype: **no authentication, RBAC, or multi-user support** — bind backend to `127.0.0.1` only.
+- Retrospective screening without filing-date availability; synthetic injection metrics are not real-world fraud accuracy; 264 pooled fallback rows are non-industry; 16 out-of-support RidgePlus predictions remain null; 15,358 / 15,862 provenance links lack a linked source document; Astra `C3_TR_v1` receivables overrides remain held.
+- Minor known items: Vite chunk-size warning for bundled `plotly.js-basic-dist-min` (~493 kB gzip); Starlette `httpx2` deprecation warning in `TestClient`; navigating directly to `/anomalies?budget=5` does not pre-hydrate the `budget` filter state from the URL query string.
+- Phase 4 (when explicitly requested) can cover final documentation polish, reproducible demo/packaging verification, optional URL query-param sync, and any owner-selected license decision. Do not modify historical research artifacts, retrain models, or expose private datasets/SQLite DBs.

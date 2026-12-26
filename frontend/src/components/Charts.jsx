@@ -127,3 +127,67 @@ export function RidgeCashComparisonChart({ actual, expected, median }) {
 
   return <div ref={ref} className="w-full" aria-label="RidgePlus actual versus expected cash yield chart" />;
 }
+
+/**
+ * Configurable model benchmark comparison bar chart for archived synthetic injection experiments.
+ */
+export function ModelComparisonChart({ items, metricKey = "ap", metricLabel = "Average Precision" }) {
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !items.length) return undefined;
+
+    const sorted = [...items]
+      .filter((r) => isFiniteNumber(r[metricKey]))
+      .sort((a, b) => b[metricKey] - a[metricKey]);
+    if (!sorted.length) return undefined;
+
+    const data = [
+      {
+        type: "bar",
+        x: sorted.map((r) => r.model),
+        y: sorted.map((r) => r[metricKey]),
+        marker: {
+          color: sorted.map((r) => (r.model === "Tail" ? "#2563eb" : r.model === "IF_signed" ? "#0f172a" : "#94a3b8")),
+        },
+        text: sorted.map((r) => r[metricKey].toFixed(3)),
+        textposition: "outside",
+        hovertemplate: "%{x}: %{y:.4f}<extra></extra>",
+      },
+    ];
+
+    const layout = {
+      margin: { t: 24, r: 20, b: 84, l: 54 },
+      height: 290,
+      paper_bgcolor: "transparent",
+      plot_bgcolor: "#ffffff",
+      font: { family: "Inter, system-ui, sans-serif", size: 11, color: "#334155" },
+      xaxis: { tickangle: -30, showgrid: false, linecolor: "#cbd5e1", automargin: true },
+      yaxis: {
+        title: { text: metricLabel, font: { size: 11 } },
+        gridcolor: "#e2e8f0",
+        rangemode: "tozero",
+        automargin: true,
+      },
+      showlegend: false,
+    };
+
+    Plotly.react(el, data, layout, { displayModeBar: false, responsive: true });
+    const onResize = () => Plotly.Plots.resize(el);
+    window.addEventListener("resize", onResize);
+    return () => {
+      window.removeEventListener("resize", onResize);
+      Plotly.purge(el);
+    };
+  }, [items, metricKey, metricLabel]);
+
+  if (!items.some((r) => isFiniteNumber(r[metricKey]))) {
+    return (
+      <div className="rounded border border-slate-200 bg-slate-50 px-4 py-8 text-center text-xs text-slate-500">
+        No finite {metricLabel} values for the selected experiment configuration.
+      </div>
+    );
+  }
+  return <div ref={ref} className="w-full" aria-label={`Model comparison bar chart for ${metricLabel}`} />;
+}

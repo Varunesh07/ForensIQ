@@ -148,10 +148,15 @@ class RealBackendIntegrationTests(unittest.TestCase):
         self.assertEqual(self.client.get("/openapi.json").status_code, 200)
         # Explicit CORS origin check
         ok_cors = self.client.options(
-            "/api/v1/health",
-            headers={"Origin": "http://localhost:5173", "Access-Control-Request-Method": "GET"},
+            "/api/v1/investigations",
+            headers={
+                "Origin": "http://127.0.0.1:5173",
+                "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "content-type",
+            },
         )
-        self.assertEqual(ok_cors.headers.get("access-control-allow-origin"), "http://localhost:5173")
+        self.assertEqual(ok_cors.status_code, 200)
+        self.assertEqual(ok_cors.headers.get("access-control-allow-origin"), "http://127.0.0.1:5173")
         bad_cors = self.client.options(
             "/api/v1/health",
             headers={"Origin": "https://untrusted.example", "Access-Control-Request-Method": "GET"},

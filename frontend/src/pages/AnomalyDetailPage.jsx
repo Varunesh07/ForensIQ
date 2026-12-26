@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
 import { api } from "../api/client.js";
 import { RidgeCashComparisonChart } from "../components/Charts.jsx";
+import EvidenceTable from "../components/EvidenceTable.jsx";
 import { Badge, PageHeader, SectionCard, StatePanel } from "../components/UI.jsx";
 import {
-  formatCrore,
   formatFiscalYear,
   formatFractionPct,
   formatMetricValue,
@@ -17,14 +17,15 @@ import {
 
 export default function AnomalyDetailPage() {
   const { observationId } = useParams();
+  const navigate = useNavigate();
   const [statTab, setStatTab] = useState("tail");
-  const [invStatus, setInvStatus] = useState({ busy: false, message: null, error: null });
+  const [invStatus, setInvStatus] = useState({ busy: false, error: null, existingId: null });
   const [state, setState] = useState({ loading: true, error: null, data: null });
 
   useEffect(() => {
     const controller = new AbortController();
     setState({ loading: true, error: null, data: null });
-    setInvStatus({ busy: false, message: null, error: null });
+    setInvStatus({ busy: false, error: null, existingId: null });
     Promise.all([
       api.anomalyDetail(observationId, controller.signal),
       api.anomalyModels(observationId, controller.signal),
@@ -42,24 +43,33 @@ export default function AnomalyDetailPage() {
   }, [observationId]);
 
   async function handleStartInvestigation() {
-    setInvStatus({ busy: true, message: null, error: null });
+    setInvStatus({ busy: true, error: null, existingId: null });
     try {
       const created = await api.createInvestigation({
         observation_id: observationId,
         investigation_type: "financial_anomaly",
         title: `Review ${observationId}`,
       });
-      setInvStatus({
-        busy: false,
-        message: `Investigation ${created.investigation_id} created (status: ${created.review_status}).`,
-        error: null,
-      });
+      navigate(`/investigations/${created.investigation_id}`);
     } catch (err) {
-      setInvStatus({
-        busy: false,
-        message: null,
-        error: err.status === 409 ? "An active investigation already exists for this observation." : err.message,
-      });
+      if (err.status === 409) {
+        try {
+          const existing = await api.investigations({
+            observation_id: observationId,
+            investigation_type: "financial_anomaly",
+            include_archived: false,
+          });
+          setInvStatus({
+            busy: false,
+            error: "An active investigation already exists for this observation.",
+            existingId: existing.items?.[0]?.investigation_id || null,
+          });
+          return;
+        } catch {
+          // fall through
+        }
+      }
+      setInvStatus({ busy: false, error: err.message, existingId: null });
     }
   }
 
@@ -103,14 +113,14 @@ export default function AnomalyDetailPage() {
         }
       />
 
-      {invStatus.message && (
-        <div className="rounded-md border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs text-emerald-800">
-          {invStatus.message} Workspace UI will be added in Phase 3B.
-        </div>
-      )}
       {invStatus.error && (
         <div className="rounded-md border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs text-amber-800">
-          {invStatus.error}
+          {invStatus.error}{" "}
+          {invStatus.existingId && (
+            <Link to={`/investigations/${invStatus.existingId}`} className="font-medium text-blue-700 underline">
+              Open existing investigation ({invStatus.existingId}) →
+            </Link>
+          )}
         </div>
       )}
 
@@ -440,53 +450,7 @@ export default function AnomalyDetailPage() {
             title="Source Evidence Preview"
             subtitle="Dataset extraction provenance is distinct from independent source-document verification."
           >
-            <div className="overflow-x-auto">
-              <table className="w-full min-w-[680px] border-collapse text-left text-xs">
-                <thead>
-                  <tr className="border-b border-slate-200 text-slate-500">
-                    <th className="py-2 pr-3 font-medium">Field / Year</th>
-                    <th className="py-2 pr-3 text-right font-medium">Original</th>
-                    <th className="py-2 pr-3 text-right font-medium">Corrected</th>
-                    <th className="py-2 pr-3 text-right font-medium">Selected</th>
-                    <th className="py-2 pr-3 font-medium">Verification</th>
-                    <th className="py-2 font-medium">Source</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  {evidence.items.map((ev) => (
-                    <tr key={ev.evidence_link_id} className="hover:bg-slate-50">
-                      <td className="py-1.5 pr-3 font-medium text-slate-800">
-                        {ev.field} ({formatFiscalYear(ev.input_year)})
-                      </td>
-                      <td className="py-1.5 pr-3 text-right tabular-nums">{formatCrore(ev.original_extracted_value)}</td>
-                      <td className="py-1.5 pr-3 text-right tabular-nums">
-                        {ev.field_corrected ? formatCrore(ev.corrected_value) : <span className="text-slate-400">—</span>}
-                      </td>
-                      <td className="py-1.5 pr-3 text-right tabular-nums">{formatCrore(ev.selected_calculation_value)}</td>
-                      <td className="py-1.5 pr-3">
-                        <Badge tone={ev.field_corrected || ev.field_verified ? "positive" : "neutral"}>
-                          {formatStatusLabel(ev.verification_status)}
-                        </Badge>
-                      </td>
-                      <td className="py-1.5">
-                        {ev.source_url ? (
-                          <a
-                            href={ev.source_url}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="text-blue-700 hover:underline"
-                          >
-                            Source{ev.page_reference ? ` (p.${ev.page_reference})` : ""}
-                          </a>
-                        ) : (
-                          <span className="text-slate-400">{formatStatusLabel(ev.source_availability_status)}</span>
-                        )}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <EvidenceTable items={evidence.items} />
           </SectionCard>
         </div>
 

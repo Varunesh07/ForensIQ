@@ -30,6 +30,8 @@ The analytics runner automatically uses `.local-data/` when present. Generated o
 
 The single-user backend investigation workspace stores its local SQLite database at `.local-data/app/investigations.sqlite3` (overridable via `FORENSIQ_SQLITE_PATH`). It is initialized idempotently on backend startup and excluded from Git; back it up separately to preserve analyst notes and review history.
 
+To run the complete frontend locally, copy `frontend/.env.example` to `frontend/.env.local` (if customizing `VITE_API_BASE_URL`), run `npm install`, then `npm run dev` from `frontend/` while Uvicorn serves `127.0.0.1:8000`.
+
 If rebuilding the local input mirror, restore the catalog paths from `analytics/data_catalog.py` and the original paths listed in `PUBLICATION_REDACTIONS.csv` from the verified private workspace into `.local-data/`, preserving their repository-relative paths. Restore the original issuer JSON directory used by the catalog and the archived exchange inputs only from authorized local sources. Verify exact input hashes against the archive manifests. `FORENSIQ_ROOT` or `--root` can select a different complete private input root. Run older historical scripts requiring their original relative paths in the preserved private research workspace.
 
 Other users must supply appropriately authorized data. The precomputed industry aggregates in the public tree come from the preserved original workflow. The public row-level extracts preserve financial amounts, results and feature eligibility but omit issuer-industry mappings. Keep private input versions and regenerated local outputs in ignored directories; never stage them over the public extracts.

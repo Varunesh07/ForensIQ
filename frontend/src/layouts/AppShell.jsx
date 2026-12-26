@@ -15,9 +15,9 @@ const NAV_ITEMS = [
   { to: "/", label: "Overview", icon: LayoutDashboard, end: true },
   { to: "/companies", label: "Companies", icon: Building2 },
   { to: "/anomalies", label: "Anomalies", icon: AlertTriangle },
-  { to: "/data-quality", label: "Data Quality", icon: ClipboardCheck, pending: true },
-  { to: "/investigations", label: "Investigations", icon: FileSearch, pending: true },
-  { to: "/research", label: "Research", icon: FlaskConical, pending: true },
+  { to: "/data-quality", label: "Data Quality", icon: ClipboardCheck },
+  { to: "/investigations", label: "Investigations", icon: FileSearch },
+  { to: "/research", label: "Research", icon: FlaskConical },
 ];
 
 export default function AppShell({ readiness }) {
