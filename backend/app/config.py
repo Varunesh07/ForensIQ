@@ -125,6 +125,55 @@ ANALYTICAL_TABLES: dict[str, TableSpec] = {
     ),
 }
 
+# Additional allowlisted read-only Parquet/CSV artifacts used by Phase 2B diagnostic,
+# data-quality, and research endpoints. Kept separate from core readiness tables so
+# the Phase 2A readiness check count (15) stays unchanged.
+EXTRA_ANALYTICAL_TABLES: dict[str, TableSpec] = {
+    "isolation_forest_diagnostics": TableSpec(
+        "isolation_forest_diagnostics",
+        "analytics/phase_1c2/isolation_forest_diagnostics.parquet",
+        ("id", "feature"),
+        ("id", "feature", "observed_value", "training_raw_median", "median_replacement_impact", "diagnostic_only", "financial_identity_warning"),
+    ),
+    "historical_model_comparison": TableSpec(
+        "historical_model_comparison",
+        "analytics/phase_1c2/historical_model_comparison.parquet",
+        (),
+        ("design", "config", "part", "model", "family", "ap", "auc", "r20"),
+    ),
+    "historical_regression_metrics": TableSpec(
+        "historical_regression_metrics",
+        "analytics/phase_1c2/historical_regression_metrics.parquet",
+        (),
+        ("design", "config", "part", "model", "target", "mae", "rmse", "r2"),
+    ),
+    "historical_feature_configurations": TableSpec(
+        "historical_feature_configurations",
+        "analytics/phase_1c2/historical_feature_configurations.parquet",
+        (),
+        ("config", "n", "firms", "version"),
+    ),
+    "feature_eligibility": TableSpec(
+        "feature_eligibility",
+        "analytics/phase_1b/feature_eligibility.parquet",
+        ("id", "feature"),
+        ("id", "feature", "value", "eligible", "eligibility_state", "review_reasons"),
+    ),
+}
+
+EXTRA_ANALYTICAL_CSVS: dict[str, str] = {
+    "feature_coverage": "analytics/phase_1b/feature_coverage.csv",
+    "correction_application": "analytics/phase_1b/correction_application.csv",
+    "application_cash_evaluation": "analytics/phase_1c2/application_cash_evaluation.csv",
+    "model_agreement_summary": "analytics/phase_1c2/model_agreement_summary.csv",
+}
+
+REPO_RESEARCH_CSVS: dict[str, str] = {
+    "final_model_roles": "feasibility/phase_0c3/results/final_model_roles.csv",
+    "remaining_limitations": "feasibility/phase_0c3/results/remaining_limitations.csv",
+    "unsupported_features": "feasibility/phase_0c3/results/unsupported_features.csv",
+}
+
 REQUIRED_MANIFESTS = {
     "phase_1b_summary": "analytics/phase_1b/validation_summary.json",
     "phase_1c1_summary": "analytics/phase_1c1/validation_summary.json",

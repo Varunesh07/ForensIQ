@@ -23,4 +23,4 @@ Tracked extracts and the recorded output summaries are the publication versions.
 .\.venv\Scripts\python.exe -B -m analytics.pipeline --stages all
 ```
 
-The next development milestone is Phase 2B (read-only analytical API routers exposing the reusable queries in `backend/app/queries.py`). See [backend/README.md](backend/README.md) for FastAPI installation, startup, and API conventions.
+The next development milestone is Phase 2C (SQLite persistence for editable investigation notes and workflow state). See [backend/README.md](backend/README.md) for FastAPI installation, startup, all 29 `/api/v1` endpoints, and API conventions.

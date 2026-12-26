@@ -22,6 +22,7 @@ from .config import (
 from .database import ReadinessState, validate_analytical_data
 from .errors import DataNotReadyError, register_exception_handlers
 from .queries import REVIEW_BUDGETS
+from .routes import router as analytics_router
 from .schemas import HealthResponse, MetadataResponse, PopulationSummary, ReadinessResponse
 
 
@@ -56,6 +57,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         allow_headers=["Content-Type", "Accept"],
     )
     register_exception_handlers(application)
+    application.include_router(analytics_router)
 
     @application.get(f"{API_PREFIX}/health", response_model=HealthResponse, tags=["system"])
     def health() -> HealthResponse:

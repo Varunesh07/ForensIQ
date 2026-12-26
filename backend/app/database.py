@@ -13,10 +13,16 @@ import duckdb
 from .config import (
     ANALYTICAL_TABLES,
     EXPECTED_SNAPSHOT_COUNTS,
+    EXTRA_ANALYTICAL_CSVS,
+    EXTRA_ANALYTICAL_TABLES,
+    REPO_RESEARCH_CSVS,
     REQUIRED_MANIFESTS,
     Settings,
 )
 from .schemas import sanitize_value
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+_ALL_PARQUET_TABLES = {**ANALYTICAL_TABLES, **EXTRA_ANALYTICAL_TABLES}
 
 
 @dataclass(frozen=True)
@@ -34,13 +40,28 @@ class ReadinessState:
 
 
 def _resolved_table_path(data_root: Path, view_name: str) -> Path:
-    if view_name not in ANALYTICAL_TABLES:
+    if view_name not in _ALL_PARQUET_TABLES:
         raise ValueError(f"Unregistered analytical view: {view_name}")
-    spec = ANALYTICAL_TABLES[view_name]
+    spec = _ALL_PARQUET_TABLES[view_name]
     root_resolved = data_root.resolve()
     target = (root_resolved / spec.relative_path).resolve()
     if not target.is_relative_to(root_resolved):
         raise ValueError(f"Analytical path escapes configured root for view '{view_name}'")
+    return target
+
+
+def _resolved_csv_path(data_root: Path, csv_name: str) -> Path:
+    if csv_name in EXTRA_ANALYTICAL_CSVS:
+        base = data_root.resolve()
+        rel = EXTRA_ANALYTICAL_CSVS[csv_name]
+    elif csv_name in REPO_RESEARCH_CSVS:
+        base = REPO_ROOT.resolve()
+        rel = REPO_RESEARCH_CSVS[csv_name]
+    else:
+        raise ValueError(f"Unregistered analytical CSV: {csv_name}")
+    target = (base / rel).resolve()
+    if not target.is_relative_to(base):
+        raise ValueError(f"CSV path escapes allowed root for '{csv_name}'")
     return target
 
 
@@ -49,8 +70,12 @@ def _sql_quote_literal(value: str) -> str:
 
 
 @contextmanager
-def open_readonly_views(data_root: Path, view_names: tuple[str, ...]) -> Iterator[duckdb.DuckDBPyConnection]:
-    """Open a fresh in-memory DuckDB connection with allowlisted read-only Parquet views.
+def open_readonly_views(
+    data_root: Path,
+    view_names: tuple[str, ...],
+    csv_names: tuple[str, ...] = (),
+) -> Iterator[duckdb.DuckDBPyConnection]:
+    """Open a fresh in-memory DuckDB connection with allowlisted read-only Parquet/CSV views.
 
     Using a short-lived connection per request avoids sharing mutable DuckDB state
     across concurrent FastAPI worker threads while keeping startup and query overhead low.
@@ -63,6 +88,14 @@ def open_readonly_views(data_root: Path, view_names: tuple[str, ...]) -> Iterato
                 raise FileNotFoundError(f"Missing required analytical table '{view_name}'")
             quoted = _sql_quote_literal(path.as_posix())
             db.execute(f"CREATE VIEW {view_name} AS SELECT * FROM read_parquet({quoted})")
+        for csv_name in csv_names:
+            path = _resolved_csv_path(data_root, csv_name)
+            if not path.is_file():
+                raise FileNotFoundError(f"Missing required analytical CSV '{csv_name}'")
+            quoted = _sql_quote_literal(path.as_posix())
+            db.execute(
+                f"CREATE VIEW {csv_name} AS SELECT * FROM read_csv({quoted}, header=true, delim=',', quote='\"', escape='\"', strict_mode=false)"
+            )
         yield db
     finally:
         db.close()
